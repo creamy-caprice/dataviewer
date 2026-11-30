@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8' ?>
 <kml>
   <Document>
-    <name>UTM Geo Map</name>
+    <name>1</name>
     <open>1</open>
-    <description>Exported data from UTM Geo Map APP</description>
-    <Style id="31430">
+    <description>1</description>
+    <Style id="ru">
       <LineStyle>
         <width>0</width>
         <color>ff0000</color>
@@ -13,24 +13,24 @@
         <color>230000ff</color>
       </PolyStyle>
     </Style>
-    <Style id="31431">
+    <Style id="ua">
       <LineStyle>
         <width>0</width>
         <color>ff0000</color>
       </LineStyle>
       <PolyStyle>
-        <color>230000ff</color>
+        <color>23ff0000</color>
       </PolyStyle>
     </Style>
     <Folder>
       <name>Polygon</name>
       <visibility>1</visibility>
       <description>Polygon features</description>
+      
       <Placemark>
-        <name>УКРАИНА_0</name>
+        <name> </name>
         <visibility>1</visibility>
-        <description>Area: 513 588 209 535,095 m², </description>
-        <styleUrl>#31430</styleUrl>
+        <styleUrl>#ru</styleUrl>
         <Polygon>
           <extrude>1</extrude>
           <altitudeMode>relativeToGround</altitudeMode>
