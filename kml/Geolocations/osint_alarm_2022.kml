@@ -2,6 +2,40 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>2022</name>
+    <Style id="icon-1528-757575-normal">
+      <IconStyle>
+        <color>ff757575</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1528-757575-highlight">
+      <IconStyle>
+        <color>ff757575</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1528-757575">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1528-757575-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1528-757575-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
     <Style id="icon-1564-F57C00-normal">
       <IconStyle>
         <color>ff007cf5</color>
@@ -170,6 +204,40 @@
       <Pair>
         <key>highlight</key>
         <styleUrl>#icon-1565-AFB42B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1565-FBC02D-normal">
+      <IconStyle>
+        <color>ff2dc0fb</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1565-FBC02D-highlight">
+      <IconStyle>
+        <color>ff2dc0fb</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1565-FBC02D">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1565-FBC02D-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1565-FBC02D-highlight</styleUrl>
       </Pair>
     </StyleMap>
     <Style id="icon-1581-000000-normal">
@@ -1451,7 +1519,7 @@
     </Placemark>
     <Placemark>
       <name>26 марта, г. Львов, предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiyQDt2HRgC91fV3AX3o4LezG9IsXBhyPl1YyXNbbyZ0I7Obx8vIDhJM8VTZOAl4c4X5jYQd0cOieZGWETwIEjq3EplNq49W1s3W80vnYHPEKOis_rwHHKQNsVIp-0hMnA-02XYDGvRpdGsvaMG53KyvHGoMEpy1M1ckWGDyVnu7WNCFSiAAd2RJ3IVidIDvfwQ-4-0ZabJVWC1mfK2vytYGIkuviVRQ_aT6FdU0kNRIoEYnBbit994urk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по львовскому бронетанковому заводу в г.Львов, Львовской области 26 марта 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.03.26<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/580]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiMsxmwicgpF3iif7cJnLeN_IsfVzh2JLOowcG85paQ0kvSlScplwCHBIDidDU9AIpnCYdmoHa9kePV8y2wnDm1rbtg5d_FSHILEUr9MnCuWDWoVwprmuufOThIXFEO3b-ML09h4ZB64gSUuEvGnDNELJ4m8zU2YaBFlIEu3ubqCPEv--FrsoQ4a_eVLk90OletXh4xFAUypvLSSNJuzjRIWFdO1S7pBhFVH1sh5E4fSnGFlLMNBJnR_G4?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по львовскому бронетанковому заводу в г.Львов, Львовской области 26 марта 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.03.26<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/580]]></description>
       <styleUrl>#icon-1693-BDBDBD</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -1472,7 +1540,7 @@
           <value>https://t.me/osint_alarm/580</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiyQDt2HRgC91fV3AX3o4LezG9IsXBhyPl1YyXNbbyZ0I7Obx8vIDhJM8VTZOAl4c4X5jYQd0cOieZGWETwIEjq3EplNq49W1s3W80vnYHPEKOis_rwHHKQNsVIp-0hMnA-02XYDGvRpdGsvaMG53KyvHGoMEpy1M1ckWGDyVnu7WNCFSiAAd2RJ3IVidIDvfwQ-4-0ZabJVWC1mfK2vytYGIkuviVRQ_aT6FdU0kNRIoEYnBbit994urk?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiMsxmwicgpF3iif7cJnLeN_IsfVzh2JLOowcG85paQ0kvSlScplwCHBIDidDU9AIpnCYdmoHa9kePV8y2wnDm1rbtg5d_FSHILEUr9MnCuWDWoVwprmuufOThIXFEO3b-ML09h4ZB64gSUuEvGnDNELJ4m8zU2YaBFlIEu3ubqCPEv--FrsoQ4a_eVLk90OletXh4xFAUypvLSSNJuzjRIWFdO1S7pBhFVH1sh5E4fSnGFlLMNBJnR_G4?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -1570,7 +1638,7 @@
     </Placemark>
     <Placemark>
       <name>15 марта, г. Киев, предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZitRr7BGZxFMcteMSMdBrGTgvP0pumwPSnRltHs0H2bSNeK5iBsxqiM91fuTn0ATMfOlNFrztWKyIcconx-jqO5e8WQ0wLLGY7AF0X6GRu5uL0mHjJOfp8lrfmdi4G1aS3WVB3uG7go2ticpg5CYBjVt_pKaJYf_FJSndW86Gqk9e62CD2Fz8t9SMSrhTBdSoz2E3kV5rUYxB_HFeXMA_95plc_9VOUCjjuRywGu9qmJo-8HwKCOne2lIM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по заводу "Артём" в г.Киев, в ночь на 15 марта 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.03.15<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/724]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh88a1kHMokjjPAKpiCW74_6YcI4ZzopNtcLHmTPsZ9UonIgr4oMNI2rzBQd0UXkYXc2AT_TE8CASpWVFu9SEKi_lv1YSBRw_52QbVDhT18zvPvDVJGUw91lRCejhCsOuqZInTYV-0P7eH1J4M29jk4miTImyoDELt7nRWcEzLRqHQ1DAKutTFj66WSWG6n9CC0ppuIA7ziNV-we_QvSJ1nZFNramYJMG-88i_jA7gOQcO7xeOVSarCf04?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по заводу "Артём" в г.Киев, в ночь на 15 марта 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.03.15<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/724]]></description>
       <styleUrl>#icon-1693-795548</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -1591,7 +1659,7 @@
           <value>https://t.me/osint_alarm/724</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZitRr7BGZxFMcteMSMdBrGTgvP0pumwPSnRltHs0H2bSNeK5iBsxqiM91fuTn0ATMfOlNFrztWKyIcconx-jqO5e8WQ0wLLGY7AF0X6GRu5uL0mHjJOfp8lrfmdi4G1aS3WVB3uG7go2ticpg5CYBjVt_pKaJYf_FJSndW86Gqk9e62CD2Fz8t9SMSrhTBdSoz2E3kV5rUYxB_HFeXMA_95plc_9VOUCjjuRywGu9qmJo-8HwKCOne2lIM?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh88a1kHMokjjPAKpiCW74_6YcI4ZzopNtcLHmTPsZ9UonIgr4oMNI2rzBQd0UXkYXc2AT_TE8CASpWVFu9SEKi_lv1YSBRw_52QbVDhT18zvPvDVJGUw91lRCejhCsOuqZInTYV-0P7eH1J4M29jk4miTImyoDELt7nRWcEzLRqHQ1DAKutTFj66WSWG6n9CC0ppuIA7ziNV-we_QvSJ1nZFNramYJMG-88i_jA7gOQcO7xeOVSarCf04?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -1747,7 +1815,7 @@
     </Placemark>
     <Placemark>
       <name>16 апреля, г. Киев, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg_JlCkuQuAOLz1toqdP9KugAUjFES1Fm2Wp-b0e99hND0yTpdhj3i-lUu6NucqxEl34lH-2YGkboidHq_rxNETvkzHZtENfnFHMt8Z0B-DI4RRBdcEJcaOrNzLVk_sTIrlv8Lm6pRm45xStMjzQfLOs_q2b6XwovCi2iWo0bxtYSMViIEg28Fym94AOKk2XBFcnmV5UJxRpizKodM-VWL5WOQzS6hLtMPLoC_xl-RNogbMBZthBHlXgh4?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по КБтЗ в г.Киев предположительно, 16 апреля 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.04.16<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/903]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjCro-u1w2GwTqZV0QYW2xfMvnOOemwvOFae4EMPpqD7ubiuAr5ySvNBb7CH7N62iCtWNMS6_Z28g7DLqPx-OrAf0lJG-5VmRAwDIQLW-NYV99ODg-6IK0_5xuvbBK9LF2VudKiogkTZTSZpQoQbQH8m0WwXZ4jPykHbVaqt0rTa-BCccN8UkJSNVZ31NBSZJibA9ZeufAIGpRzr3phrkSorQSXvROVcTqPOGIz1yZXS3zD6403gy8iEjs?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по КБтЗ в г.Киев предположительно, 16 апреля 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.04.16<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/903]]></description>
       <styleUrl>#icon-1693-A52714</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -1768,7 +1836,7 @@
           <value>https://t.me/osint_alarm/903</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg_JlCkuQuAOLz1toqdP9KugAUjFES1Fm2Wp-b0e99hND0yTpdhj3i-lUu6NucqxEl34lH-2YGkboidHq_rxNETvkzHZtENfnFHMt8Z0B-DI4RRBdcEJcaOrNzLVk_sTIrlv8Lm6pRm45xStMjzQfLOs_q2b6XwovCi2iWo0bxtYSMViIEg28Fym94AOKk2XBFcnmV5UJxRpizKodM-VWL5WOQzS6hLtMPLoC_xl-RNogbMBZthBHlXgh4?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjCro-u1w2GwTqZV0QYW2xfMvnOOemwvOFae4EMPpqD7ubiuAr5ySvNBb7CH7N62iCtWNMS6_Z28g7DLqPx-OrAf0lJG-5VmRAwDIQLW-NYV99ODg-6IK0_5xuvbBK9LF2VudKiogkTZTSZpQoQbQH8m0WwXZ4jPykHbVaqt0rTa-BCccN8UkJSNVZ31NBSZJibA9ZeufAIGpRzr3phrkSorQSXvROVcTqPOGIz1yZXS3zD6403gy8iEjs?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -1807,7 +1875,7 @@
     </Placemark>
     <Placemark>
       <name>18 октября, г. Запорожье, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZisBVck0vhgUsbsZibdN5QYKHMRdWswpmOU33w5n8rbi56SiEeWwGssUYtSWODXOyhHHdCy8D__xcnGBs7aPiCnFVDkp2sOLrdx3FP9MTCvRzO6FUoTRmnUK0vCc-o6cBuQ4IH0HiouDXT-xU_Qu56b6wIWBifLiZUDcBVbJT9W2f49xEhc2qAT1C1RevdngRvF193TMhvfECbWju6ntbZcN5-LfhZs1RyLRxTorjJad5QhOdKQwnmGKbQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Предположительно, ракетный удар по предприятию в г.Запорожье, Запорожской области между 18 октября 2022г и 11 января 2023г<br><br><br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2022.10.18<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/913]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh0qhbRj2sC7Y9KiDG1bJI8FJkTMzDLePra7wvIn4Z-dapy07eqwAmZUULuGJ9Bg8_QfR0cr2psfy-dIwtDAqXXkcC56dyNs_f_mzyVKCDY5CZ3hVI7pmrxlgsPlzroOaHVAshliETYnCOyz61eR-B10ULuxyUqIchi-ey9h8OCscvUUJuas2yqcmGJBrfJXnkFhZcp8GcJmEB5CNHZ5DcIMmwGTqVzaA2YqwxZT4MYM0zeBMkq-2xarGk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Предположительно, ракетный удар по предприятию в г.Запорожье, Запорожской области между 18 октября 2022г и 11 января 2023г<br><br><br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2022.10.18<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/913]]></description>
       <styleUrl>#icon-1565-AFB42B</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -1828,7 +1896,7 @@
           <value>https://t.me/osint_alarm/913</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZisBVck0vhgUsbsZibdN5QYKHMRdWswpmOU33w5n8rbi56SiEeWwGssUYtSWODXOyhHHdCy8D__xcnGBs7aPiCnFVDkp2sOLrdx3FP9MTCvRzO6FUoTRmnUK0vCc-o6cBuQ4IH0HiouDXT-xU_Qu56b6wIWBifLiZUDcBVbJT9W2f49xEhc2qAT1C1RevdngRvF193TMhvfECbWju6ntbZcN5-LfhZs1RyLRxTorjJad5QhOdKQwnmGKbQ?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh0qhbRj2sC7Y9KiDG1bJI8FJkTMzDLePra7wvIn4Z-dapy07eqwAmZUULuGJ9Bg8_QfR0cr2psfy-dIwtDAqXXkcC56dyNs_f_mzyVKCDY5CZ3hVI7pmrxlgsPlzroOaHVAshliETYnCOyz61eR-B10ULuxyUqIchi-ey9h8OCscvUUJuas2yqcmGJBrfJXnkFhZcp8GcJmEB5CNHZ5DcIMmwGTqVzaA2YqwxZT4MYM0zeBMkq-2xarGk?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -1897,7 +1965,7 @@
     </Placemark>
     <Placemark>
       <name>18 августа, г. Харьков, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj71qN9fJU_e1LCpLn_9_6hWv1M2OD1l8cm1D-RpFHs6MPHv7WKFCqUY8OFBK68pHoOMG6DygxWY9i9WiOmRLLKcRJHgplxiwJRucBRjzOsagmq5KoqETSEQgTYdHgqbn3gNKsYPVM2zC7E74prkYUPXCjwryyQH0nr0pwpm1l0ygxZh7Nmr72amE5MKx_eDnBSC3XbwbYjSzdN6qseVnTn4iYmCrqTO95ExL9jv63rpe3D585zml6HZxA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по территории ХЗТМ им.Малышева в г.Харьков, Харьковской области, предположительно, 18 августа 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.08.18<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/941]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi_hA183kk-1FFi2lW6pOpJp5ybX9V2GjoJMkULVVfIm5CdC85MhLYu3NxQN-KabjSWK-l8GuDYPZ5VR6YTVcoCJ3GjUoz532q884WdSJbUMEcLYuuplrBkFdNQyT-8zhymmoAAVVwQdelDOuFrl7roeZaZK-5TWPx1clifDeTL9A0DMsGn5xQATYSpNlv03_2K1ZPnUkDokU1xXXfpvrZBNkckStnLyUuc7q6g2uySFGePClu2NscBUtM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по территории ХЗТМ им.Малышева в г.Харьков, Харьковской области, предположительно, 18 августа 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.08.18<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/941]]></description>
       <styleUrl>#icon-1693-424242</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -1918,7 +1986,7 @@
           <value>https://t.me/osint_alarm/941</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj71qN9fJU_e1LCpLn_9_6hWv1M2OD1l8cm1D-RpFHs6MPHv7WKFCqUY8OFBK68pHoOMG6DygxWY9i9WiOmRLLKcRJHgplxiwJRucBRjzOsagmq5KoqETSEQgTYdHgqbn3gNKsYPVM2zC7E74prkYUPXCjwryyQH0nr0pwpm1l0ygxZh7Nmr72amE5MKx_eDnBSC3XbwbYjSzdN6qseVnTn4iYmCrqTO95ExL9jv63rpe3D585zml6HZxA?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi_hA183kk-1FFi2lW6pOpJp5ybX9V2GjoJMkULVVfIm5CdC85MhLYu3NxQN-KabjSWK-l8GuDYPZ5VR6YTVcoCJ3GjUoz532q884WdSJbUMEcLYuuplrBkFdNQyT-8zhymmoAAVVwQdelDOuFrl7roeZaZK-5TWPx1clifDeTL9A0DMsGn5xQATYSpNlv03_2K1ZPnUkDokU1xXXfpvrZBNkckStnLyUuc7q6g2uySFGePClu2NscBUtM?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2132,7 +2200,7 @@
     </Placemark>
     <Placemark>
       <name>19-24 мая, г.Николаев, промах</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZivGPFAaWkKwI9z5woKhHPaw4TSLJVdR8-9ZVO5TjjfTabYRmBRIS5BxL0FvR-ETCMxTINWXS50_vXRiUnonP7xuxh30rT3npzJBu5IXaBZ1wZcosyotTKhqd0O8AlsJhM9llPsP-japB0UnNR8Hlo7GdR4K6muEx180CEMOqA8wcujzZkylXyh-jbJCsbyxLnq5GgV88pG158HAIBO84qJM_AZTc-E5Kz4m-lIQC15CVVZadty_Mmdi9k?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Промах ракеты произошёл между 19 и 24 мая 2022г.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2022.05.20<br>Средства поражения: Ракеты<br>Ссылка: <br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjVckE7RufW2tD7uriL9KQl2uZtceG9cXg_4qSCqMywJ3l5W_A4mtcSlRXeRU4NCeE4R0gOIzYIt50pirwBbHndfPUF6lso0wzrfZdgAIl5ZcuAEtc9kg_Q-voA9uiRRUOVxbx8-xpSg9A56wSbitlyk8zuzbavTpJKbWzNIuhvBMkUDy4qsTLlC6frOtGhdQdKRgptNMzmsNtCmGFGwQuSOKAKPWFxFmC8SJCtHdkXMTYjox_pmmI-Ny8?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjn2WlXIoc04xioKqWZmYwg50MfGj0PbDU_W70aFFF6O9_5mwFLXNdQxOOTdWzw7CbcQUtlNuanvqcrKDIRBWlBXLjVlR7UJ8LQNvmARd0fa0PLvu5uWsdj3ZgG21G8CIvAIP3vdvGwrKgpD4ntZnZfAD5dE2HZwqppryKy5YbGGJD6X300LSp2bQPGr6mc7q6ldVfFDa97aZcbixVGlTo2u_yvypvXRBzZdFIjWqJXd3eyqEep1V_Sepo?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Промах ракеты произошёл между 19 и 24 мая 2022г.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2022.05.20<br>Средства поражения: Ракеты<br>Ссылка: <br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQDESSVTeGP6-GIot-MxViG3_HS4xeOaL-DM2Z6GzQUuYac5lLQrp0xxTgNutbZ3x0zULcqojhBO81umWPsg26w0fvNx1co6BQ5vEvUBBg22KRHb5r0joObhVhr21HNRYhqNs3_txgsiXxZ1ARJx7W1KazJ9uaMiHmcrm6A3nKlGYkogf73IzFlNIFGEtVzMONOjFUO1VDecD5WhmIsylqW2J3xghMbNWWNl23A--Zy0pSNPJXo7620Pw?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
       <styleUrl>#icon-1594-757575</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2151,7 +2219,7 @@
           <value/>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZivGPFAaWkKwI9z5woKhHPaw4TSLJVdR8-9ZVO5TjjfTabYRmBRIS5BxL0FvR-ETCMxTINWXS50_vXRiUnonP7xuxh30rT3npzJBu5IXaBZ1wZcosyotTKhqd0O8AlsJhM9llPsP-japB0UnNR8Hlo7GdR4K6muEx180CEMOqA8wcujzZkylXyh-jbJCsbyxLnq5GgV88pG158HAIBO84qJM_AZTc-E5Kz4m-lIQC15CVVZadty_Mmdi9k?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjVckE7RufW2tD7uriL9KQl2uZtceG9cXg_4qSCqMywJ3l5W_A4mtcSlRXeRU4NCeE4R0gOIzYIt50pirwBbHndfPUF6lso0wzrfZdgAIl5ZcuAEtc9kg_Q-voA9uiRRUOVxbx8-xpSg9A56wSbitlyk8zuzbavTpJKbWzNIuhvBMkUDy4qsTLlC6frOtGhdQdKRgptNMzmsNtCmGFGwQuSOKAKPWFxFmC8SJCtHdkXMTYjox_pmmI-Ny8?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjn2WlXIoc04xioKqWZmYwg50MfGj0PbDU_W70aFFF6O9_5mwFLXNdQxOOTdWzw7CbcQUtlNuanvqcrKDIRBWlBXLjVlR7UJ8LQNvmARd0fa0PLvu5uWsdj3ZgG21G8CIvAIP3vdvGwrKgpD4ntZnZfAD5dE2HZwqppryKy5YbGGJD6X300LSp2bQPGr6mc7q6ldVfFDa97aZcbixVGlTo2u_yvypvXRBzZdFIjWqJXd3eyqEep1V_Sepo?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQDESSVTeGP6-GIot-MxViG3_HS4xeOaL-DM2Z6GzQUuYac5lLQrp0xxTgNutbZ3x0zULcqojhBO81umWPsg26w0fvNx1co6BQ5vEvUBBg22KRHb5r0joObhVhr21HNRYhqNs3_txgsiXxZ1ARJx7W1KazJ9uaMiHmcrm6A3nKlGYkogf73IzFlNIFGEtVzMONOjFUO1VDecD5WhmIsylqW2J3xghMbNWWNl23A--Zy0pSNPJXo7620Pw?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2162,7 +2230,7 @@
     </Placemark>
     <Placemark>
       <name>март, г.Николаев промах</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiZsUiwDA0KZr36yE8eKeMZf8m7SYH1lcLvYeABP62uMA6R-s30sZ9J6CoGYwR4L_1z3o1ORkwpUNwlxh-wlneSnE3Y0Lslq6KICvQcyjg6ftckrgyWd1JLBgrUokOzio4S5XHXqHzlcpDNrpWSBAHGzbflIVCYMxSTOkzxEUJP5aDnbkgXcz5XOAiCUL5ZjtHLMK5PyNPXiqMhVqJhfdxF3vS0Z7V7rFHKLnwiqSy-vfYOCP-MaIvJRFU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Прилёт был до 15 марта, не смотря на промах часть зданий так же пострадало, а верхний ангар был позже демонтирован.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2022.03.01<br>Средства поражения: Ракеты<br>Ссылка: ]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNRr0VK5VRK5CXtb7vnrKZMW4uQ5q8nQ893Gh1hJCOA0ZavMGMrwwNnDJ5EnZvoaiNwouHRuSRBEKqBzT179v3TEW9fMPg0TybhFHMSix1GQiuwPKDgAKALy11BNqSVvk498L4lNd0MBF0KvLN5a5bmh4Di94oFXaLVcozRzNCOm97XgfKXquRgx6PwDXwNKav1hCG80Jof-95KexzUI1rBXuRjoIyoIo3gVwtwh-TuSrr55eFAvnI0Fg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Прилёт был до 15 марта, не смотря на промах часть зданий так же пострадало, а верхний ангар был позже демонтирован.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2022.03.01<br>Средства поражения: Ракеты<br>Ссылка: ]]></description>
       <styleUrl>#icon-1594-757575</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2181,7 +2249,7 @@
           <value/>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiZsUiwDA0KZr36yE8eKeMZf8m7SYH1lcLvYeABP62uMA6R-s30sZ9J6CoGYwR4L_1z3o1ORkwpUNwlxh-wlneSnE3Y0Lslq6KICvQcyjg6ftckrgyWd1JLBgrUokOzio4S5XHXqHzlcpDNrpWSBAHGzbflIVCYMxSTOkzxEUJP5aDnbkgXcz5XOAiCUL5ZjtHLMK5PyNPXiqMhVqJhfdxF3vS0Z7V7rFHKLnwiqSy-vfYOCP-MaIvJRFU?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNRr0VK5VRK5CXtb7vnrKZMW4uQ5q8nQ893Gh1hJCOA0ZavMGMrwwNnDJ5EnZvoaiNwouHRuSRBEKqBzT179v3TEW9fMPg0TybhFHMSix1GQiuwPKDgAKALy11BNqSVvk498L4lNd0MBF0KvLN5a5bmh4Di94oFXaLVcozRzNCOm97XgfKXquRgx6PwDXwNKav1hCG80Jof-95KexzUI1rBXuRjoIyoIo3gVwtwh-TuSrr55eFAvnI0Fg?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2337,7 +2405,7 @@
     </Placemark>
     <Placemark>
       <name>24 февраля, г. Чугуев, Аэродром</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgzD9zIe43nPybEp5L6x4iZjpjvBQGv25JyhVHntKJcY9ZX63ZwvEq3xqcJfZEE0RNq0idYPqf8BEk4ZYABoQbcF4cU6iN21YKKTjZtD42eWgxZM5omGPZTrMUN0177V4q4E3__HpJ6_vG21ibUwOo92wJKf_KeaLk5kVtZt3tkE3YNDmadAaK9AS9zqzJBsDy3zyipVds8J9duvAk3LQKcstfZrchLZMOBEtu-gINxLPMA9eb9Wm5XvyU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому  в г.Чугуев, Харьковской области 24 февраля 2022г.<br><br><br>Тип объекта: Аэродром<br>Дата: 2022.02.24<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1638]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhu1vsB7FqsSiML4wt-7XOfF8EYTaLMFqkWE3sXIECODdbEwxCBpusboaxYBubytQBssiw3jbqGSsm4cD8kjF_QSktvESb0LgWVRPRlbhQz4UfClAbDLaGVDF8u-0xWB4dx_mDzeDJaD5NMf-B5rxZAF94EZiT9Pm2NsAD2550iqur5Tz2uEMNF5ZvTwg4AMBhmTRGg1KV1fnaNZWNAUAKrlCItlfr4Zxj0bGZW67g4MHlZShIkJErQ_Vk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому  в г.Чугуев, Харьковской области 24 февраля 2022г.<br><br><br>Тип объекта: Аэродром<br>Дата: 2022.02.24<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1638]]></description>
       <styleUrl>#icon-1750-817717</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2358,7 +2426,7 @@
           <value>https://t.me/osint_alarm/1638</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgzD9zIe43nPybEp5L6x4iZjpjvBQGv25JyhVHntKJcY9ZX63ZwvEq3xqcJfZEE0RNq0idYPqf8BEk4ZYABoQbcF4cU6iN21YKKTjZtD42eWgxZM5omGPZTrMUN0177V4q4E3__HpJ6_vG21ibUwOo92wJKf_KeaLk5kVtZt3tkE3YNDmadAaK9AS9zqzJBsDy3zyipVds8J9duvAk3LQKcstfZrchLZMOBEtu-gINxLPMA9eb9Wm5XvyU?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhu1vsB7FqsSiML4wt-7XOfF8EYTaLMFqkWE3sXIECODdbEwxCBpusboaxYBubytQBssiw3jbqGSsm4cD8kjF_QSktvESb0LgWVRPRlbhQz4UfClAbDLaGVDF8u-0xWB4dx_mDzeDJaD5NMf-B5rxZAF94EZiT9Pm2NsAD2550iqur5Tz2uEMNF5ZvTwg4AMBhmTRGg1KV1fnaNZWNAUAKrlCItlfr4Zxj0bGZW67g4MHlZShIkJErQ_Vk?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2369,7 +2437,7 @@
     </Placemark>
     <Placemark>
       <name>24 февраля, г. Чугуев, Склад боеприпасов </name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh7nB8OUyZEPurtXbFfUcRpgi2EXZNiu4R1dCa801fXM45llSfbG2ttBElrummlwPsjU_UaHRruglj-U0SrjFSufT8uLYi20zVIMuBWNWgY5FuDEeaJLk_c6aseiGtpq2iUmHkaEaQOJP-L815h38FSOS6L5GxrHOKBPRLrwQhawBXn6kgxKzFzVpTppPifIqXQHD8XqDZ9nAl4C1mGSDA_7CrczSmzNtnswZXZtcn3uWbxbIEf6tnOeN8?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по складу боеприпасов в г.Чугуев, Харьковской области 24 февраля 2022г.<br><br><br>Тип объекта: Склад боеприпасов <br>Дата: 2022.02.24<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1638]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjD2IS42M_hBG_rYPxOPGmxERc2EQs9RL8ucyICjjZKTC8s9PTK2Of0Du23lH4DiCYrokIHzNHv438NQOWzFUYzJd0JCcE3275qiYrpJWBgDI9Br4sw_SjOLbxhclNzDLXjN15PtC1By41czWVv6AeIROqtTQi-WAYCMUK_VO287j76VFoG30Jm0vD0PkMUBbUMR1jtJcm12qgd8Wym0DrNpCCCrElPmyyjgg6o5az5mY61H7ggX-cHhHA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по складу боеприпасов в г.Чугуев, Харьковской области 24 февраля 2022г.<br><br><br>Тип объекта: Склад боеприпасов <br>Дата: 2022.02.24<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1638]]></description>
       <styleUrl>#icon-1564-F57C00</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2390,7 +2458,7 @@
           <value>https://t.me/osint_alarm/1638</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh7nB8OUyZEPurtXbFfUcRpgi2EXZNiu4R1dCa801fXM45llSfbG2ttBElrummlwPsjU_UaHRruglj-U0SrjFSufT8uLYi20zVIMuBWNWgY5FuDEeaJLk_c6aseiGtpq2iUmHkaEaQOJP-L815h38FSOS6L5GxrHOKBPRLrwQhawBXn6kgxKzFzVpTppPifIqXQHD8XqDZ9nAl4C1mGSDA_7CrczSmzNtnswZXZtcn3uWbxbIEf6tnOeN8?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjD2IS42M_hBG_rYPxOPGmxERc2EQs9RL8ucyICjjZKTC8s9PTK2Of0Du23lH4DiCYrokIHzNHv438NQOWzFUYzJd0JCcE3275qiYrpJWBgDI9Br4sw_SjOLbxhclNzDLXjN15PtC1By41czWVv6AeIROqtTQi-WAYCMUK_VO287j76VFoG30Jm0vD0PkMUBbUMR1jtJcm12qgd8Wym0DrNpCCCrElPmyyjgg6o5az5mY61H7ggX-cHhHA?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2401,7 +2469,7 @@
     </Placemark>
     <Placemark>
       <name>26 апреля, г. Чугуев, Аэродром</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgPF31UFconyLdB5gCSaHN_MLwVOqIkXryzqs1m9O9WxC4rHEgmbcc4sIk8bBvGBNVuTB8MFJpXvvu7lScTayDjwofq14rcFh4HqrBMMK2zTZfUJ6z38dqapmA7bTtl3Ycua58wms4eqr71K-Sr-EJASH4dPMyX6zx4vRa6k0qFBD4Ho_AIJdoulgCsVUfZXY4bRx74y0UhtQQjAzmBCb0CARUb4m3oZkmfm3EIcP0BZoXqHzuBtzTfGFc?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому в г.Чугуев, Харьковской области между 26 и 28 апреля 2022г.<br><br><br>Тип объекта: Аэродром<br>Дата: 2022.04.26<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1643]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiZzqZs5aOmuDjCFld9RxHRM1G18DKEDIcKCN2VnGEctrn9Vx7HSUIPAVO6xKKeLRiWpkaR0ZkKlIM62HHwPP-oumKm5sL2091OrElCAJMlYHqz0imMkaVnwoNP8T77WrkjGmb9l5wuzI8eUFZKcwpjDsYS5AmHY4MMwDpenclBf0cmYmwZLOeKUtWv2Sc-nCsghRoNjIGNP1KAjf3nS8C8Ac07kIqE1vvLuQbWMdqqA2-Mc7nCxk6AZVU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому в г.Чугуев, Харьковской области между 26 и 28 апреля 2022г.<br><br><br>Тип объекта: Аэродром<br>Дата: 2022.04.26<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1643]]></description>
       <styleUrl>#icon-1750-097138</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2422,7 +2490,7 @@
           <value>https://t.me/osint_alarm/1643</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgPF31UFconyLdB5gCSaHN_MLwVOqIkXryzqs1m9O9WxC4rHEgmbcc4sIk8bBvGBNVuTB8MFJpXvvu7lScTayDjwofq14rcFh4HqrBMMK2zTZfUJ6z38dqapmA7bTtl3Ycua58wms4eqr71K-Sr-EJASH4dPMyX6zx4vRa6k0qFBD4Ho_AIJdoulgCsVUfZXY4bRx74y0UhtQQjAzmBCb0CARUb4m3oZkmfm3EIcP0BZoXqHzuBtzTfGFc?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiZzqZs5aOmuDjCFld9RxHRM1G18DKEDIcKCN2VnGEctrn9Vx7HSUIPAVO6xKKeLRiWpkaR0ZkKlIM62HHwPP-oumKm5sL2091OrElCAJMlYHqz0imMkaVnwoNP8T77WrkjGmb9l5wuzI8eUFZKcwpjDsYS5AmHY4MMwDpenclBf0cmYmwZLOeKUtWv2Sc-nCsghRoNjIGNP1KAjf3nS8C8Ac07kIqE1vvLuQbWMdqqA2-Mc7nCxk6AZVU?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2433,7 +2501,7 @@
     </Placemark>
     <Placemark>
       <name>29 апреля, г. Чугуев, Аэродром</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiJXFSHHNLxjceqtWfoJyD_enhzaHCmXFzJ43HvK4PudmE41TQaWj72DbcU18aDhvhbuXhE-KcrfhVZ0WVe6Q7wT1NAtG3aqhD7nkchqPBpODpyyI4uTdJTBa65Y_qVkwUCMwVf3Xz4B7socukzWf1XyF9mUN9epZDIMJw4siSx2sZbADNTFgluBYJuCgTrzd0iIWyuaHMsI1FIZptB8N5GgTbyerSy-pvfKS6d3401juKIGepoo8lOgsM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому в г. Чугуев 29 апреля 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.04.29<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1643]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi0q0_OddEMWzoFwagWUi44zipT8KYrErjlnsUGD19aXzPBs0luTSPISYqJ5TTWL0wrEZ6hTDeRgf62sSv92IlkVKr-HX1rskWx7c-bCR-NLwaZGTjQWRcLG-C1x3gkAy4VGpO5al72HFpHocC7TfEdX9FsOESDAo1AETsfue3VGpacIji4e8dRpD3y-3YvpTZEf6SuQIfXeXx2K_n41ScakgZ7RWukaxwVv97NttFuWH72ddnVYbQ06H8?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому в г. Чугуев 29 апреля 2022г.<br><br><br>Тип объекта: Предприятие ВПК<br>Дата: 2022.04.29<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1643]]></description>
       <styleUrl>#icon-1693-FF5252</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2454,7 +2522,7 @@
           <value>https://t.me/osint_alarm/1643</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiJXFSHHNLxjceqtWfoJyD_enhzaHCmXFzJ43HvK4PudmE41TQaWj72DbcU18aDhvhbuXhE-KcrfhVZ0WVe6Q7wT1NAtG3aqhD7nkchqPBpODpyyI4uTdJTBa65Y_qVkwUCMwVf3Xz4B7socukzWf1XyF9mUN9epZDIMJw4siSx2sZbADNTFgluBYJuCgTrzd0iIWyuaHMsI1FIZptB8N5GgTbyerSy-pvfKS6d3401juKIGepoo8lOgsM?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi0q0_OddEMWzoFwagWUi44zipT8KYrErjlnsUGD19aXzPBs0luTSPISYqJ5TTWL0wrEZ6hTDeRgf62sSv92IlkVKr-HX1rskWx7c-bCR-NLwaZGTjQWRcLG-C1x3gkAy4VGpO5al72HFpHocC7TfEdX9FsOESDAo1AETsfue3VGpacIji4e8dRpD3y-3YvpTZEf6SuQIfXeXx2K_n41ScakgZ7RWukaxwVv97NttFuWH72ddnVYbQ06H8?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2465,7 +2533,7 @@
     </Placemark>
     <Placemark>
       <name>27 февраля, г. Чугуев, Склад боеприпасов</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjX786fTPsN-3nIcrJW_55ObolrBJG79RFP4vOgvbcNJ-9zPzaXFUvzn17T5yD1pJLcWZw8zFnhQDcf51Dx4WNL6Ozq9pZXUcOsoBt_LNWHYvI8aZ2gFuNIGOZh5EUAvF4ftlKBfygVpwqKl6xXr8p4fzAH0zoJfgMfD4ZTMNTggxekLxWs2exKIkLYLnnl-fKu3vr0xQM85vnvWSDYqw1wuH2GqNhl7nKf3HI-WTi-swBhLvhGpA89IOE?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по складу боеприпасов у г.Чугуев, Харьковской области 1 марта 2022г.<br><br><br>Тип объекта: Склад боеприпасов<br>Дата: 2022.03.01<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1646]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiBJ3xAT1RAq54rm6Ms1namF8PAMkU2PUJf7CW0_1jTYmHInewb5mD0Qnb2UuP9wWv3-l6-jaWHIVxSZSdgvrpjImsuDLssulYQb7181g_dimUDtewCD2tRUJljarjoThMIcMFaFws3yv7yON_laRHqU5AujNTTlmI9l_d6OhLwNzHdKf_ROzfxCGthQcLScie847pBNVx3FdVKVW1UB3JucAEwKbt5-WbuVu7dagIWQMth8tK6Uq4-498?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по складу боеприпасов у г.Чугуев, Харьковской области 1 марта 2022г.<br><br><br>Тип объекта: Склад боеприпасов<br>Дата: 2022.03.01<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1646]]></description>
       <styleUrl>#icon-1564-FFEA00</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2486,7 +2554,7 @@
           <value>https://t.me/osint_alarm/1646</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjX786fTPsN-3nIcrJW_55ObolrBJG79RFP4vOgvbcNJ-9zPzaXFUvzn17T5yD1pJLcWZw8zFnhQDcf51Dx4WNL6Ozq9pZXUcOsoBt_LNWHYvI8aZ2gFuNIGOZh5EUAvF4ftlKBfygVpwqKl6xXr8p4fzAH0zoJfgMfD4ZTMNTggxekLxWs2exKIkLYLnnl-fKu3vr0xQM85vnvWSDYqw1wuH2GqNhl7nKf3HI-WTi-swBhLvhGpA89IOE?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiBJ3xAT1RAq54rm6Ms1namF8PAMkU2PUJf7CW0_1jTYmHInewb5mD0Qnb2UuP9wWv3-l6-jaWHIVxSZSdgvrpjImsuDLssulYQb7181g_dimUDtewCD2tRUJljarjoThMIcMFaFws3yv7yON_laRHqU5AujNTTlmI9l_d6OhLwNzHdKf_ROzfxCGthQcLScie847pBNVx3FdVKVW1UB3JucAEwKbt5-WbuVu7dagIWQMth8tK6Uq4-498?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -2758,7 +2826,7 @@
     </Placemark>
     <Placemark>
       <name>28 февраля, г. Вознесенск, Аэродром</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjmF4H1z2BW4oTVM29L6VkRitp3np-MEZJ_xkVbPX8OtY8FU5YwDHX-4s6ZIEmXygETM-TFoxzh1W5neUuiOkxTH2ZDlJ7ykb7pyewMiyyqCkT3o-RXMKwhUMh39-xHNTkOaZir5otiX7fxVj-H45ermwelSHbV-W7Nreymrab66c4JZ5EmjYtVqcfrrWspQ5ph3AWfWqfSNkpAhg9U3wdCpqhzYbwIhqaZZrW2o4b9G39f-6giW2K821I?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому у г.Вознесенск, Одесской области между 28 февраля и 10 марта 2022г.<br><br><br>Тип объекта: Аэродром<br>Дата: 2022.02.28<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1697]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgR8iIZoXpfmxuOhmkDqpz3vfVx6TeqO9f5GIww4I1BV4t-89QsUckCjEHxAPkr0f_yq5mNRAQ-t49NerIri76UWpGPUF6W28ohienYMllSBaOG_goeZQxIGLENk_b6zWdsfS9eSuVu5fwNc70TAahoVjnh9RCfqOnydEJG9bnFnSMMlzOm0PwLaHdz8764i68v_UTvsBYk6zzIXS8eHIynAhRLpdcN4-iVvCvghiSnjIJfqxKMwWMAGEY?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому у г.Вознесенск, Одесской области между 28 февраля и 10 марта 2022г.<br><br><br>Тип объекта: Аэродром<br>Дата: 2022.02.28<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1697]]></description>
       <styleUrl>#icon-1750-880E4F</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -2779,7 +2847,7 @@
           <value>https://t.me/osint_alarm/1697</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjmF4H1z2BW4oTVM29L6VkRitp3np-MEZJ_xkVbPX8OtY8FU5YwDHX-4s6ZIEmXygETM-TFoxzh1W5neUuiOkxTH2ZDlJ7ykb7pyewMiyyqCkT3o-RXMKwhUMh39-xHNTkOaZir5otiX7fxVj-H45ermwelSHbV-W7Nreymrab66c4JZ5EmjYtVqcfrrWspQ5ph3AWfWqfSNkpAhg9U3wdCpqhzYbwIhqaZZrW2o4b9G39f-6giW2K821I?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgR8iIZoXpfmxuOhmkDqpz3vfVx6TeqO9f5GIww4I1BV4t-89QsUckCjEHxAPkr0f_yq5mNRAQ-t49NerIri76UWpGPUF6W28ohienYMllSBaOG_goeZQxIGLENk_b6zWdsfS9eSuVu5fwNc70TAahoVjnh9RCfqOnydEJG9bnFnSMMlzOm0PwLaHdz8764i68v_UTvsBYk6zzIXS8eHIynAhRLpdcN4-iVvCvghiSnjIJfqxKMwWMAGEY?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -3254,7 +3322,7 @@
     </Placemark>
     <Placemark>
       <name>25 февраля, н.п. Качановка, Газовая инфраструктура</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhuDQZFe-Ixdok6YRzbaD1kPDZJcEtQLhRbtfoiCEEL2UJe8Urh-cktUvrkTM52b2ZoD1G8fXLUOO8xJvF-zS87H9J6Zr1CoYYUfYmr9WGARgKp7c3DwkJGN2JX4RMBSLT3Z9a1sOjpXznQEDC-wluDV4cU7Gtmd4PCsDGu7EdcdiaHTs4Y7EuCeJHHoLv6k_V0GGIEPgov1bItiM2d7BQZIkz-Ed8YuQd4ZTcD0AQ_Wkxup7RpBHB8wSg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по газовой инфраструктуре у н.п.Качановка, Сумской области в ночь на 25 февраля 2022г.<br>Тип объекта: Газовая инфраструктура<br>Дата: 2022.02.25<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1977]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhH5j41Ni1Hik_Y8k8nUn0LhaOEVlUNOMpmfDlBm2-FeevFmgdK2TBEFa_XvY3ReWcAP2z00LeRBuXcVN9x8YzcWAi-vTxgElU6JOuUTWdomAlf5JCiCn8D0QE2ZZ7tOVeS0mOglOhUDabg8fEZS9V872UL54uVmEozpLd__99mGfTNVDsgiaJTHyQG8E3uh5JEjB688-I8mDUDUnVpBxdzjoH4BvqMhUhull0rdY6M1QFASbjlH_W4ySQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по газовой инфраструктуре у н.п.Качановка, Сумской области в ночь на 25 февраля 2022г.<br>Тип объекта: Газовая инфраструктура<br>Дата: 2022.02.25<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1977]]></description>
       <styleUrl>#icon-1702-0097A7</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -3273,7 +3341,7 @@
           <value>https://t.me/osint_alarm/1977</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhuDQZFe-Ixdok6YRzbaD1kPDZJcEtQLhRbtfoiCEEL2UJe8Urh-cktUvrkTM52b2ZoD1G8fXLUOO8xJvF-zS87H9J6Zr1CoYYUfYmr9WGARgKp7c3DwkJGN2JX4RMBSLT3Z9a1sOjpXznQEDC-wluDV4cU7Gtmd4PCsDGu7EdcdiaHTs4Y7EuCeJHHoLv6k_V0GGIEPgov1bItiM2d7BQZIkz-Ed8YuQd4ZTcD0AQ_Wkxup7RpBHB8wSg?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhH5j41Ni1Hik_Y8k8nUn0LhaOEVlUNOMpmfDlBm2-FeevFmgdK2TBEFa_XvY3ReWcAP2z00LeRBuXcVN9x8YzcWAi-vTxgElU6JOuUTWdomAlf5JCiCn8D0QE2ZZ7tOVeS0mOglOhUDabg8fEZS9V872UL54uVmEozpLd__99mGfTNVDsgiaJTHyQG8E3uh5JEjB688-I8mDUDUnVpBxdzjoH4BvqMhUhull0rdY6M1QFASbjlH_W4ySQ?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -3557,7 +3625,7 @@
     </Placemark>
     <Placemark>
       <name>4 февраля, н.п. Губиниха, Нефтебаза</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhagItJ3aZiRAd40jcEihsubESeMj6Mvm4XWthQUU5QreQe4eo8ym0is1A8peZltN4k-xqZrGuvlSuWnMXAtsDu3uW4J0pEHxcB9kkzYVc1ySWsTasLp2Fn4kmhpku9vWUUAPnsVA_cxnpUuBtzkf6xIPZtdUkUs1jgJIJ1hz1_9JS_rOUAAmxYovWhRPepabhQxrvqARCO01uX4hb2beEWFLOsa1CSpsYSvY6ivQ2hizCUCvtiA02xIMM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по нефтебазе в н.п.Губиниха, Днепропетровской области 4 февраля 2026г.<br>Тип объекта: Склад ГСМ<br>Дата: 2026.02.04<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2164]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjghyY-xWOshJdkZh6_oeTKSnNLVrlB_sj-84Y5EcYs--5gjT3atnytDww4HqxUhM7kkPni6EsdOvrs1IsJrhEZ0Kle8rgUH0K4hi3kklakULDJz27ohRb5h0ZbN4fC1aTsFLgEGxLdYtU3Ukq2nux1XsM7Y3KXnUxTGJR0sEdCzABSvVXkcqA_N7lDMyqjmqEHes6FIEP5JtrDiCIMv7HAywgGYvny9aYblIhW8xzj5u3v_O-JupjBgJo?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по нефтебазе в н.п.Губиниха, Днепропетровской области 4 февраля 2026г.<br>Тип объекта: Склад ГСМ<br>Дата: 2026.02.04<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2164]]></description>
       <styleUrl>#icon-1581-424242</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -3576,7 +3644,7 @@
           <value>https://t.me/osint_alarm/2164</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhagItJ3aZiRAd40jcEihsubESeMj6Mvm4XWthQUU5QreQe4eo8ym0is1A8peZltN4k-xqZrGuvlSuWnMXAtsDu3uW4J0pEHxcB9kkzYVc1ySWsTasLp2Fn4kmhpku9vWUUAPnsVA_cxnpUuBtzkf6xIPZtdUkUs1jgJIJ1hz1_9JS_rOUAAmxYovWhRPepabhQxrvqARCO01uX4hb2beEWFLOsa1CSpsYSvY6ivQ2hizCUCvtiA02xIMM?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjghyY-xWOshJdkZh6_oeTKSnNLVrlB_sj-84Y5EcYs--5gjT3atnytDww4HqxUhM7kkPni6EsdOvrs1IsJrhEZ0Kle8rgUH0K4hi3kklakULDJz27ohRb5h0ZbN4fC1aTsFLgEGxLdYtU3Ukq2nux1XsM7Y3KXnUxTGJR0sEdCzABSvVXkcqA_N7lDMyqjmqEHes6FIEP5JtrDiCIMv7HAywgGYvny9aYblIhW8xzj5u3v_O-JupjBgJo?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -3946,7 +4014,7 @@
     <Placemark>
       <name>16 сентября, г. Харьков, Промах</name>
       <description><![CDATA[описание: Неудачный ракетный удар в г.Харьков, Харьковской области, предположительно, 16 сентября 2022г.<br><br>Возможно, пытались попасть в бывшее предприятие "ИнтерАМИ-интерьер"<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2022.09.16<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/6640]]></description>
-      <styleUrl>#icon-1594-BDBDBD</styleUrl>
+      <styleUrl>#icon-1594-757575</styleUrl>
       <ExtendedData>
         <Data name="описание">
           <value><![CDATA[Неудачный ракетный удар в г.Харьков, Харьковской области, предположительно, 16 сентября 2022г.
@@ -4536,6 +4604,152 @@
       <Point>
         <coordinates>
           36.304926,49.977762,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>27 сентября, г. Харьков, ЖД инфраструктура</name>
+      <description><![CDATA[описание: Ракетный удар по ЖД инфраструктуре в г.Харьков, Харьковской области ночью 27 сентября 2022г.<br><br>Вследствие атаки была уничтожена часть здания локомотивного депо "Харьков-сортировочный". <br>Тип объекта: ЖД инфраструктура<br>Дата: 2022.09.27<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/6936]]></description>
+      <styleUrl>#icon-1716-1A237E</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Ракетный удар по ЖД инфраструктуре в г.Харьков, Харьковской области ночью 27 сентября 2022г.
+
+Вследствие атаки была уничтожена часть здания локомотивного депо "Харьков-сортировочный". ]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>ЖД инфраструктура</value>
+        </Data>
+        <Data name="Дата">
+          <value>2022.09.27</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/6936</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          36.181215,50.0298439,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>18 октября, г. Харьков, Склад</name>
+      <description><![CDATA[описание: Ракетный удар по складу в г.Харьков, Харьковской области 18 октября 2022г.<br><br>В результате атаки было сильно повреждено складское помещение на ЖД станции "Харьковск-Лиски". Здание отремонтировано не было.<br>Тип объекта: Склад<br>Дата: 2022.10.18<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/6940]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Ракетный удар по складу в г.Харьков, Харьковской области 18 октября 2022г.
+
+В результате атаки было сильно повреждено складское помещение на ЖД станции "Харьковск-Лиски". Здание отремонтировано не было.]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2022.10.18</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/6940</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          36.2378746,49.9590303,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>4 мая, г. Днепропетровск, Мост</name>
+      <description><![CDATA[описание: Ракетный удар по мосту в г.Днепропетровск, Днепропетровской области 4 мая 2022г.<br><br>В результате атаки был повреждён автомобильный мост "Амурский"<br>Тип объекта: Мост<br>Дата: 2022.05.04<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/7314]]></description>
+      <styleUrl>#icon-1528-757575</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Ракетный удар по мосту в г.Днепропетровск, Днепропетровской области 4 мая 2022г.
+
+В результате атаки был повреждён автомобильный мост "Амурский"]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Мост</value>
+        </Data>
+        <Data name="Дата">
+          <value>2022.05.04</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7314</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          35.0235286,48.4824305,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>26 июня, г. Черкассы, Мост</name>
+      <description><![CDATA[описание: Ракетный удар по мосту у г.Черкассы, Черкасской области 26 июня 2022г.<br><br>Одна крылатая ракета не попала в цель и упала рядом с постом военизированной охраны ЖД моста. Единственный урон, который был ею нанесён - снесённая ударной волной крыша будки сторожа. <br>Вторая ракета попала в ЖД полотно и временно вывела в ремонт его участок.<br>Тип объекта: Мост<br>Дата: 2022.06.26<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/7316]]></description>
+      <styleUrl>#icon-1528-757575</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Ракетный удар по мосту у г.Черкассы, Черкасской области 26 июня 2022г.
+
+Одна крылатая ракета не попала в цель и упала рядом с постом военизированной охраны ЖД моста. Единственный урон, который был ею нанесён - снесённая ударной волной крыша будки сторожа. 
+Вторая ракета попала в ЖД полотно и временно вывела в ремонт его участок.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Мост</value>
+        </Data>
+        <Data name="Дата">
+          <value>2022.06.26</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7316</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          32.0346108,49.4751493,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>5 декабря, г. Кривой Рог, Предприятие</name>
+      <description><![CDATA[описание: Ракетный удар по предприятию в г.Кривой Рог, Днепропетровской области 5 декабря 2022г.<br><br>В результате налёта был сильно повреждён склад готовой продукции сортопрокатного цеха №2 на территории металлургического комбината компании "АрселорМиттал".<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2022.12.05<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/7361]]></description>
+      <styleUrl>#icon-1565-FBC02D</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Ракетный удар по предприятию в г.Кривой Рог, Днепропетровской области 5 декабря 2022г.
+
+В результате налёта был сильно повреждён склад готовой продукции сортопрокатного цеха №2 на территории металлургического комбината компании "АрселорМиттал".]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2022.12.05</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7361</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.3674236,47.8721635,0
         </coordinates>
       </Point>
     </Placemark>
