@@ -544,7 +544,14 @@ function initMeasureControl() {
 			color: THEME.colors.rulerLine, // Solid line color
 			weight: 2,                  // Solid line weight
 			pane: 'drawPane'
-        }
+        },
+		// Круглые метки точек линейки тоже кладём в drawPane (выше KML-панелей):
+		// иначе они рисуются на стандартной overlay-pane (z 400) и прячутся
+		// под полигонами городов, а не видны при измерении.
+		startCircle:    { color: '#000', weight: 1, fillColor: '#0f0', fillOpacity: 1, radius: 3, pane: 'drawPane' },
+		intermedCircle: { color: '#000', weight: 1, fillColor: '#ff0', fillOpacity: 1, radius: 3, pane: 'drawPane' },
+		currentCircle:  { color: '#000', weight: 1, fillColor: '#f0f', fillOpacity: 1, radius: 6, pane: 'drawPane' },
+		endCircle:      { color: '#000', weight: 1, fillColor: '#f00', fillOpacity: 1, radius: 3, pane: 'drawPane' }
     };
 
     if (!window.measureControl) {
@@ -672,11 +679,15 @@ const nonInteractivePane = map.createPane('nonInteractive');
 nonInteractivePane.style.zIndex = 400; // ниже интерактивной
 
 // Панели KML-векторов (детерминированный порядок, не зависит от момента добавления):
-// Control-зоны < линейка (drawPane) < постоянные полигоны < линии < точки (pointsPane, 500)
+// Control-зоны (405) < постоянные полигоны (410) < линии (420) < точки линейки (drawPane, 425) < точки (pointsPane, 500)
+// drawPane лежит ВЫШЕ KML-слоёв, чтобы точки линейки (PolylineMeasure) были видны
+// поверх полигонов городов. Сама линия линейки остаётся на стандартной overlay-pane:
+// плагин из CDN не применяет option `pane` к линиям, поэтому под полупрозрачной
+// заливкой полигонов она видна приглушённо (точки и подписи — поверх).
 const vectorControlPane = map.createPane('vectorControl');
 vectorControlPane.style.zIndex = 405;
 const drawPane = map.createPane('drawPane');
-drawPane.style.zIndex = 407;
+drawPane.style.zIndex = 425;
 const vectorPolyPane = map.createPane('vectorPoly');
 vectorPolyPane.style.zIndex = 410;
 const vectorLinesPane = map.createPane('vectorLines');
@@ -808,7 +819,8 @@ if (new URLSearchParams(window.location.search).has('directions') && typeof omni
         map.on('zoomend', updateDirectionLabelVisibility);
         if (typeof urlCoords === 'undefined' || !urlCoords) {
             const bounds = this.getBounds && this.getBounds();
-            if (bounds && bounds.isValid()) map.fitBounds(bounds, { padding: [20, 20] });
+            // Фиксированный стартовый масштаб: дальше пользователь зумит сам.
+            if (bounds && bounds.isValid()) map.setView(bounds.getCenter(), 8);
         }
     });
 
@@ -857,6 +869,58 @@ if (new URLSearchParams(window.location.search).has('regions')) {
 
     let regionsStats = null;
     let regionsLayer = null;
+    let poltavaTooltip = null;
+
+    function regionById(list, id) {
+        return (list || []).filter(function (item) { return item.id === id; })[0] || null;
+    }
+
+    // «Итого» в таблице областей: средневзвешенная доля по площади группы.
+    function regionGroupTotalShare(period) {
+        if (!regionsStats || !period) return null;
+        const group = (regionsStats.regionGroups || []).filter(function (item) { return item.total; })[0];
+        if (!group) return null;
+        let sum = 0;
+        let area = 0;
+        (group.regions || []).forEach(function (id) {
+            const region = regionById(regionsStats.regions, id);
+            const item = regionById(period.regions, id);
+            const regionArea = region ? Number(region.areaKm2) || 0 : 0;
+            if (!item || regionArea <= 0) return;
+            sum += Number(item.share) * regionArea;
+            area += regionArea;
+        });
+        return area ? sum / area : null;
+    }
+
+    function updatePoltavaLabel() {
+        if (!regionsStats) return;
+        const periods = Array.isArray(regionsStats.periods) ? regionsStats.periods : [];
+        const period = periods.length ? periods[periods.length - 1] : null;
+        const share = regionGroupTotalShare(period);
+        if (share == null) return;
+        let html = '<div class="direction-label-inner"><b>Итого</b>';
+        if (period) {
+            html += '<span class="direction-label-period">' + regionEscape(period.label) + '</span>';
+        }
+        html += '<span class="region-total-text">Площадь ЛДНР, Запорожской и Херсонской '
+            + 'областей, находящаяся под контролем ВС РФ, от общей составляет <b>'
+            + regionNumber.format(share) + ' %</b>.</span></div>';
+        if (!poltavaTooltip) {
+            poltavaTooltip = L.tooltip({
+                permanent: true,
+                direction: 'top',
+                className: 'region-label region-label-total',
+                opacity: 0.97,
+                interactive: false
+            }).setLatLng([49.610710, 34.145508]).addTo(map);
+        }
+        poltavaTooltip.setContent(html);
+        const element = poltavaTooltip.getElement();
+        if (element) {
+            element.style.display = map.getZoom() >= regionLabelMinZoom ? '' : 'none';
+        }
+    }
 
     // Цвет группы областей: все области группы рисуются одним цветом группы.
     // Палитры приходят из stats.json (regionGroups), чтобы карта и статистика
@@ -950,6 +1014,11 @@ if (new URLSearchParams(window.location.search).has('regions')) {
             }
         });
 
+        if (poltavaTooltip) {
+            const element = poltavaTooltip.getElement();
+            if (element) element.style.display = show ? '' : 'none';
+        }
+
         const hint = document.querySelector('.region-hint');
         if (hint) {
             hint.textContent = (period ? 'Статистика областей за ' + period.label : 'Статистика областей') + ': приблизьте карту';
@@ -987,7 +1056,8 @@ if (new URLSearchParams(window.location.search).has('regions')) {
 
             if (typeof urlCoords === 'undefined' || !urlCoords) {
                 const bounds = layer.getBounds();
-                if (bounds && bounds.isValid()) map.fitBounds(bounds, { padding: [20, 20] });
+                // Фиксированный стартовый масштаб: дальше пользователь зумит сам.
+                if (bounds && bounds.isValid()) map.setView(bounds.getCenter(), 8);
             }
         }
         hideDuplicatePermanentLayers();
@@ -1000,6 +1070,7 @@ if (new URLSearchParams(window.location.search).has('regions')) {
         .then(function (response) { return response.ok ? response.json() : null; })
         .then(function (data) {
             regionsStats = data;
+            updatePoltavaLabel();
             if (regionsLayer) {
                 applyRegionColors();
                 updateRegionLabels();
