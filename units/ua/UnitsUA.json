@@ -10036,8 +10036,8 @@
    "type": "message",
    "date": "2026-03-17T17:46:41",
    "date_unixtime": "1773758801",
-   "edited": "2026-12-01T22:34:41",
-   "edited_unixtime": "1796153681",
+   "edited": "2026-12-05T01:57:42",
+   "edited_unixtime": "1796425062",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/76.png",
@@ -10103,6 +10103,11 @@
     {
      "type": "link",
      "text": "https://www.instagram.com/81gonta"
+    },
+    "\nИнст ",
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/krila.pomsty_2.81"
     },
     "\n\nСостав\n1-й аэромобильный батальон \n2-й аэромобильный батальон \n3-й аэромобильный батальон \n90-й отдельный аэромобильный батальон \nСамоходный артиллерийский дивизион (?)\nАртиллерийский дивизион\nРеактивный артиллерийский дивизион\nТанковый батальон \nЗенитный ракетно-артиллерийский дивизион \nБатальон беспилотных систем «Г’ОНТА»\n\nВооружение\n\nББМ\nM1126 «Stryker»\nPuma\nКозак-2\nСаксон\nHMMWV\n\nСАУ и буксируемая артиллерия \n122-мм гаубица Д-30\n122-мм САУ 2С1 «Гвоздика» (?)\n\nРСЗО\nБМ-21 «Град»\n\nТяжёлая бронетехника\nТ-72(Б/Б3)\nТ-80БВ (?)\n\n",
     {
@@ -10213,6 +10218,14 @@
     {
      "type": "link",
      "text": "https://www.instagram.com/81gonta"
+    },
+    {
+     "type": "plain",
+     "text": "\nИнст "
+    },
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/krila.pomsty_2.81"
     },
     {
      "type": "plain",
@@ -39363,6 +39376,67 @@
     {
      "type": "hashtag",
      "text": "#Пк_33"
+    }
+   ]
+  },
+  {
+   "id": 424,
+   "type": "message",
+   "date": "2026-12-05T01:58:13",
+   "date_unixtime": "1796425093",
+   "edited": "2026-12-05T02:05:10",
+   "edited_unixtime": "1796425510",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/424.png",
+   "file_name": "424.png",
+   "file_size": 114527,
+   "thumbnail": "files/424.png_thumb.jpg",
+   "thumbnail_file_size": 21901,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:424\n\n81-я отдельная аэромобильная бригада. 2 аэромобильный батальон\n\nОписание\n2-й аеромобільний батальйон\n\nИнст ",
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/battalion2.81?knvt=MWJ5a2pvODRjc3F3ZA=="
+    },
+    "\nИнст ",
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/krila.pomsty_2.81?hvrq=ZmltdDlzYzNsdGx3"
+    },
+    "\n\nСостав\nРота беспилотных систем «Крила Помсти»\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_81"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:424\n\n81-я отдельная аэромобильная бригада. 2 аэромобильный батальон\n\nОписание\n2-й аеромобільний батальйон\n\nИнст "
+    },
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/battalion2.81?knvt=MWJ5a2pvODRjc3F3ZA=="
+    },
+    {
+     "type": "plain",
+     "text": "\nИнст "
+    },
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/krila.pomsty_2.81?hvrq=ZmltdDlzYzNsdGx3"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\nРота беспилотных систем «Крила Помсти»\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_81"
     }
    ]
   }
