@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:57:41.821Z",
+  "generatedAt": "2026-12-07T10:56:58.475Z",
   "generator": "post_helper",
   "source": {
     "dataset": "ControlZones",
@@ -43,7 +43,7 @@
   },
   "snapshotCount": 40,
   "firstSnapshot": "2023-10-06",
-  "lastSnapshot": "2026-12-03",
+  "lastSnapshot": "2026-12-07",
   "periods": [
     {
       "id": "2023-10",
@@ -7233,17 +7233,17 @@
       "label": "Декабрь 2026",
       "from": "2026-12-01",
       "fromName": "Control_26_12_01.kml",
-      "to": "2026-12-03",
-      "toName": "Control_26_12_03.kml",
-      "days": 2,
-      "daysCount": 2,
+      "to": "2026-12-07",
+      "toName": "Control_26_12_07.kml",
+      "days": 6,
+      "daysCount": 6,
       "partial": true,
-      "rate": 5.59,
+      "rate": -0.71,
       "areaFrom": 454973.84,
-      "areaTo": 454985.01,
-      "gain": 25.45,
-      "loss": 14.27,
-      "net": 11.18,
+      "areaTo": 454969.57,
+      "gain": 76.35,
+      "loss": 80.61,
+      "net": -4.26,
       "micro": {
         "gain": 0,
         "loss": 0,
@@ -7251,35 +7251,35 @@
         "lossCount": 0
       },
       "components": {
-        "gain": 13,
-        "loss": 14
+        "gain": 27,
+        "loss": 27
       },
       "raw": {
-        "gain": 25.45,
-        "loss": 14.27,
-        "net": 11.18
+        "gain": 76.35,
+        "loss": 80.61,
+        "net": -4.26
       },
       "directions": [
         {
           "id": "sumy",
           "name": "Сумское",
-          "gain": 0,
-          "loss": 0,
-          "net": 0
+          "gain": 0.8,
+          "loss": 0.07,
+          "net": 0.73
         },
         {
           "id": "kharkiv",
           "name": "Харьковское",
-          "gain": 0,
-          "loss": 0,
-          "net": 0
+          "gain": 0.9,
+          "loss": 14.43,
+          "net": -13.53
         },
         {
           "id": "kupyansk",
           "name": "Купянское",
-          "gain": 2.88,
-          "loss": 0.17,
-          "net": 2.71
+          "gain": 5.38,
+          "loss": 0.19,
+          "net": 5.19
         },
         {
           "id": "borovaya",
@@ -7291,9 +7291,9 @@
         {
           "id": "slavyansk",
           "name": "Славянское",
-          "gain": 2.53,
-          "loss": 0.51,
-          "net": 2.02
+          "gain": 8.26,
+          "loss": 10.66,
+          "net": -2.4
         },
         {
           "id": "krasnolimansk",
@@ -7312,23 +7312,23 @@
         {
           "id": "dnipropetrovsk",
           "name": "Днепропетровское",
-          "gain": 0.33,
-          "loss": 12.86,
-          "net": -12.53
+          "gain": 40.4,
+          "loss": 54.35,
+          "net": -13.95
         },
         {
           "id": "donetsk_zaporizhzhia",
           "name": "Донецко-Запорожское",
-          "gain": 0,
-          "loss": 0,
-          "net": 0
+          "gain": 0.05,
+          "loss": 0.17,
+          "net": -0.12
         },
         {
           "id": "orekhiv",
           "name": "Днепровско-Запорожское",
-          "gain": 18.25,
-          "loss": 0.49,
-          "net": 17.76
+          "gain": 19.1,
+          "loss": 0.51,
+          "net": 18.59
         },
         {
           "id": "chernihiv",
@@ -7367,17 +7367,17 @@
         },
         {
           "id": "dnr",
-          "share": 82.92,
-          "gain": 3.99,
-          "loss": 6.71,
-          "net": -2.72
+          "share": 82.89,
+          "gain": 9.73,
+          "loss": 22.57,
+          "net": -12.84
         },
         {
           "id": "zaporizhzhia",
-          "share": 80.12,
-          "gain": 18.25,
-          "loss": 0.49,
-          "net": 17.76
+          "share": 80.16,
+          "gain": 30.67,
+          "loss": 3.04,
+          "net": 27.64
         },
         {
           "id": "kherson",
@@ -7389,23 +7389,23 @@
         {
           "id": "sumy",
           "share": 1.77,
-          "gain": 0,
-          "loss": 0,
-          "net": 0
+          "gain": 0.8,
+          "loss": 0.07,
+          "net": 0.74
         },
         {
           "id": "kharkiv",
-          "share": 7.14,
-          "gain": 2.88,
-          "loss": 0.17,
-          "net": 2.71
+          "share": 7.1,
+          "gain": 6.27,
+          "loss": 14.61,
+          "net": -8.34
         },
         {
           "id": "dnipropetrovsk",
-          "share": 1.05,
-          "gain": 0.33,
-          "loss": 6.94,
-          "net": -6.61
+          "share": 1.04,
+          "gain": 28.87,
+          "loss": 40.36,
+          "net": -11.49
         },
         {
           "id": "chernihiv",
@@ -7418,9 +7418,9 @@
     }
   ],
   "totals": {
-    "gain": 13452.26,
-    "loss": 2635.89,
-    "net": 10816.46
+    "gain": 13503.16,
+    "loss": 2702.23,
+    "net": 10801.02
   },
   "fullTotals": {
     "gain": 13426.81,
@@ -7893,19 +7893,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 0,
-          "loss": 0,
-          "net": 0,
-          "rate": 0
+          "gain": 0.8,
+          "loss": 0.07,
+          "net": 0.73,
+          "rate": 0.12
         }
       ],
       "totals": {
-        "gain": 402.56,
-        "loss": 43.33,
-        "net": 359.23
+        "gain": 403.36,
+        "loss": 43.4,
+        "net": 359.96
       },
       "fullTotals": {
         "gain": 402.56,
@@ -8378,19 +8378,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 0,
-          "loss": 0,
-          "net": 0,
-          "rate": 0
+          "gain": 0.9,
+          "loss": 14.43,
+          "net": -13.53,
+          "rate": -2.25
         }
       ],
       "totals": {
-        "gain": 841.38,
-        "loss": 48.38,
-        "net": 793
+        "gain": 842.28,
+        "loss": 62.81,
+        "net": 779.47
       },
       "fullTotals": {
         "gain": 841.38,
@@ -8863,19 +8863,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 2.88,
-          "loss": 0.17,
-          "net": 2.71,
-          "rate": 1.36
+          "gain": 5.38,
+          "loss": 0.19,
+          "net": 5.19,
+          "rate": 0.87
         }
       ],
       "totals": {
-        "gain": 714.14,
-        "loss": 68.9,
-        "net": 645.24
+        "gain": 716.64,
+        "loss": 68.92,
+        "net": 647.72
       },
       "fullTotals": {
         "gain": 711.26,
@@ -9348,8 +9348,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "gain": 0,
           "loss": 0,
@@ -9833,19 +9833,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 2.53,
-          "loss": 0.51,
-          "net": 2.02,
-          "rate": 1.01
+          "gain": 8.26,
+          "loss": 10.66,
+          "net": -2.4,
+          "rate": -0.4
         }
       ],
       "totals": {
-        "gain": 1605.14,
-        "loss": 94.97,
-        "net": 1510.17
+        "gain": 1610.87,
+        "loss": 105.12,
+        "net": 1505.75
       },
       "fullTotals": {
         "gain": 1602.61,
@@ -10318,8 +10318,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "gain": 0,
           "loss": 0,
@@ -10803,13 +10803,13 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "gain": 1.46,
           "loss": 0.24,
           "net": 1.22,
-          "rate": 0.61
+          "rate": 0.2
         }
       ],
       "totals": {
@@ -11288,19 +11288,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 0.33,
-          "loss": 12.86,
-          "net": -12.53,
-          "rate": -6.26
+          "gain": 40.4,
+          "loss": 54.35,
+          "net": -13.95,
+          "rate": -2.32
         }
       ],
       "totals": {
-        "gain": 592.69,
-        "loss": 292.88,
-        "net": 299.81
+        "gain": 632.76,
+        "loss": 334.37,
+        "net": 298.39
       },
       "fullTotals": {
         "gain": 592.36,
@@ -11773,19 +11773,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 0,
-          "loss": 0,
-          "net": 0,
-          "rate": 0
+          "gain": 0.05,
+          "loss": 0.17,
+          "net": -0.12,
+          "rate": -0.02
         }
       ],
       "totals": {
-        "gain": 2818,
-        "loss": 306.8,
-        "net": 2511.2
+        "gain": 2818.05,
+        "loss": 306.97,
+        "net": 2511.08
       },
       "fullTotals": {
         "gain": 2818,
@@ -12258,19 +12258,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "gain": 18.25,
-          "loss": 0.49,
-          "net": 17.76,
-          "rate": 8.88
+          "gain": 19.1,
+          "loss": 0.51,
+          "net": 18.59,
+          "rate": 3.1
         }
       ],
       "totals": {
-        "gain": 444.11,
-        "loss": 144.77,
-        "net": 299.34
+        "gain": 444.96,
+        "loss": 144.79,
+        "net": 300.17
       },
       "fullTotals": {
         "gain": 425.86,
@@ -12743,8 +12743,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "gain": 0,
           "loss": 0,
@@ -13228,8 +13228,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "gain": 0,
           "loss": 0,
@@ -13713,8 +13713,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "gain": 0,
           "loss": 0,
@@ -14212,8 +14212,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "share": 99.79,
           "gain": 0,
@@ -14697,19 +14697,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "share": 82.92,
-          "gain": 3.99,
-          "loss": 6.71,
-          "net": -2.72
+          "share": 82.89,
+          "gain": 9.73,
+          "loss": 22.57,
+          "net": -12.84
         }
       ],
       "totals": {
-        "gain": 7497.53,
-        "loss": 700.93,
-        "net": 6796.6
+        "gain": 7503.27,
+        "loss": 716.79,
+        "net": 6786.48
       },
       "fullTotals": {
         "gain": 7493.54,
@@ -15182,19 +15182,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "share": 80.12,
-          "gain": 18.25,
-          "loss": 0.49,
-          "net": 17.76
+          "share": 80.16,
+          "gain": 30.67,
+          "loss": 3.04,
+          "net": 27.64
         }
       ],
       "totals": {
-        "gain": 1584.42,
-        "loss": 276.62,
-        "net": 1307.79
+        "gain": 1596.84,
+        "loss": 279.17,
+        "net": 1317.67
       },
       "fullTotals": {
         "gain": 1566.17,
@@ -15667,8 +15667,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "share": 72.27,
           "gain": 0,
@@ -16152,19 +16152,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "share": 1.77,
-          "gain": 0,
-          "loss": 0,
-          "net": 0
+          "gain": 0.8,
+          "loss": 0.07,
+          "net": 0.74
         }
       ],
       "totals": {
-        "gain": 462.89,
-        "loss": 43.41,
-        "net": 419.47
+        "gain": 463.69,
+        "loss": 43.48,
+        "net": 420.21
       },
       "fullTotals": {
         "gain": 462.89,
@@ -16637,19 +16637,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "share": 7.14,
-          "gain": 2.88,
-          "loss": 0.17,
-          "net": 2.71
+          "share": 7.1,
+          "gain": 6.27,
+          "loss": 14.61,
+          "net": -8.34
         }
       ],
       "totals": {
-        "gain": 1772.31,
-        "loss": 153.95,
-        "net": 1618.35
+        "gain": 1775.7,
+        "loss": 168.39,
+        "net": 1607.3
       },
       "fullTotals": {
         "gain": 1769.43,
@@ -17122,19 +17122,19 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
-          "share": 1.05,
-          "gain": 0.33,
-          "loss": 6.94,
-          "net": -6.61
+          "share": 1.04,
+          "gain": 28.87,
+          "loss": 40.36,
+          "net": -11.49
         }
       ],
       "totals": {
-        "gain": 622.89,
-        "loss": 286.95,
-        "net": 335.94
+        "gain": 651.43,
+        "loss": 320.37,
+        "net": 331.06
       },
       "fullTotals": {
         "gain": 622.56,
@@ -17607,8 +17607,8 @@
           "month": "2026-12",
           "label": "Декабрь 2026",
           "from": "2026-12-01",
-          "to": "2026-12-03",
-          "days": 2,
+          "to": "2026-12-07",
+          "days": 6,
           "partial": true,
           "share": 0,
           "gain": 0,
