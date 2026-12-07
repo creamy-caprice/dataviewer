@@ -648,6 +648,40 @@
         <styleUrl>#icon-1581-000000-highlight</styleUrl>
       </Pair>
     </StyleMap>
+    <Style id="icon-1581-0097A7-normal">
+      <IconStyle>
+        <color>ffa79700</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1581-0097A7-highlight">
+      <IconStyle>
+        <color>ffa79700</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1581-0097A7">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1581-0097A7-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1581-0097A7-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
     <Style id="icon-1581-0F9D58-normal">
       <IconStyle>
         <color>ff589d0f</color>
@@ -4662,7 +4696,7 @@
     </StyleMap>
     <Placemark>
       <name>3 февраля, г.Мерефа</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiHOrYlOkds8X6pLZRDR7fcro01Md-wmNn0TwDcGYSEWbKmwaBvp415RZ4JsplVpGzazCVPSXS_xnV5S6KTziACD8-x52c0LQ9zj3v2g6upw9ATpTDjbiKATKganoRC7OU0jrh9t1IQESWDyHTfuWw6YAuTT4nsZ97zRH9ZVlSm-Ot1VQU2eU5HnNVc0JtHwYRmTa0tEVcQkpYcR058NhiweEz9b-zVjm1QOPEEf5BscazzVpNB0T9sZVk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар ОТРК "Искандер" по неизвестной цели у г.Мерефа, Харьковской области 3 февраля 2026г.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.02.03<br>Средства поражения: Ракеты<br>Ссылка: <br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiB21Uqsl1i4PJtu6b0Sq0oveQSYYeQVGEn_OwqWcI0U4TCEX2z5eQNv3KbtdAdd8Kr6S_Zy6clTDZksXTri6Z65k7_D_S6BJD_pHLYzaHcrpppbwQbAnMuG5vev2rKZsNaxuz9uRp_hJjKTl4WcaIgyZan6ry2XxX74n4KJZweRdU9rCtAgY6GDMR19IMhXclUDrzBPq3ez1cLYIJjQza1aqU68KJ9KmB1MbHmyzscu614l6NteUgG8AM?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgp_brNwddFd8C9jbbMRSDMKGiRJ4fr1MiE42lTYVE-KS49r4Zu_Po99pTYd-yyVwYDplu1-tVmfwjjv9tKZ1i3gS1b0enDodsdgFEZ1wvGzzRB54cuihedS4o2CfvyHsV1HARxqyDwDPhJhVKbWVKzMJQi7bcf1K1j2FKsyM2kd3xJvq77Zj3KMX2GF_ZsH9criV0OZB1MeIP1llkDoCjIAs7QjpPxlr8ZmXgrNu7YWTZL_86u5VlhXB0?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар ОТРК "Искандер" по неизвестной цели у г.Мерефа, Харьковской области 3 февраля 2026г.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.02.03<br>Средства поражения: Ракеты<br>Ссылка: <br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiEXaZxq-hJ8NFpfWueDrRZpDD_6Ke0mRrHn5zB-HmIZK4PntaB1rBzuzXWwikX_Udj-_jA3kO1cHUtirW0hpXxZZ5KwHDdHAQ5blKcD2u_6KOJu8dEOgfL3X_NYiFWOk7oer4K9NSQUjKKr2YDqjKT0avfJ0pww9PHV20Yi5kiI7kw_-5bQ1VX66dPyemR1yPMwt6FNCsPkVN14cwODyceIDKbNAg-TMSXtyTK_r3NlE5w1Y9pODBbckU?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
       <styleUrl>#icon-1594-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -4681,7 +4715,7 @@
           <value/>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiHOrYlOkds8X6pLZRDR7fcro01Md-wmNn0TwDcGYSEWbKmwaBvp415RZ4JsplVpGzazCVPSXS_xnV5S6KTziACD8-x52c0LQ9zj3v2g6upw9ATpTDjbiKATKganoRC7OU0jrh9t1IQESWDyHTfuWw6YAuTT4nsZ97zRH9ZVlSm-Ot1VQU2eU5HnNVc0JtHwYRmTa0tEVcQkpYcR058NhiweEz9b-zVjm1QOPEEf5BscazzVpNB0T9sZVk?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiB21Uqsl1i4PJtu6b0Sq0oveQSYYeQVGEn_OwqWcI0U4TCEX2z5eQNv3KbtdAdd8Kr6S_Zy6clTDZksXTri6Z65k7_D_S6BJD_pHLYzaHcrpppbwQbAnMuG5vev2rKZsNaxuz9uRp_hJjKTl4WcaIgyZan6ry2XxX74n4KJZweRdU9rCtAgY6GDMR19IMhXclUDrzBPq3ez1cLYIJjQza1aqU68KJ9KmB1MbHmyzscu614l6NteUgG8AM?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgp_brNwddFd8C9jbbMRSDMKGiRJ4fr1MiE42lTYVE-KS49r4Zu_Po99pTYd-yyVwYDplu1-tVmfwjjv9tKZ1i3gS1b0enDodsdgFEZ1wvGzzRB54cuihedS4o2CfvyHsV1HARxqyDwDPhJhVKbWVKzMJQi7bcf1K1j2FKsyM2kd3xJvq77Zj3KMX2GF_ZsH9criV0OZB1MeIP1llkDoCjIAs7QjpPxlr8ZmXgrNu7YWTZL_86u5VlhXB0?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiEXaZxq-hJ8NFpfWueDrRZpDD_6Ke0mRrHn5zB-HmIZK4PntaB1rBzuzXWwikX_Udj-_jA3kO1cHUtirW0hpXxZZ5KwHDdHAQ5blKcD2u_6KOJu8dEOgfL3X_NYiFWOk7oer4K9NSQUjKKr2YDqjKT0avfJ0pww9PHV20Yi5kiI7kw_-5bQ1VX66dPyemR1yPMwt6FNCsPkVN14cwODyceIDKbNAg-TMSXtyTK_r3NlE5w1Y9pODBbckU?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -4946,7 +4980,7 @@ https://t.me/icpbtrubicon/941]]></value>
     </Placemark>
     <Placemark>
       <name>12 января, Одесса, Судно</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhP2rMVY-w2jx4uWEM1Wm6DqWoEsbVw0kkHYcWSkPnrbyLXNavj7nJCb0J2js4q5pLuUzz4Euqhxa6_LIsCFcXS6NIKnw7y7-e5eRPTror_nUTfU-Dfw5VuOiIsmjfIp80zg_X5UATtOhWg6Zf888KrjQdDsMZIngHUJQRsA7gUj9y2K_s7xx-yYUQ1Dn3pUOc0Lw75YF_ofjTBHdgWVCKJruAMcqaT08uBzrGBlcuO_WDM3DkPWxhtzKg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по судну BLUE BEAD.<br><br>Тип объекта: Судно<br>Дата: 2026.01.12<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/icpbtrubicon/943]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHp4qQAZtUTCmOPelZMQr2tLVmbL8WCbKtnJ2WdiOoS0VPbQha9CXnNPfxnT1eLMDNSQfiLD_ec6bHVjdurFGP8nbarzPKQZWTfrF525BDQkq4oJWbrOQcXrLwqTXW0RrOYvAJUSW6RgGE0QHgq1rcLNObT2nvdsOuBAsGzkKC76mtwPM9v_aFnEfXMpROH2ouV-ckJ7C6kppK81nAUq6JJ5YRn7NoGd-AXRYO5hWbYNOcr2tyCQPgekE?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по судну BLUE BEAD.<br><br>Тип объекта: Судно<br>Дата: 2026.01.12<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/icpbtrubicon/943]]></description>
       <styleUrl>#icon-1569-01579B</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -4966,7 +5000,7 @@ https://t.me/icpbtrubicon/941]]></value>
           <value>https://t.me/icpbtrubicon/943</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhP2rMVY-w2jx4uWEM1Wm6DqWoEsbVw0kkHYcWSkPnrbyLXNavj7nJCb0J2js4q5pLuUzz4Euqhxa6_LIsCFcXS6NIKnw7y7-e5eRPTror_nUTfU-Dfw5VuOiIsmjfIp80zg_X5UATtOhWg6Zf888KrjQdDsMZIngHUJQRsA7gUj9y2K_s7xx-yYUQ1Dn3pUOc0Lw75YF_ofjTBHdgWVCKJruAMcqaT08uBzrGBlcuO_WDM3DkPWxhtzKg?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHp4qQAZtUTCmOPelZMQr2tLVmbL8WCbKtnJ2WdiOoS0VPbQha9CXnNPfxnT1eLMDNSQfiLD_ec6bHVjdurFGP8nbarzPKQZWTfrF525BDQkq4oJWbrOQcXrLwqTXW0RrOYvAJUSW6RgGE0QHgq1rcLNObT2nvdsOuBAsGzkKC76mtwPM9v_aFnEfXMpROH2ouV-ckJ7C6kppK81nAUq6JJ5YRn7NoGd-AXRYO5hWbYNOcr2tyCQPgekE?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -5006,7 +5040,7 @@ https://t.me/icpbtrubicon/941]]></value>
     </Placemark>
     <Placemark>
       <name>13 января, г.Славянск, ТПС</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgKbya83wBdOsASeIhdmgV9TBzSxvHg8yYznM_xBilLuXoSLDmm2sOnox8lSUU9vk-WiMjPCQG4oo6MqjZY4Km4yapYiLKcKt2ZJ_jL2kSsbaCCUwn7Boi2b2_3dsgLLRy8rtT7sd8ciwO6RKNLzHqXuAyOKLGAHd4a9fR_Q4Zq0UHJRnXnv8BatfFoCOvI5RekNbHs48dKQ2iDdpE7bbf9WOYgUihdSC1RWwjJUJFMM91p5whdjOVUyEY?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ТПС. Но с учётом того, что "электрички" ещё в ноябре 2025г перестали ходить в город, то пользы не много.<br><br><br>Тип объекта: Тяговая подстанция<br>Дата: 2026.01.13<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/don_partizan/10969]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjWnEY2I03F4u-3xYUwzpltzdj-uSWeeUTTvRdSPrGrZ-F_x6YbjTYI5j0Ju4uZqtD96WBepW1hAhL2v7x5Iuuaj7wnC6TXHLrHv_j5b0U6-NkesunUIak1_6H3AgVK0oJKYkzZ07-rq9eLRnyVUpXdeIAsjkKIy_-qqAjjInaMA_bW8uODTCUt8YJF3K3RqJ1eWNFZlz4HQiUHKY1XH7TEgP4_4e4-qx4rdqNpcinW2vBn-yQ60_pyQ0Y?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ТПС. Но с учётом того, что "электрички" ещё в ноябре 2025г перестали ходить в город, то пользы не много.<br><br><br>Тип объекта: Тяговая подстанция<br>Дата: 2026.01.13<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/don_partizan/10969]]></description>
       <styleUrl>#icon-1660-006064</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -5027,7 +5061,7 @@ https://t.me/icpbtrubicon/941]]></value>
           <value>https://t.me/don_partizan/10969</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgKbya83wBdOsASeIhdmgV9TBzSxvHg8yYznM_xBilLuXoSLDmm2sOnox8lSUU9vk-WiMjPCQG4oo6MqjZY4Km4yapYiLKcKt2ZJ_jL2kSsbaCCUwn7Boi2b2_3dsgLLRy8rtT7sd8ciwO6RKNLzHqXuAyOKLGAHd4a9fR_Q4Zq0UHJRnXnv8BatfFoCOvI5RekNbHs48dKQ2iDdpE7bbf9WOYgUihdSC1RWwjJUJFMM91p5whdjOVUyEY?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjWnEY2I03F4u-3xYUwzpltzdj-uSWeeUTTvRdSPrGrZ-F_x6YbjTYI5j0Ju4uZqtD96WBepW1hAhL2v7x5Iuuaj7wnC6TXHLrHv_j5b0U6-NkesunUIak1_6H3AgVK0oJKYkzZ07-rq9eLRnyVUpXdeIAsjkKIy_-qqAjjInaMA_bW8uODTCUt8YJF3K3RqJ1eWNFZlz4HQiUHKY1XH7TEgP4_4e4-qx4rdqNpcinW2vBn-yQ60_pyQ0Y?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -5266,7 +5300,7 @@ https://t.me/icpbtrubicon/941]]></value>
     </Placemark>
     <Placemark>
       <name>1 января, г. Луцк, Нефтебаза</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZibaHtH16263IcbiUZxHqSJqi9CUTjbIL849-0eFdYmG53LrC66fe9UnnA-0Eybu6CH8yVwXQieIymc549j3_40kZ6nit51pfgM-oOiUhy4K0oiY9YZyzEU8WXilCRejbre1DwHk9TzY3R77RwDh9QVQEE0VcAr97ShgOwZoxrjcwPBt9oqvZOrrygJjwFL3F1kSf_H7-AvPLWFP6P_U_CQ17hOykIpW4-VM3_y0e3hZnZKSA6EuY9Q-Wo?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по нефтебазе в г.Луцк, Волынской области в ночь на 1 января 2026г.<br><br><br>Тип объекта: Склад ГСМ<br>Дата: 2026.01.01<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1600]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgij61fQqB5DmKbNzBp5SvOu6IvU_zxddLIodYH8nFDZsjlb4VOw1QSVVR7sIluvUsZ0INzpen0DCgCkGkt2rKaBADvgbedPbsviWdhTY7SfdwK0q3x1JMOZ0_DAvxwyDc6uPgwO4c2Sbc0ulHx_DD3GMnvGzi21ajn3tOVP1oNhn-NZ7ZqPV6D9m1VucO7BgfbhGwtGND74pjzyYBBWwl-LCjjWc3Te7AimBCRal_N9ozHTdApPuOscDY?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по нефтебазе в г.Луцк, Волынской области в ночь на 1 января 2026г.<br><br><br>Тип объекта: Склад ГСМ<br>Дата: 2026.01.01<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1600]]></description>
       <styleUrl>#icon-1581-000000</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -5287,7 +5321,7 @@ https://t.me/icpbtrubicon/941]]></value>
           <value>https://t.me/osint_alarm/1600</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZibaHtH16263IcbiUZxHqSJqi9CUTjbIL849-0eFdYmG53LrC66fe9UnnA-0Eybu6CH8yVwXQieIymc549j3_40kZ6nit51pfgM-oOiUhy4K0oiY9YZyzEU8WXilCRejbre1DwHk9TzY3R77RwDh9QVQEE0VcAr97ShgOwZoxrjcwPBt9oqvZOrrygJjwFL3F1kSf_H7-AvPLWFP6P_U_CQ17hOykIpW4-VM3_y0e3hZnZKSA6EuY9Q-Wo?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgij61fQqB5DmKbNzBp5SvOu6IvU_zxddLIodYH8nFDZsjlb4VOw1QSVVR7sIluvUsZ0INzpen0DCgCkGkt2rKaBADvgbedPbsviWdhTY7SfdwK0q3x1JMOZ0_DAvxwyDc6uPgwO4c2Sbc0ulHx_DD3GMnvGzi21ajn3tOVP1oNhn-NZ7ZqPV6D9m1VucO7BgfbhGwtGND74pjzyYBBWwl-LCjjWc3Te7AimBCRal_N9ozHTdApPuOscDY?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -5327,7 +5361,7 @@ https://t.me/icpbtrubicon/941]]></value>
     </Placemark>
     <Placemark>
       <name>12 января, г. Киев, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhQeyfw57kWQ5A86E_CNeD4hKDcqlaGGfzE3ns963sZ_KXCR-bqr5wKGva-5VLnM3BkMo392RyfThXUgajb4v2E_8zTaA7jlbx1sF4uQ7R3-KTcMJF5Qvm48zhv2RWF6v-1fMi0XVUu-L59Hg-RMA4tZHxYld_P0zyPaPJY8eLuaYswrbWyOZiS168uPMSewESwX6A-8v_U7j_sDcsvOY-XiNTDZzvFT4b7-WY4r_NBzqzzgbcAH4hn874?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Киев, 12 января 2026г.<br><br><br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.01.12<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1689]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhpBsZ_BfPeopkMMmU2GdV-qypE4PfEpMW76s_W9STRj6AfAbWNKUMjg-Q1N-ktc6Eqts9rWMS_xQ6_v9BexY7vYrlnw09xMBZcCg5b2lngSjTYwYWjKlr_qjZgkxgWdcOwdH2RSDBdmptZcA0UyzE54ZhDvrkWRXxeYfGJPVdKB24fIqmgxJBv8kKMCpz9jR7ehBHvimPAyGbLPxmWXfrH8xQZwOPf_A53MBEu1sh0YoNNkbXfCzGbEpg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Киев, 12 января 2026г.<br><br><br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.01.12<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1689]]></description>
       <styleUrl>#icon-1693-BDBDBD</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -5348,7 +5382,7 @@ https://t.me/icpbtrubicon/941]]></value>
           <value>https://t.me/osint_alarm/1689</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhQeyfw57kWQ5A86E_CNeD4hKDcqlaGGfzE3ns963sZ_KXCR-bqr5wKGva-5VLnM3BkMo392RyfThXUgajb4v2E_8zTaA7jlbx1sF4uQ7R3-KTcMJF5Qvm48zhv2RWF6v-1fMi0XVUu-L59Hg-RMA4tZHxYld_P0zyPaPJY8eLuaYswrbWyOZiS168uPMSewESwX6A-8v_U7j_sDcsvOY-XiNTDZzvFT4b7-WY4r_NBzqzzgbcAH4hn874?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhpBsZ_BfPeopkMMmU2GdV-qypE4PfEpMW76s_W9STRj6AfAbWNKUMjg-Q1N-ktc6Eqts9rWMS_xQ6_v9BexY7vYrlnw09xMBZcCg5b2lngSjTYwYWjKlr_qjZgkxgWdcOwdH2RSDBdmptZcA0UyzE54ZhDvrkWRXxeYfGJPVdKB24fIqmgxJBv8kKMCpz9jR7ehBHvimPAyGbLPxmWXfrH8xQZwOPf_A53MBEu1sh0YoNNkbXfCzGbEpg?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -5447,7 +5481,7 @@ https://t.me/Osintpen/2399
     </Placemark>
     <Placemark>
       <name>17 января, н.п.Новая Берёзовка, Patriot</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZir73FjQruTzrPgJY323J54bJ3KRkxWVwFvVBNwC0ZjXgdgEvo5J6l1-LZwXvnYUTr0eU97ekRwKyaHGuLPxXVP5bwbQ_sl96oa1jaftfkf7sdr97wbJoBFuXSOghpGh1B6TZHcMRyjGN6K2aOXRPVnBLe3nXZirVDj-rhJZIB7Btd_dB3xoletsZaJwsgacP17rl3VmPiDgrPO0AsS033iO4KodzmOgECASbtg6ph95SD4LnArT_gt7SQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Налёт на позицию ЗРК Patriot с помощью БпЛА. По ПУ (красное) был промах или она была повреждена, РЛС (оранжевое) была уничтожена.<br><br><br>Тип объекта: ПВО, РЛС и ракетное вооружение<br>Дата: 2026.01.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/icpbtrubicon/967]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQvwY1xMcMeJF4ijVJSg7qYssMVnLNfZw5pURPHP0C2fdLWHX0bad7BAfOAZ0jRP6KS4VayrHKf9hLwNnUllylZl5y1SQ57FNleDKWi1eTa7_6AiDkX-EN8_PmDIijs0DXIycX62Es9ooYtkrbMqF-INWklpWoC-uAnbo7xVpsICQdkji9snA9eohtayNPCRFUaIiknC67z70xX1ttgXqDS2dfZdrb2jmDnUqJYfJ31k8fFpZJzqvam0M?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Налёт на позицию ЗРК Patriot с помощью БпЛА. По ПУ (красное) был промах или она была повреждена, РЛС (оранжевое) была уничтожена.<br><br><br>Тип объекта: ПВО, РЛС и ракетное вооружение<br>Дата: 2026.01.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/icpbtrubicon/967]]></description>
       <styleUrl>#icon-1856-E65100</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -5468,7 +5502,7 @@ https://t.me/Osintpen/2399
           <value>https://t.me/icpbtrubicon/967</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZir73FjQruTzrPgJY323J54bJ3KRkxWVwFvVBNwC0ZjXgdgEvo5J6l1-LZwXvnYUTr0eU97ekRwKyaHGuLPxXVP5bwbQ_sl96oa1jaftfkf7sdr97wbJoBFuXSOghpGh1B6TZHcMRyjGN6K2aOXRPVnBLe3nXZirVDj-rhJZIB7Btd_dB3xoletsZaJwsgacP17rl3VmPiDgrPO0AsS033iO4KodzmOgECASbtg6ph95SD4LnArT_gt7SQ?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQvwY1xMcMeJF4ijVJSg7qYssMVnLNfZw5pURPHP0C2fdLWHX0bad7BAfOAZ0jRP6KS4VayrHKf9hLwNnUllylZl5y1SQ57FNleDKWi1eTa7_6AiDkX-EN8_PmDIijs0DXIycX62Es9ooYtkrbMqF-INWklpWoC-uAnbo7xVpsICQdkji9snA9eohtayNPCRFUaIiknC67z70xX1ttgXqDS2dfZdrb2jmDnUqJYfJ31k8fFpZJzqvam0M?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -5887,7 +5921,7 @@ https://t.me/Osintpen/2399
     </Placemark>
     <Placemark>
       <name>22 января, г.Кривой Рог, промах</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgdTnCOlw09azDetc8_NFGs1OpMFSIKvIX94GuEkK2t2xfcMaFOGwgeqM06jFeBS8XgCCeD9FXL5EA4FH0yxzYJ8NdRkWyz8ZaNEn9Jf1VcnMjZoQK3ERfZCU2udNKqr-t1Fxfmjt62ugIOVDfzmRWuNsZw5hEh2L-4Ut7gTwmQ3jB1tvCSHmrUvn9VoXW9rNxhLV-zOII3y_vQGWfArzyxwjCXudo4pMlKm6D-ukwSPHdjBSkD-MiyChg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Промах Искандера по производству.<br><br><br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.01.22<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/geranium_chronicles/52888]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhrJPbWz5Nu0ReHrIFYLmTRXr8-oO1vAazHjCgbZp2nDRaU31g4P6p5Wtr7vdc66y4mvNiZS3TAJfa-blRwI_7EG7myh9jb_CjY0LwzSaL7fd1R4ZPOuzQJ8H7EB4-TyCQMype3Ym16bLT8oXW2hdarJCr4aPkH4m_GG1IcX8IbsKTUP6Zf3-xjHxgsHD4poWYvK5wejgiObK0Pn0qE163N8IqTmJ4i7SbdRinR_L_Zd-JKnS-Su6iuHdI?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Промах Искандера по производству.<br><br><br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.01.22<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/geranium_chronicles/52888]]></description>
       <styleUrl>#icon-1594-757575</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -5908,7 +5942,7 @@ https://t.me/Osintpen/2399
           <value>https://t.me/geranium_chronicles/52888</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgdTnCOlw09azDetc8_NFGs1OpMFSIKvIX94GuEkK2t2xfcMaFOGwgeqM06jFeBS8XgCCeD9FXL5EA4FH0yxzYJ8NdRkWyz8ZaNEn9Jf1VcnMjZoQK3ERfZCU2udNKqr-t1Fxfmjt62ugIOVDfzmRWuNsZw5hEh2L-4Ut7gTwmQ3jB1tvCSHmrUvn9VoXW9rNxhLV-zOII3y_vQGWfArzyxwjCXudo4pMlKm6D-ukwSPHdjBSkD-MiyChg?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhrJPbWz5Nu0ReHrIFYLmTRXr8-oO1vAazHjCgbZp2nDRaU31g4P6p5Wtr7vdc66y4mvNiZS3TAJfa-blRwI_7EG7myh9jb_CjY0LwzSaL7fd1R4ZPOuzQJ8H7EB4-TyCQMype3Ym16bLT8oXW2hdarJCr4aPkH4m_GG1IcX8IbsKTUP6Zf3-xjHxgsHD4poWYvK5wejgiObK0Pn0qE163N8IqTmJ4i7SbdRinR_L_Zd-JKnS-Su6iuHdI?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -6412,7 +6446,7 @@ https://t.me/Osintpen/2399
     </Placemark>
     <Placemark>
       <name>20 января, н.п. Селещина, Газовая инфраструктура</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgEB_7tMQebuVPINqbL3IwLt4GwoJZ9lwuk7YY2JvorzDKE_q5-OZC9Qpx0qd7WPinp0T7tgUIzYJdKiXWw4-etyKxOihswBFWa9LQo6gSkF0iCUWCEg7FPSFNtNJCpBKyTu8ic_VefnCRsKVf4-pjTuvEryf7mvKL9wQbWsBW8_kEFA1oeZ6ge6rA7-Q9PTSlgc4zM0-W3CbyeQk2z0hhB_woUyONCFJLHTX-yKC0ogNznJySSv-U9TeA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по газовой инфраструктуре у н.п.Селещина, Полтавской области, 20 января 2026г.<br><br><br>Тип объекта: Газовая инфраструктура<br>Дата: 2026.01.20<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1812]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjVJbcFkej7dx94SHpgfGjgzTBL2pMj1L_DcK-nurvsBKj9922v1ZjAVwQD7SNwnzRZOxKFubvMVo9VpTaLEP-xcNfFxu2u8tKzxkQTap7icsVfY6ehWM6Zga-gLOgSwttZZJzfLeXJRr8wV4n49nH05jSJ-4KG8uoOHFeY_t-WeTm75TbAHXIDYhB9LhYVA7K26KaQ2A2F08k8pdNjwBSBNWwY_j1S4VPj97b2mAF92ztQnznYe5HqEJg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по газовой инфраструктуре у н.п.Селещина, Полтавской области, 20 января 2026г.<br><br><br>Тип объекта: Газовая инфраструктура<br>Дата: 2026.01.20<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1812]]></description>
       <styleUrl>#icon-1702-817717</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -6433,7 +6467,7 @@ https://t.me/Osintpen/2399
           <value>https://t.me/osint_alarm/1812</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgEB_7tMQebuVPINqbL3IwLt4GwoJZ9lwuk7YY2JvorzDKE_q5-OZC9Qpx0qd7WPinp0T7tgUIzYJdKiXWw4-etyKxOihswBFWa9LQo6gSkF0iCUWCEg7FPSFNtNJCpBKyTu8ic_VefnCRsKVf4-pjTuvEryf7mvKL9wQbWsBW8_kEFA1oeZ6ge6rA7-Q9PTSlgc4zM0-W3CbyeQk2z0hhB_woUyONCFJLHTX-yKC0ogNznJySSv-U9TeA?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjVJbcFkej7dx94SHpgfGjgzTBL2pMj1L_DcK-nurvsBKj9922v1ZjAVwQD7SNwnzRZOxKFubvMVo9VpTaLEP-xcNfFxu2u8tKzxkQTap7icsVfY6ehWM6Zga-gLOgSwttZZJzfLeXJRr8wV4n49nH05jSJ-4KG8uoOHFeY_t-WeTm75TbAHXIDYhB9LhYVA7K26KaQ2A2F08k8pdNjwBSBNWwY_j1S4VPj97b2mAF92ztQnznYe5HqEJg?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -6898,7 +6932,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>17 января, г. Запорожье, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjo5UdvSYX_g1NYeoJpK1GWFigftOtmcvN2rOmndGd5sb0qEKe25ClfdoVoszpi4SYFc83MWps6ItT0vskFeBH38A0t2pQIWNJ618-_8eIuTQp68R6Lm9uIML9WpoP7tiGA4qGsWbryCz0tAHxoXoxqdYQikJwT_pdLg8UWU4tN1M9lGs7e-VjLn7V4AqcGNkrmVe1mkISkrDNVVUr7rC0mBPB5BiD4dXOPi1SNlKPD5KqVzXqLALbEUyQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре у г.Запорожье, Запорожской области, предположительно, 17 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1865]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgd6Z2olq_FeqAcIm3D1Q9ywAY9ebCzTGivn41QZG_UTUF3DWHNCLi5Cv1QKdwc1eJpT-jU0YyJsmtVNZs9u67p6mx8Lqh7N_ofUJNJ4Vji4_WgDThbFZGBTZx7AzCZQrrB4r_KCH0eC9EgJ7J3tNrLwP4xjetS0cKvBI69VvkWvsE-uQonv6gV1Kj1zLrJSeZfiL_UJ6twiGrTyiDaxInbNdwqQpig7nBrWsyZVaeRZU5HzVffHnrvd-E?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре у г.Запорожье, Запорожской области, предположительно, 17 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1865]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -6917,7 +6951,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1865</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjo5UdvSYX_g1NYeoJpK1GWFigftOtmcvN2rOmndGd5sb0qEKe25ClfdoVoszpi4SYFc83MWps6ItT0vskFeBH38A0t2pQIWNJ618-_8eIuTQp68R6Lm9uIML9WpoP7tiGA4qGsWbryCz0tAHxoXoxqdYQikJwT_pdLg8UWU4tN1M9lGs7e-VjLn7V4AqcGNkrmVe1mkISkrDNVVUr7rC0mBPB5BiD4dXOPi1SNlKPD5KqVzXqLALbEUyQ?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgd6Z2olq_FeqAcIm3D1Q9ywAY9ebCzTGivn41QZG_UTUF3DWHNCLi5Cv1QKdwc1eJpT-jU0YyJsmtVNZs9u67p6mx8Lqh7N_ofUJNJ4Vji4_WgDThbFZGBTZx7AzCZQrrB4r_KCH0eC9EgJ7J3tNrLwP4xjetS0cKvBI69VvkWvsE-uQonv6gV1Kj1zLrJSeZfiL_UJ6twiGrTyiDaxInbNdwqQpig7nBrWsyZVaeRZU5HzVffHnrvd-E?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7040,7 +7074,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>20 января, г. Киев, ТЭЦ</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZix0hj4cHOAht4tE3u-lt-uXjy7yqMTDjOhmRYv6uGdNDao8Ox7iJEkaHlNpVdLAsEDKmIdLJMRm2ergma6kKE2nJHYYpIXag5vpDVFDZ1Hf2wOtzix9jAZow4OFpjbannZ4CucwVdXP3oX34s7-7Ico7uGyUeWh2CoBFnDJ0ZP72_TC9kZ4hHPJ0WaMfUzMKjIB1iEVTkaaasqasNl1iACR-ULLp77YKJIR419t_afN2qcsnus8VIEkIs?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энегоинфраструктуре, в г.Киев, в ночь на 20 января 2026г.<br><br>Тип объекта: Энергогенерация<br>Дата: 2026.01.20<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1923]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgpfNSThMahmJ_dSy8XghxGqxOTX7XUP3P5esrNGGTVcPX__RtzLe6X8PpcYRqegwklxLSGfTlq5s7uWEEisxkvqpWGv5Bsw2m7is_s6SpCKZ6NwFXn2VnKbMvZsQpBzXANWpKH4jf4yJ93UBumvR8r_eCgesHZTYW6K540ArWgzLK1G5fxEOaKd9Ld1VE25-QnpfxhVQcXy4ISIGahgu7W1ym933ETzlAOV_AJjCOkl5H7vvrpN0D8TYc?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энегоинфраструктуре, в г.Киев, в ночь на 20 января 2026г.<br><br>Тип объекта: Энергогенерация<br>Дата: 2026.01.20<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1923]]></description>
       <styleUrl>#icon-1710-1A237E</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7060,7 +7094,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1923</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZix0hj4cHOAht4tE3u-lt-uXjy7yqMTDjOhmRYv6uGdNDao8Ox7iJEkaHlNpVdLAsEDKmIdLJMRm2ergma6kKE2nJHYYpIXag5vpDVFDZ1Hf2wOtzix9jAZow4OFpjbannZ4CucwVdXP3oX34s7-7Ico7uGyUeWh2CoBFnDJ0ZP72_TC9kZ4hHPJ0WaMfUzMKjIB1iEVTkaaasqasNl1iACR-ULLp77YKJIR419t_afN2qcsnus8VIEkIs?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgpfNSThMahmJ_dSy8XghxGqxOTX7XUP3P5esrNGGTVcPX__RtzLe6X8PpcYRqegwklxLSGfTlq5s7uWEEisxkvqpWGv5Bsw2m7is_s6SpCKZ6NwFXn2VnKbMvZsQpBzXANWpKH4jf4yJ93UBumvR8r_eCgesHZTYW6K540ArWgzLK1G5fxEOaKd9Ld1VE25-QnpfxhVQcXy4ISIGahgu7W1ym933ETzlAOV_AJjCOkl5H7vvrpN0D8TYc?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7071,7 +7105,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>3 февраля, г. Киев, ТЭЦ</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjcqivwb3dz8J72lOrOSkjS0fW1ymp6mcZk7_7H4wEg5iOo2EUQv1a12t5kYpRggJUjkP9qlsidezyIAGbmIaUsOZHv6Qi7oC5Ug2u-K-PWjEEtXH5mx_mAgPJwn7OTuU-YIZiz9qgQBYH--D3fQtWg6HGPt4TyKUN6wKbkt386Ukk_tK2ZOHiz84CiLd67f6H-o98frcSU0uEOJsGXQ4SLkcJ2qP1eL7gy1ht9C6OEgzKU5ODWXiMk8Sc?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энегоинфраструктуре, в г.Киев, в ночь на 3 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.03<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1927]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgFFda6EzXZn4RuF2uNV8EsPo1ZojqFeTBE30LA3n4uDm29CO1oR4TFg6IzPuUlnGwMUsDd3IZ6-21d7xWqq8HwkbNs1yhrYx4v9MijjGFwmArM9IAzdBTkx0foDtUCbqPVIGN-gHQSg-Cs2t8R4B439Ft-gsc-WUY97moB1JyrnprB0lmhzhu7gdvCglD0RuHUvLAw6xT3ZOE8pNwaX4INUtSpl6Shsq_K4mWrOIjqmvyDVPCX2ev-DG8?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энегоинфраструктуре, в г.Киев, в ночь на 3 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.03<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1927]]></description>
       <styleUrl>#icon-1710-3949AB</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7090,7 +7124,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1927</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjcqivwb3dz8J72lOrOSkjS0fW1ymp6mcZk7_7H4wEg5iOo2EUQv1a12t5kYpRggJUjkP9qlsidezyIAGbmIaUsOZHv6Qi7oC5Ug2u-K-PWjEEtXH5mx_mAgPJwn7OTuU-YIZiz9qgQBYH--D3fQtWg6HGPt4TyKUN6wKbkt386Ukk_tK2ZOHiz84CiLd67f6H-o98frcSU0uEOJsGXQ4SLkcJ2qP1eL7gy1ht9C6OEgzKU5ODWXiMk8Sc?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgFFda6EzXZn4RuF2uNV8EsPo1ZojqFeTBE30LA3n4uDm29CO1oR4TFg6IzPuUlnGwMUsDd3IZ6-21d7xWqq8HwkbNs1yhrYx4v9MijjGFwmArM9IAzdBTkx0foDtUCbqPVIGN-gHQSg-Cs2t8R4B439Ft-gsc-WUY97moB1JyrnprB0lmhzhu7gdvCglD0RuHUvLAw6xT3ZOE8pNwaX4INUtSpl6Shsq_K4mWrOIjqmvyDVPCX2ev-DG8?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7101,7 +7135,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>3 февраля, г. Слобожанское, Энергогенерация</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjlhPX-i7d4fQCTojfQxbtb-D6LUgGz6c_Kuy9sXU1nYDYjZ78Hcm5Ph98oTigMtEJ3yf4peMQByyp83taUd9FTh6_AL8oYUxjmUcU_regIE-ElZZfrkZIDz0RECXbHJPXjlPghLBKo5ehXhwt__62-nSQiCtQQ9lcXHhbvV1l1zUaId2KvngH1NR-ZTCZuKnbRcS2tLXVNMhfCYB9t7mo_JnjH33tJmWFLPGasRN8HZrOBpoWJQg44a0Q?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энегоинфраструктуре, у г.Слобожанское, Харьковской области в ночь на 3 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.03<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1933<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNuyPj0cH4RdjOudqtGdBPDMl9UHaQa5j9GVkn8Dt7IhEb2oMmkF8TbLb59Yp2X811UNW21v9jY4rCovdgzhU7q4iZvi1OZPMR-N9ixCeb2BDxDyuytmUR9WuTGfjA1Bwq5gkK3W_aS6kjO3JAE5ch5kZutUYr0vaDvo3R0fDzsHaMWRzDTXLPfovZm_RC7sPOgGhLQLnhlw_sBvDZRxYfbuAqd23cz0a7WTsUGrI8FBL3AxpXjT9fjX0?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgWdTS7vGzNPypkddWp_XBY6XjpvA2Lb3gTvDvKdjblnCsDio2RmOzC3uhRN0EL12bmM3mdc0YHriE7S31m61pDA-O95w0sj2RQcoo-2eZeMMqC7mRQw6cH3Paj8JXYMYO2R-u6_EqEwDTkGNQB4n8xK0J6i2S_4RMKU2Xt4y7DmqXEZFg0e-OLhiRagx1gFoVp6Ez2tS-tPTB0pgM0Fp10bkbeGGcMTEAPJIvaoRXHpXTjz2eEtFUeLoA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энегоинфраструктуре, у г.Слобожанское, Харьковской области в ночь на 3 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.03<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1933<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLIOHfOlIN6i_LvuosLAGVUv8axLAvm6Mn588MKUvGhnHW-XIcCr1Ap7MRqmRs-RQdd2U18pnmVr5IDUgaNT4RnvhVoNbklpS1gko0k__Smtjxa7aChKDFcQXlQjmunvyJWG9ctzNxOZvuYrvyzQizlNUtJhPHq-rKxd0BMVZgpaqDVFCV1Mi_dSpoQfa6cbt47QnQf3P1AXPRV8d4CdmLO6g0XnQ9jXau-aICy7B3_aHSJt-LBBGlK9w?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
       <styleUrl>#icon-1710-097138</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7120,7 +7154,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1933</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjlhPX-i7d4fQCTojfQxbtb-D6LUgGz6c_Kuy9sXU1nYDYjZ78Hcm5Ph98oTigMtEJ3yf4peMQByyp83taUd9FTh6_AL8oYUxjmUcU_regIE-ElZZfrkZIDz0RECXbHJPXjlPghLBKo5ehXhwt__62-nSQiCtQQ9lcXHhbvV1l1zUaId2KvngH1NR-ZTCZuKnbRcS2tLXVNMhfCYB9t7mo_JnjH33tJmWFLPGasRN8HZrOBpoWJQg44a0Q?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNuyPj0cH4RdjOudqtGdBPDMl9UHaQa5j9GVkn8Dt7IhEb2oMmkF8TbLb59Yp2X811UNW21v9jY4rCovdgzhU7q4iZvi1OZPMR-N9ixCeb2BDxDyuytmUR9WuTGfjA1Bwq5gkK3W_aS6kjO3JAE5ch5kZutUYr0vaDvo3R0fDzsHaMWRzDTXLPfovZm_RC7sPOgGhLQLnhlw_sBvDZRxYfbuAqd23cz0a7WTsUGrI8FBL3AxpXjT9fjX0?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgWdTS7vGzNPypkddWp_XBY6XjpvA2Lb3gTvDvKdjblnCsDio2RmOzC3uhRN0EL12bmM3mdc0YHriE7S31m61pDA-O95w0sj2RQcoo-2eZeMMqC7mRQw6cH3Paj8JXYMYO2R-u6_EqEwDTkGNQB4n8xK0J6i2S_4RMKU2Xt4y7DmqXEZFg0e-OLhiRagx1gFoVp6Ez2tS-tPTB0pgM0Fp10bkbeGGcMTEAPJIvaoRXHpXTjz2eEtFUeLoA?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLIOHfOlIN6i_LvuosLAGVUv8axLAvm6Mn588MKUvGhnHW-XIcCr1Ap7MRqmRs-RQdd2U18pnmVr5IDUgaNT4RnvhVoNbklpS1gko0k__Smtjxa7aChKDFcQXlQjmunvyJWG9ctzNxOZvuYrvyzQizlNUtJhPHq-rKxd0BMVZgpaqDVFCV1Mi_dSpoQfa6cbt47QnQf3P1AXPRV8d4CdmLO6g0XnQ9jXau-aICy7B3_aHSJt-LBBGlK9w?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7158,7 +7192,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>3 февраля, г. Лозовая, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNJQ8QxfFTiWdkBaYCgr_lb3ZBh-uwMoJLy-Sh_ckb7PaKJLWJvIXKOyQXQq_dZfMgS9X1bmf6v_tdzGOSXveyjTyFCnNvR9jKeOP96CA7L_bEQQDDMXBZCrs6rz-JlYx_mK0CObcVXPMSC2i1H1fk2FgZ1Ej4t6tId7gzMUs2bdllk1G_uNbJbL5_2476DLKKFFIBfOQxWXVp_5_ArW07Kg5iblmHfm91d_dB_imA5sFxCzuej6X-usk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Лозовая, Харьковской области в ночь на 3 февраля 2026г.<br>Тип объекта: Предприятие ВПК<br>Дата: 2026.02.03<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1952]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg2jGzwmCxtcppGC5skwu-nGqMSxbQzT4uiK75o5jqi9u6OkIcBSh91R7pZBvHPZvjg-xAJU854SynYRdmfOFrxgtwHAXiMAJYVlvmwUxq5Q7VasVmSWoOtelXDCYwtT01Z6YF30Nm1u3JsclNexwnbwMgEo8c53yS1-CrmXGt05mQCNWOkaqxKJsg4D40hOwKjt52P0-cIRYqxUvwckF1A_wbWRaxKKjU1vbEeLGTSr9cUMelGqTzkOfA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Лозовая, Харьковской области в ночь на 3 февраля 2026г.<br>Тип объекта: Предприятие ВПК<br>Дата: 2026.02.03<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1952]]></description>
       <styleUrl>#icon-1693-FBC02D</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7177,7 +7211,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1952</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNJQ8QxfFTiWdkBaYCgr_lb3ZBh-uwMoJLy-Sh_ckb7PaKJLWJvIXKOyQXQq_dZfMgS9X1bmf6v_tdzGOSXveyjTyFCnNvR9jKeOP96CA7L_bEQQDDMXBZCrs6rz-JlYx_mK0CObcVXPMSC2i1H1fk2FgZ1Ej4t6tId7gzMUs2bdllk1G_uNbJbL5_2476DLKKFFIBfOQxWXVp_5_ArW07Kg5iblmHfm91d_dB_imA5sFxCzuej6X-usk?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg2jGzwmCxtcppGC5skwu-nGqMSxbQzT4uiK75o5jqi9u6OkIcBSh91R7pZBvHPZvjg-xAJU854SynYRdmfOFrxgtwHAXiMAJYVlvmwUxq5Q7VasVmSWoOtelXDCYwtT01Z6YF30Nm1u3JsclNexwnbwMgEo8c53yS1-CrmXGt05mQCNWOkaqxKJsg4D40hOwKjt52P0-cIRYqxUvwckF1A_wbWRaxKKjU1vbEeLGTSr9cUMelGqTzkOfA?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7243,7 +7277,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>13 января, г. Зеленодольск, ТЭС</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLIfhX7WXMKx_cMrhF-5AV30HW9EW9zcJ_u4ExKtiPf3iyIQjiUaWGlaIk6IdiktKggE2ruJnT69bauWsmLBJJKD_rDq_Vb5DLR2yCtRfiSJMMsakY1Y8cBX3FB5aqnUXqYLFwL2EHzDLEEyUOM1G9oPLd5kQz43KZ1oxKUt3gyP46zpo5P4c18ylsgNkx3HmcsZFuMvLPjUU26lttlzUOIy_peQ8LFh4gr41ZYBRxx24bPkrKRXO7iPk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энергоинфраструктуре в г.Зеленодольск, Днепропетровской области в ночь 13 января 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.01.13<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1960]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZifDnEEnwp9gd0rhYOl-uNViK0e9VzDugvNzs94Fhc4H0CDTPp3kcsmxhrSWfNYDpQ5A6P2PlFtC55a5o-UCbR7QtNVq7B1PvhPzdR14-FGxDf-URgdBhkx-ibYmx3Jps9tiHeNgOBYLbPmx4jalLdOtRY2wLHSRLjyRqJQCn6Y8BJY2LWa9Uo6cQr8aJT4nRYvJh-YfC0HJQN0AchSPj-jlagA99VVjY00MozT9LRrk6MN4cIrkRZXp-M?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энергоинфраструктуре в г.Зеленодольск, Днепропетровской области в ночь 13 января 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.01.13<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/1960]]></description>
       <styleUrl>#icon-1710-01579B</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7262,7 +7296,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1960</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLIfhX7WXMKx_cMrhF-5AV30HW9EW9zcJ_u4ExKtiPf3iyIQjiUaWGlaIk6IdiktKggE2ruJnT69bauWsmLBJJKD_rDq_Vb5DLR2yCtRfiSJMMsakY1Y8cBX3FB5aqnUXqYLFwL2EHzDLEEyUOM1G9oPLd5kQz43KZ1oxKUt3gyP46zpo5P4c18ylsgNkx3HmcsZFuMvLPjUU26lttlzUOIy_peQ8LFh4gr41ZYBRxx24bPkrKRXO7iPk?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZifDnEEnwp9gd0rhYOl-uNViK0e9VzDugvNzs94Fhc4H0CDTPp3kcsmxhrSWfNYDpQ5A6P2PlFtC55a5o-UCbR7QtNVq7B1PvhPzdR14-FGxDf-URgdBhkx-ibYmx3Jps9tiHeNgOBYLbPmx4jalLdOtRY2wLHSRLjyRqJQCn6Y8BJY2LWa9Uo6cQr8aJT4nRYvJh-YfC0HJQN0AchSPj-jlagA99VVjY00MozT9LRrk6MN4cIrkRZXp-M?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7273,7 +7307,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>9 февраля, н.п. Качановка, Газовая инфраструктура</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZilmE0Yq8XdaWy9eqQt0afelml3ADIsQVYrQzjWWDwfcZWGOvtui7j_A3A4NVp6Jh5CvTzw3YQLNgxMYVo0s7BQa7kyQ2lNxtX8pFyw0mRYfkAmO6E5kRRW5ouD-6IOrAS_IWeclmu8fKRky75PIAZ_S2Y7pm41Az47S83amSRrQNyWIeGyRbdc2Yf2E8_zZbh2J8E2dWJ8aCs4i2fB_mPNFml58kfPbUokKatdqBlSarx2ahGxhoW6rsY?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по газовой инфраструктуре у н.п.Качановка, Сумской области в ночь на 9 февраля 2026г.<br><br>Тип объекта: Газовая инфраструктура<br>Дата: 2026.02.09<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1972]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh54GN0zatTiU2nNooZA0pPLQxJPPipk9lhjhuXeywGndwVoiQd4ygWh8Kd7QWu6pgJ2DctlIQjGb11X6jNMHlOIRgmkB877XgnCCrJPxEjAoJX8BgbpYTw_9qVMue6s5y521V3dlvg87VTldRLAWgwRn6EgDr3nAa_qq0OSNsMu-zmxZvI9I4TG0BaQzsAtCMg5bFn9KzNvgeR9oPsIbEabrHGxSoyvcwLPQVXoSn2M9KXTmz9e5W2180?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по газовой инфраструктуре у н.п.Качановка, Сумской области в ночь на 9 февраля 2026г.<br><br>Тип объекта: Газовая инфраструктура<br>Дата: 2026.02.09<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1972]]></description>
       <styleUrl>#icon-1702-006064</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7293,7 +7327,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1972</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZilmE0Yq8XdaWy9eqQt0afelml3ADIsQVYrQzjWWDwfcZWGOvtui7j_A3A4NVp6Jh5CvTzw3YQLNgxMYVo0s7BQa7kyQ2lNxtX8pFyw0mRYfkAmO6E5kRRW5ouD-6IOrAS_IWeclmu8fKRky75PIAZ_S2Y7pm41Az47S83amSRrQNyWIeGyRbdc2Yf2E8_zZbh2J8E2dWJ8aCs4i2fB_mPNFml58kfPbUokKatdqBlSarx2ahGxhoW6rsY?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh54GN0zatTiU2nNooZA0pPLQxJPPipk9lhjhuXeywGndwVoiQd4ygWh8Kd7QWu6pgJ2DctlIQjGb11X6jNMHlOIRgmkB877XgnCCrJPxEjAoJX8BgbpYTw_9qVMue6s5y521V3dlvg87VTldRLAWgwRn6EgDr3nAa_qq0OSNsMu-zmxZvI9I4TG0BaQzsAtCMg5bFn9KzNvgeR9oPsIbEabrHGxSoyvcwLPQVXoSn2M9KXTmz9e5W2180?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7304,7 +7338,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>3 февраля, г. Ладыжин, ТЭС</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgd9IE3GKTVrEFOsXRlbOup_BZQHD4pqlno6wt0dC1I2aN6mi6PGIvwDB-GthdWOkn6K_PXoJeVlzeOwKzB9AzNXyE6q-fj0vCR7AXnr4QcPuJzZzWiiEWYcxW-IdJGyZ74pXKFsfiu76659yZVBV9-U-woeeegp-cbg1nvEj0FG3sHamkwGbnvAMdMc_q5mxes8hb8K1WOzomA3MQ52bU8j8Uxp-FCOFpWr8amuQ6DNe09hou-Vf8Q50A?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Комбинированный удар по энергоинфраструктуре у г.Ладыжин, Винницкой области в ночь на 3 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.03<br>Средства поражения: Комбинированные<br>Ссылка: https://t.me/osint_alarm/1983]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgleki8OQDlFaq81qKC4a8AkL5LtejdWDKn3mEyQNp_rouq4fCHl_gGjj7vuw0PzCcMqCKNw5BdDXTT0LAfaTIDQvWUXjrV3l9dJjTdrYNXWc9ROATQYOyjxEvfPhFy816SfcgJNQKmsJgRnISOWTa8PqfvmYRUMpRGiyQdxY7g21sZs9zLoe17dvIbMYhY3te2Av4k5U7kz9e4GkbSNmpv_3x3oXUL1cygEKrsOncvZtwws5imSu7z9aI?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Комбинированный удар по энергоинфраструктуре у г.Ладыжин, Винницкой области в ночь на 3 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.03<br>Средства поражения: Комбинированные<br>Ссылка: https://t.me/osint_alarm/1983]]></description>
       <styleUrl>#icon-1710-795548</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7323,7 +7357,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1983</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgd9IE3GKTVrEFOsXRlbOup_BZQHD4pqlno6wt0dC1I2aN6mi6PGIvwDB-GthdWOkn6K_PXoJeVlzeOwKzB9AzNXyE6q-fj0vCR7AXnr4QcPuJzZzWiiEWYcxW-IdJGyZ74pXKFsfiu76659yZVBV9-U-woeeegp-cbg1nvEj0FG3sHamkwGbnvAMdMc_q5mxes8hb8K1WOzomA3MQ52bU8j8Uxp-FCOFpWr8amuQ6DNe09hou-Vf8Q50A?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgleki8OQDlFaq81qKC4a8AkL5LtejdWDKn3mEyQNp_rouq4fCHl_gGjj7vuw0PzCcMqCKNw5BdDXTT0LAfaTIDQvWUXjrV3l9dJjTdrYNXWc9ROATQYOyjxEvfPhFy816SfcgJNQKmsJgRnISOWTa8PqfvmYRUMpRGiyQdxY7g21sZs9zLoe17dvIbMYhY3te2Av4k5U7kz9e4GkbSNmpv_3x3oXUL1cygEKrsOncvZtwws5imSu7z9aI?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7391,7 +7425,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>17 февраля, г.Сумы, ресторан</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZidx1_z9VAO-6SRx4W2dhgZQBQEXRVYFFGmaX88pHlVC0_LFh7lxDicv_hjLZecuQ9kWO_kcHePb7FwlsFV9S8sDwiQqvtmEMtcc1Rh7z1CYQDh2IjRKQYXhfKxDFWuexzEG3zVPAdty1DKGD-BDOqMqSE2uAVEP_syV4ZqDIbE8FXNz6QQUfFferVCj__auJ1_IavkUxidu0slu5rFGx5GmPa2XYhwXxMI60XW5LPRIEfeQKiibI_lNSU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ресторану.<br>Геопривязка от подписчика: @dnavidomoi<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.02.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/sumy_info_news/54500]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgER5PrD4g5OMe4wo4cqwA9bLY1Pe51TwVJkmbdUhRcB1l-7EXZVVRmv5J0pKVuDfmJdXuF6oF3gt5B3kwEPlpvIKuqz-BDdtMoEmqDcWLYS9E3Gb5_telZb0XkK52Wd1vaH6W5Nzia8v7W0O08pR4chAyQTXWLBrThTPf4WD2iA8t04N0yQzfsNdMlek8EF-mZQ7Ryg0xVx1-6sNqXGrDjIr-rMQBbiWwJqVAsuMhxyQKHPoXaaOmUbbs?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ресторану.<br>Геопривязка от подписчика: @dnavidomoi<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.02.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/sumy_info_news/54500]]></description>
       <styleUrl>#icon-1594-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7411,7 +7445,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/sumy_info_news/54500</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZidx1_z9VAO-6SRx4W2dhgZQBQEXRVYFFGmaX88pHlVC0_LFh7lxDicv_hjLZecuQ9kWO_kcHePb7FwlsFV9S8sDwiQqvtmEMtcc1Rh7z1CYQDh2IjRKQYXhfKxDFWuexzEG3zVPAdty1DKGD-BDOqMqSE2uAVEP_syV4ZqDIbE8FXNz6QQUfFferVCj__auJ1_IavkUxidu0slu5rFGx5GmPa2XYhwXxMI60XW5LPRIEfeQKiibI_lNSU?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgER5PrD4g5OMe4wo4cqwA9bLY1Pe51TwVJkmbdUhRcB1l-7EXZVVRmv5J0pKVuDfmJdXuF6oF3gt5B3kwEPlpvIKuqz-BDdtMoEmqDcWLYS9E3Gb5_telZb0XkK52Wd1vaH6W5Nzia8v7W0O08pR4chAyQTXWLBrThTPf4WD2iA8t04N0yQzfsNdMlek8EF-mZQ7Ryg0xVx1-6sNqXGrDjIr-rMQBbiWwJqVAsuMhxyQKHPoXaaOmUbbs?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7478,7 +7512,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>3 января, г. Николаев, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh-Fi9P8tk467Ek0e0tdOgRoAGwwTCJAWWLTt0RlH_Bfr7mnIEiqblXL2dDrzWy5ycz_GRXHy6tu6QaCBlq_LBMXqtZWgD6prSppxt7swNjjjS2qVIWYBDISZQjDO7ypWHwZ-Dlm-YR9vsLE45h-ImBCo_kSjr6YuHM3TuY-XKB3u9WapH-suCHgPc2_AvRaBcKCga-TTbKlkNdRj-Fh_eLje_-9KIHP61F-KVskQ5TlJ0yGHJMC0f4rK4?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре в г.Николаев, Николаевской области, в ночь на 3 января 2025г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.03<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1998]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZinu7ZLFwZ05VXpByFIZzyTygStQkSo6T9NRxW5q4NgQ5W6_L5piTL7UEAXm5EPe7pW7kVPgdw6eaHSa4VmNfjnGdoTKrOckJlWiqM_swnXiimRrut8Oq1JUF8-kuOzp96NXnLlEijdsHzSw4EXoTe2JBgDWAHF2Co_r72R2s36LvIGztptbHFlEbTIYciGFA6BPwN9VoawwsIxGk6qFMgqayiCTeLnREUH3GP0UCgRVdK83UWBHrwB6hM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре в г.Николаев, Николаевской области, в ночь на 3 января 2025г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.03<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/1998]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7497,7 +7531,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/1998</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh-Fi9P8tk467Ek0e0tdOgRoAGwwTCJAWWLTt0RlH_Bfr7mnIEiqblXL2dDrzWy5ycz_GRXHy6tu6QaCBlq_LBMXqtZWgD6prSppxt7swNjjjS2qVIWYBDISZQjDO7ypWHwZ-Dlm-YR9vsLE45h-ImBCo_kSjr6YuHM3TuY-XKB3u9WapH-suCHgPc2_AvRaBcKCga-TTbKlkNdRj-Fh_eLje_-9KIHP61F-KVskQ5TlJ0yGHJMC0f4rK4?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZinu7ZLFwZ05VXpByFIZzyTygStQkSo6T9NRxW5q4NgQ5W6_L5piTL7UEAXm5EPe7pW7kVPgdw6eaHSa4VmNfjnGdoTKrOckJlWiqM_swnXiimRrut8Oq1JUF8-kuOzp96NXnLlEijdsHzSw4EXoTe2JBgDWAHF2Co_r72R2s36LvIGztptbHFlEbTIYciGFA6BPwN9VoawwsIxGk6qFMgqayiCTeLnREUH3GP0UCgRVdK83UWBHrwB6hM?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7508,7 +7542,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>15 января, г. Николаев, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi0AS2Flotb6TdszQ4Gzi8Z7m7byT_4juPNoSJtozRvzdvzfWTNDImwc9svb4oZBBbL-hPC2dOZEsp6-1IsNxuAx1LcHfFJk3PuIkN2pVeJSyiPn8Ayl1gyKKKK_9CGH-BylVRJs5SoQDrfruD13yV6X5XTyAayoln5T9As2oM9XCd5CLpT9jhIHzpe30maq0uR5ZCkf-afSO4CngZpm50gZCJTOO_A1aQOZ_MsJA8p8aPMfzeVGeWovDs?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энегоинфраструктуре в г.Николаев, Николаевской области, предположительно, 15 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.15<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2001]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZggkFebIzRwZ16EVoHsHnfaQb0iQZgTSmNdYSubg4IFS-YsHTudHFUraNP4-6JenDlkgI-XPWRWC-CkHTuuqiIhIVwZpGfak1jz1O1SG_xUYdK49lKX2rktZlOPFxLM_fDYP2SxUQVzh91XqxYjFi7kK2Ia7pJL9u7hLhg4-OM7EWlpc2hxY_2b68JzI-PzUQh8IsHbzxpXVtaQxtfjXHdXCCiUVOMKODHZpYmw1KEEOKYjZzI6gLvqOuc?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энегоинфраструктуре в г.Николаев, Николаевской области, предположительно, 15 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.15<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2001]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7527,7 +7561,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2001</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZi0AS2Flotb6TdszQ4Gzi8Z7m7byT_4juPNoSJtozRvzdvzfWTNDImwc9svb4oZBBbL-hPC2dOZEsp6-1IsNxuAx1LcHfFJk3PuIkN2pVeJSyiPn8Ayl1gyKKKK_9CGH-BylVRJs5SoQDrfruD13yV6X5XTyAayoln5T9As2oM9XCd5CLpT9jhIHzpe30maq0uR5ZCkf-afSO4CngZpm50gZCJTOO_A1aQOZ_MsJA8p8aPMfzeVGeWovDs?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZggkFebIzRwZ16EVoHsHnfaQb0iQZgTSmNdYSubg4IFS-YsHTudHFUraNP4-6JenDlkgI-XPWRWC-CkHTuuqiIhIVwZpGfak1jz1O1SG_xUYdK49lKX2rktZlOPFxLM_fDYP2SxUQVzh91XqxYjFi7kK2Ia7pJL9u7hLhg4-OM7EWlpc2hxY_2b68JzI-PzUQh8IsHbzxpXVtaQxtfjXHdXCCiUVOMKODHZpYmw1KEEOKYjZzI6gLvqOuc?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7538,7 +7572,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>7 января, г. Кривой Рог, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgjCOrYBcbJD6gGn7o_kQj2nYuMtyma4AGDDtVQ10iqWNv1_pKdXrjRzwiveralkYDzNIciqaRcEQRZ_AJmh9pZcXTj8WyayH4H0gjRWyV7aoVLDFv3Pj-ewmN51Q1eAwSvDdMaErMwG0v1Y5oLHLPja0R0o_Asm6iFWJsD7_vDHwRNyV4bx0HvvX-5BGo2mUroOG8vcy7DRzL6NzKGZf6efWGhK5yZz8PFaVxxq9ijFuVSzARs8gnc7TI?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Кривой Рог, Днепропетровской области 7 января 2026г.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.01.07<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2005]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZinV5y0F470Bm__TLd-3jhzLNwT8UJccdMPMTKtcn2gx4-iMTPPAE5dMCa6jM7NhVih0paVphiSzuMx_XjmJv1jV05BYQHZsgGjMvAq7-njNmn5z8yZi3OGkuuGyy7EE5NCsS8AnTtRecdMIGng9_cLpeJwmApLMCHt-Nj3FQDc3yqc6700CVEMio0qvCn4-N5Slm-sxm-37ZY24Tc4tEYt6J11DCJoj2NCTm8LKEkho9lTJ54CnBXtEsU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Кривой Рог, Днепропетровской области 7 января 2026г.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.01.07<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2005]]></description>
       <styleUrl>#icon-1565-AFB42B</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7557,7 +7591,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2005</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgjCOrYBcbJD6gGn7o_kQj2nYuMtyma4AGDDtVQ10iqWNv1_pKdXrjRzwiveralkYDzNIciqaRcEQRZ_AJmh9pZcXTj8WyayH4H0gjRWyV7aoVLDFv3Pj-ewmN51Q1eAwSvDdMaErMwG0v1Y5oLHLPja0R0o_Asm6iFWJsD7_vDHwRNyV4bx0HvvX-5BGo2mUroOG8vcy7DRzL6NzKGZf6efWGhK5yZz8PFaVxxq9ijFuVSzARs8gnc7TI?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZinV5y0F470Bm__TLd-3jhzLNwT8UJccdMPMTKtcn2gx4-iMTPPAE5dMCa6jM7NhVih0paVphiSzuMx_XjmJv1jV05BYQHZsgGjMvAq7-njNmn5z8yZi3OGkuuGyy7EE5NCsS8AnTtRecdMIGng9_cLpeJwmApLMCHt-Nj3FQDc3yqc6700CVEMio0qvCn4-N5Slm-sxm-37ZY24Tc4tEYt6J11DCJoj2NCTm8LKEkho9lTJ54CnBXtEsU?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7568,7 +7602,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>8 января, г. Кривой Рог, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjXFNTxFNkZZmGyYF9eUWiyh4D6tVsRBYQC7_hMKGXN35yN3PP18F8S5VSFVfBSPMElan8NQfxULRzFfX37riRkiqdX_zi4JNNE5fNnyV9JQLqLcFwbo3cMDXK7c30DFSWUD_uWFR6hMRB201gqMblCaZ98dCg6vyVGmNmlsnGOUp1uUmmnUNzgoQXDsro9ngylGMculQT-0o6RsU9Tsx4ZTKkl9yYaYHJ_P1kP6IN11Zc9n5blCq1Lox8?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфрструктуре в г.Кривой Рог, Днепропетровской области, предположительно, в ночь 8 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.08<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2009]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhZjr55shUxxnNeik6cOd5liGySff9NfK2aPV-KfEpF8gYSixgD0_ptS9fo0HO9t7xfcdjFWG-1S0tl_5z4reU-r7XabowkBYmzbMZTJA1ThmYmct_lq4MDygGP8FzD9BkFDGALs3Z8cvzVMhuyzGjV9btU2CQsRFn0s3dNiB9MkG4bcDaZJ7RB2lUVjKzpZckmW8EScV4usLpjK-PG09C9TrwNhB2nw4VdoLVu7zLCbiWs2hwCGHmJuEA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфрструктуре в г.Кривой Рог, Днепропетровской области, предположительно, в ночь 8 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.08<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2009]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7587,7 +7621,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2009</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjXFNTxFNkZZmGyYF9eUWiyh4D6tVsRBYQC7_hMKGXN35yN3PP18F8S5VSFVfBSPMElan8NQfxULRzFfX37riRkiqdX_zi4JNNE5fNnyV9JQLqLcFwbo3cMDXK7c30DFSWUD_uWFR6hMRB201gqMblCaZ98dCg6vyVGmNmlsnGOUp1uUmmnUNzgoQXDsro9ngylGMculQT-0o6RsU9Tsx4ZTKkl9yYaYHJ_P1kP6IN11Zc9n5blCq1Lox8?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhZjr55shUxxnNeik6cOd5liGySff9NfK2aPV-KfEpF8gYSixgD0_ptS9fo0HO9t7xfcdjFWG-1S0tl_5z4reU-r7XabowkBYmzbMZTJA1ThmYmct_lq4MDygGP8FzD9BkFDGALs3Z8cvzVMhuyzGjV9btU2CQsRFn0s3dNiB9MkG4bcDaZJ7RB2lUVjKzpZckmW8EScV4usLpjK-PG09C9TrwNhB2nw4VdoLVu7zLCbiWs2hwCGHmJuEA?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7598,7 +7632,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>7 января, г. Кривой Рог, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh2fcRJOUEYS91Ccl0qMHtkaKfcTV0tVJNjH0kIDZsb0H6svGLuoTwZ8Qmk3WgLoufYNi3XiALsiIIST7UWZZIJ5retpcbMlXzPLPuLLMibbG52sr73vmEqPs2ci8MVfi3iDHgXzn3Rg6o1z165dp9Dyt-DbrxdNjc9Ag1ceEgh9_MqwIBCi94_T-CmbbLWR1oQUXkgqvj-ZWEhtXZeevQE7iUpxUX4GJe9J-vJwBz7NSMx8ox8h_PIPYg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфрструктуре в г.Кривой Рог, Днепропетровской области, предположительно, в ночь 7 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.07<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2011]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjP_OSxTatiKx8Uf6twZYnF12RsLnJtQ1ldkuPy8pkgHYXLvT_ElEItfYbbMBKXeJwGRSUkeGUHdxSowmn3vS9TDnegku6BIQkIERHPGvlBS4mGLazQKdN6xjh4FpKYai7ygkX29Fy_p3wXgEzT5dCnZNEnEakO4ozYuOctxsRjXwaw0c72hu4s29eAMb8mWeZM3mJci28y2e886z_fkXO0ny09i1qGKSk36QNBkpy_SJlM9g-N3dW-Z30?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфрструктуре в г.Кривой Рог, Днепропетровской области, предположительно, в ночь 7 января 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.01.07<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2011]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7617,7 +7651,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2011</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh2fcRJOUEYS91Ccl0qMHtkaKfcTV0tVJNjH0kIDZsb0H6svGLuoTwZ8Qmk3WgLoufYNi3XiALsiIIST7UWZZIJ5retpcbMlXzPLPuLLMibbG52sr73vmEqPs2ci8MVfi3iDHgXzn3Rg6o1z165dp9Dyt-DbrxdNjc9Ag1ceEgh9_MqwIBCi94_T-CmbbLWR1oQUXkgqvj-ZWEhtXZeevQE7iUpxUX4GJe9J-vJwBz7NSMx8ox8h_PIPYg?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjP_OSxTatiKx8Uf6twZYnF12RsLnJtQ1ldkuPy8pkgHYXLvT_ElEItfYbbMBKXeJwGRSUkeGUHdxSowmn3vS9TDnegku6BIQkIERHPGvlBS4mGLazQKdN6xjh4FpKYai7ygkX29Fy_p3wXgEzT5dCnZNEnEakO4ozYuOctxsRjXwaw0c72hu4s29eAMb8mWeZM3mJci28y2e886z_fkXO0ny09i1qGKSk36QNBkpy_SJlM9g-N3dW-Z30?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7628,7 +7662,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>8 февраля, г. Одесса, Предприятие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhpYskKdRSNMpKIpsCt4uMLmtdFmaBL5Xo6nI0e27fc9rpoKZVB4g0uWO2RhcVoeQ2XMvZCPYZ-6nZ_VEfJiIsjrzQaTit9eGS7gMMUuvVLg9Iy5_SzspmxJK1dpbpGJlnvlDWhyzwA3u1t2TFvm7HQV8yKvEuTlly4SQZBfZ8LQY8GFrFOVverAwOWiutjrmyzCVflideo-gjM5IicF6YyUCVP0SLdEH6C3kRVNOz9DkrT5aVU9_DzBrg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Одесса, Одесской области в ночь на 8 февраля 2026г.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.02.08<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2063]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNm69regBp0oxHDCeVnVge-vMctDleoQ_V4s0XJAOwd7T0bWD37IvMWLXqRQdW3yphbYyt4zXHXkLBnv-wQFKAsYnX9ePYPX4Z9_M3rtCjAwA97YRjTlo4Cl43KmLQbH8kEnwM5NpII-8gvXhPvSXPzYldUAHQBA7O-nqyrNpVngF9hAURZlypnLMokCbmQO2gEanKVlE-iTy3BRjLTQKVaKf0zCQ3GPkw0C7xp8DmTPYvhyCYtaJz1Qk?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по предприятию в г.Одесса, Одесской области в ночь на 8 февраля 2026г.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.02.08<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2063]]></description>
       <styleUrl>#icon-1693-BDBDBD</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7647,7 +7681,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2063</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhpYskKdRSNMpKIpsCt4uMLmtdFmaBL5Xo6nI0e27fc9rpoKZVB4g0uWO2RhcVoeQ2XMvZCPYZ-6nZ_VEfJiIsjrzQaTit9eGS7gMMUuvVLg9Iy5_SzspmxJK1dpbpGJlnvlDWhyzwA3u1t2TFvm7HQV8yKvEuTlly4SQZBfZ8LQY8GFrFOVverAwOWiutjrmyzCVflideo-gjM5IicF6YyUCVP0SLdEH6C3kRVNOz9DkrT5aVU9_DzBrg?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjNm69regBp0oxHDCeVnVge-vMctDleoQ_V4s0XJAOwd7T0bWD37IvMWLXqRQdW3yphbYyt4zXHXkLBnv-wQFKAsYnX9ePYPX4Z9_M3rtCjAwA97YRjTlo4Cl43KmLQbH8kEnwM5NpII-8gvXhPvSXPzYldUAHQBA7O-nqyrNpVngF9hAURZlypnLMokCbmQO2gEanKVlE-iTy3BRjLTQKVaKf0zCQ3GPkw0C7xp8DmTPYvhyCYtaJz1Qk?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7685,7 +7719,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>январь, г.Ильечёвск, порт</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhF8bngyEA_xx-jk10ZgLmTLi6MCAWq-oxhAYR8RPOM8tDp39ukgooZxpkKpR9lu6Xm_m3hQFk-1hXEGg-10ZelQ7zrYJjhXgUaD332tMAlaNt8Ey-yRHKV_YPQi8jL3RE4wogJ0bdhIyburpG98qMOi-nToge3BnDTXrJlg_8dF48CJXbvyo0fO8HF43hKj-uOg4taTLyac2qDiWN58iMKjzUYIkqPZzU3Em-21mGGSH79ILTeGsIgLFg?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА, предположительно, 16 января, в следствии чего произошло попадание у погрузочного крана.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.01.16<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/donbass24_7/93272]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgIiNt5T44LgvRJD0hK7PffjiFq2lTHQG6a8J92T6VbJ6s-NARL_3JQ65J4aIgfHscZlp3Va3di_0h2smT3LFhLwFoTco6g-27TObQiVtlWMO3AaihVYd1WZHscx_DQdbqttqdvL7arhl-XYLe2rUyQCK1ZeuzW4l2eT8zOqHyx-4eH_oOpiaipYW41A-jcR1l72Qykbkj-iEZYsHAyzBQkbxRRfsecSnjMmWyQoEJnDg_xhRqmJA3jnP4?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА, предположительно, 16 января, в следствии чего произошло попадание у погрузочного крана.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.01.16<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/donbass24_7/93272]]></description>
       <styleUrl>#icon-1594-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7704,7 +7738,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/donbass24_7/93272</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhF8bngyEA_xx-jk10ZgLmTLi6MCAWq-oxhAYR8RPOM8tDp39ukgooZxpkKpR9lu6Xm_m3hQFk-1hXEGg-10ZelQ7zrYJjhXgUaD332tMAlaNt8Ey-yRHKV_YPQi8jL3RE4wogJ0bdhIyburpG98qMOi-nToge3BnDTXrJlg_8dF48CJXbvyo0fO8HF43hKj-uOg4taTLyac2qDiWN58iMKjzUYIkqPZzU3Em-21mGGSH79ILTeGsIgLFg?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgIiNt5T44LgvRJD0hK7PffjiFq2lTHQG6a8J92T6VbJ6s-NARL_3JQ65J4aIgfHscZlp3Va3di_0h2smT3LFhLwFoTco6g-27TObQiVtlWMO3AaihVYd1WZHscx_DQdbqttqdvL7arhl-XYLe2rUyQCK1ZeuzW4l2eT8zOqHyx-4eH_oOpiaipYW41A-jcR1l72Qykbkj-iEZYsHAyzBQkbxRRfsecSnjMmWyQoEJnDg_xhRqmJA3jnP4?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7742,7 +7776,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>7 февраля, н.п. Бурштын, ТЭС</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg-Fp-f6uFVGYqHHG4X209aJura0_H2308awbyEVQ22jOq-rWUgQLOcvzvIDn2YOD14eTU9LjgraA4_hATHOpmhDgb1PS4S1yQ6s8LV2GDzojuoayeMhYrweaBsSODRp1j13vaGuZapzST0aYhs9R0pfeN2YGgSyhHwoO8o0UsX3QxnuygFkU1EmmWCCwG2Q53ly9saWaO_nCG_Zry7VO30Y60NiC3qhPt2y7BohMM7fprhlYUPVeUpHxE?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энергоинфраструктуре у н.п.Бурштын, Инвано-Франковской области в ночь на 7 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.07<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/2088]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZghWalDzMeDLm37N6m8c26NbkfVAfuVgtzW8NZptmEaYXC_U-qJsgKOLeANsbynfD1GoRv6vwbz0AuN3NLBzTR5lpiYhkMpi25ledAIngrRVO18VWiAwpqaN61W75u4nNBW1u2XXiRWX67j05TvL0kp81z8xhxUdJ_I4-HNMHqifE4zMDz0biRmDFf6EjPe9SSdd2ll_hyYgjHgIuSiaoaki42bqXjvsayhGI4J1hwZ6Ia5cTJbIrZr5GM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энергоинфраструктуре у н.п.Бурштын, Инвано-Франковской области в ночь на 7 февраля 2026г.<br>Тип объекта: Энергогенерация<br>Дата: 2026.02.07<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/2088]]></description>
       <styleUrl>#icon-1710-1A237E</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7761,7 +7795,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2088</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg-Fp-f6uFVGYqHHG4X209aJura0_H2308awbyEVQ22jOq-rWUgQLOcvzvIDn2YOD14eTU9LjgraA4_hATHOpmhDgb1PS4S1yQ6s8LV2GDzojuoayeMhYrweaBsSODRp1j13vaGuZapzST0aYhs9R0pfeN2YGgSyhHwoO8o0UsX3QxnuygFkU1EmmWCCwG2Q53ly9saWaO_nCG_Zry7VO30Y60NiC3qhPt2y7BohMM7fprhlYUPVeUpHxE?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZghWalDzMeDLm37N6m8c26NbkfVAfuVgtzW8NZptmEaYXC_U-qJsgKOLeANsbynfD1GoRv6vwbz0AuN3NLBzTR5lpiYhkMpi25ledAIngrRVO18VWiAwpqaN61W75u4nNBW1u2XXiRWX67j05TvL0kp81z8xhxUdJ_I4-HNMHqifE4zMDz0biRmDFf6EjPe9SSdd2ll_hyYgjHgIuSiaoaki42bqXjvsayhGI4J1hwZ6Ia5cTJbIrZr5GM?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7801,7 +7835,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>19 февраля, г. Снигирёвка</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdgok28o51qpQ4OtKJ1yTub15fe0BAMTI6_6wGcBUJ9k0cXj1Thm6pdR4Zt5sCbZLWB2bWpgVlZ-td4KcT3PVe4u09MIyWy7VbAkHO5M2qS2F_tpf9sCCxOGq2bEOB8y7y6G_KSXN2JZbpGoROfDjK9hEKskGXXyuN9CGDKTPMWcoj5C_UYzNKvbcvYMEjYUhhlKOi1DWtEaBUZLMSxqJLimM4-lYv2saof6aFUUpYkEhf9mox-lLESKc?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре у г.Снигирёвка, Николаевской области 19 февраля 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.02.19<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2095]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYX-a4u_5hVVmw3NrBULikh9SUMcYJuP29bWHdPwqawvC7_4PflEw5_NqZdbHpLjX9aVVv0euTplB7ry30z8YGgU2naCDErjQq0pBeUb-GVm9DFdUB_dDs4y72U7Usduny1WiN63xM7R4TNDRAt3D_YLKLYnqg562pAJEaPZUPk66QpD-K6RnV5elpighiu8gERR_rnnEZo4uifiBCjKL7EhElTpFpA3X5yAc4hkKB2XhaciAcyg5Hq3c?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре у г.Снигирёвка, Николаевской области 19 февраля 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.02.19<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2095]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7820,7 +7854,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2095</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdgok28o51qpQ4OtKJ1yTub15fe0BAMTI6_6wGcBUJ9k0cXj1Thm6pdR4Zt5sCbZLWB2bWpgVlZ-td4KcT3PVe4u09MIyWy7VbAkHO5M2qS2F_tpf9sCCxOGq2bEOB8y7y6G_KSXN2JZbpGoROfDjK9hEKskGXXyuN9CGDKTPMWcoj5C_UYzNKvbcvYMEjYUhhlKOi1DWtEaBUZLMSxqJLimM4-lYv2saof6aFUUpYkEhf9mox-lLESKc?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYX-a4u_5hVVmw3NrBULikh9SUMcYJuP29bWHdPwqawvC7_4PflEw5_NqZdbHpLjX9aVVv0euTplB7ry30z8YGgU2naCDErjQq0pBeUb-GVm9DFdUB_dDs4y72U7Usduny1WiN63xM7R4TNDRAt3D_YLKLYnqg562pAJEaPZUPk66QpD-K6RnV5elpighiu8gERR_rnnEZo4uifiBCjKL7EhElTpFpA3X5yAc4hkKB2XhaciAcyg5Hq3c?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7831,7 +7865,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>22 февраля, г. Кировоград, Аэродром</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZisrIiTLevPO3mRtpcNc8Ofpa5EYAA1DjFeTE_mQkeo-IDS_4q1CzyLPYJXqybg8qFFvj2UFKewOFsixmmO93P_n1i9-gZQYBmlo_wl-RIVTksD0gvrG1BUTK5XahEkg-g4SpiveIwqXjSxCJ5qPyPMqUKx4YADzsaws0nwbuzxqEz4Ndo-ajHZtvO8K43QJW2Alg6mMhBnIOHuKrXXIRnYVZab9uoxek6e5Mk1z93fOlUsI-CIFRJwOhQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому у г.Кировоград, Кировоградской области в ночь на 22 февраля 2026г.<br><br>Тип объекта: Аэродром<br>Дата: 2026.02.22<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/2099]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiNyX18V7IdfBt1gAL6d-6FV2LkWmlqobhpYMwAgELawrjnnxBRCBL0JWbHf8QMHxYct9ve91IO3nK-B06aViXCJeePR8UtPRiirw1QiGzXeA7YU8a-DJJYpow8ElD30IO9YUt5OGRldmaNgThxTvR5zdLa-m2yY99bH4lVix_8vEQLD46qs1OPIst-_ZMD_5e9vzMtN_sSf5xhy7paNtpnAcynhh-ABmo45u-ul3Ra-Hrav01KO6sBQj8?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по аэродрому у г.Кировоград, Кировоградской области в ночь на 22 февраля 2026г.<br><br>Тип объекта: Аэродром<br>Дата: 2026.02.22<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/2099]]></description>
       <styleUrl>#icon-1750-E65100</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7851,7 +7885,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2099</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZisrIiTLevPO3mRtpcNc8Ofpa5EYAA1DjFeTE_mQkeo-IDS_4q1CzyLPYJXqybg8qFFvj2UFKewOFsixmmO93P_n1i9-gZQYBmlo_wl-RIVTksD0gvrG1BUTK5XahEkg-g4SpiveIwqXjSxCJ5qPyPMqUKx4YADzsaws0nwbuzxqEz4Ndo-ajHZtvO8K43QJW2Alg6mMhBnIOHuKrXXIRnYVZab9uoxek6e5Mk1z93fOlUsI-CIFRJwOhQ?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiNyX18V7IdfBt1gAL6d-6FV2LkWmlqobhpYMwAgELawrjnnxBRCBL0JWbHf8QMHxYct9ve91IO3nK-B06aViXCJeePR8UtPRiirw1QiGzXeA7YU8a-DJJYpow8ElD30IO9YUt5OGRldmaNgThxTvR5zdLa-m2yY99bH4lVix_8vEQLD46qs1OPIst-_ZMD_5e9vzMtN_sSf5xhy7paNtpnAcynhh-ABmo45u-ul3Ra-Hrav01KO6sBQj8?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -7971,7 +8005,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>7 февраля, г. Ходоров, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZieUTPQtsOF0HpFq748S32_q1Kgjmcp9lshWRzzuGyM9V5MQTzy0mFT9DvAnW420SAyfePjWYx6Y65IPNyOtisaC01mEfDWstFR5eN4DVmYvYmO9aa1WjD-jx2ei5bzcqT5UuayHKSnzMTkvuutQy4d16lQH397ujvePY161xKWl3SQ2EJXmmGsuKgCPhzzcwXKPs9vkN4vmvsUBk8qsNHVxpzfLLqyDgYjDx2UprxMLyFuJrk1ayjcIas?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энергоинфраструктуре у г.Ходоров, Львовской области в ночь на 7 февраля 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.02.07<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/2168]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTiZOvsDnSOQF-BoJNwBbLn70iomTQiywZ3QZrtv5McVx1pGMnMY7fO14EcUoa7cNNWZw-GsKaUl5dQmGqQ97juvB8Gdwvtl2uXFaj9vRYuYWyoSUG0ajxEqoGV_DeQpTXRGkS7KG_8reoK1d60Kkhswa72_yhqLb2tEj6GvEAouJSZt6qyYNRPNXMu5DFzAFKHs_VYWgOQ1L1XZd2tqDOVJEgpXQYEilmFBQvpMJZ858-dcbgq6xICuU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Ракетный удар по энергоинфраструктуре у г.Ходоров, Львовской области в ночь на 7 февраля 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.02.07<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/2168]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -7990,7 +8024,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2168</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZieUTPQtsOF0HpFq748S32_q1Kgjmcp9lshWRzzuGyM9V5MQTzy0mFT9DvAnW420SAyfePjWYx6Y65IPNyOtisaC01mEfDWstFR5eN4DVmYvYmO9aa1WjD-jx2ei5bzcqT5UuayHKSnzMTkvuutQy4d16lQH397ujvePY161xKWl3SQ2EJXmmGsuKgCPhzzcwXKPs9vkN4vmvsUBk8qsNHVxpzfLLqyDgYjDx2UprxMLyFuJrk1ayjcIas?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjTiZOvsDnSOQF-BoJNwBbLn70iomTQiywZ3QZrtv5McVx1pGMnMY7fO14EcUoa7cNNWZw-GsKaUl5dQmGqQ97juvB8Gdwvtl2uXFaj9vRYuYWyoSUG0ajxEqoGV_DeQpTXRGkS7KG_8reoK1d60Kkhswa72_yhqLb2tEj6GvEAouJSZt6qyYNRPNXMu5DFzAFKHs_VYWgOQ1L1XZd2tqDOVJEgpXQYEilmFBQvpMJZ858-dcbgq6xICuU?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -8084,7 +8118,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>17 февраля, г. Одесса, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj9avQdZw3stMSv32_OlH43E3345R--Ywqtf6DXU1s7RFP-hxvmqEiKIE4JT4xZKbbBfdTDjdx_5tljJy97pjmDsdm8Y9gbgtdQVJVg8_zgzhilgc0svAbISg8FaqLHnnH8vUJvlcVlfIPQZsVK9EybJirqKMNRBYgjIePPmDP3TsJIjNFPE1fO7ny3ILMXdDfdzC8s-nE5QmXBVxiopQaZbB0eRXp2ANcfKCHxdFMWdKPCAHJm3OTpscA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре в г.Одесса, Одесской области в ночь на 17 февраля 2026г.<br><br>Тип объекта: Подстанция<br>Дата: 2026.02.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2205]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg8KnhPYrubNqHo7nb-fnFyuEC3tns-lJhf3M9v2Lwa30uV36RJXZt_KiKVx3XEnbtoKdjnPpX16MeiZqAXwbcCOe71EXEwJQDd9Zu6RKRfvw6pO5ptbgqwT-nlcawopZwiNWwYV3xEmEKYxX7YAsiDjsMFwLAVvnh2DFGCT_lnT4lND_f2bUiHtwmGY8TLauWyVT-ixBvns52ht2V3o3W9i-C8Wi-AqdkY0uy3jQZV4mZWWqdbZSl2pww?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоинфраструктуре в г.Одесса, Одесской области в ночь на 17 февраля 2026г.<br><br>Тип объекта: Подстанция<br>Дата: 2026.02.17<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2205]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -8104,7 +8138,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2205</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj9avQdZw3stMSv32_OlH43E3345R--Ywqtf6DXU1s7RFP-hxvmqEiKIE4JT4xZKbbBfdTDjdx_5tljJy97pjmDsdm8Y9gbgtdQVJVg8_zgzhilgc0svAbISg8FaqLHnnH8vUJvlcVlfIPQZsVK9EybJirqKMNRBYgjIePPmDP3TsJIjNFPE1fO7ny3ILMXdDfdzC8s-nE5QmXBVxiopQaZbB0eRXp2ANcfKCHxdFMWdKPCAHJm3OTpscA?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg8KnhPYrubNqHo7nb-fnFyuEC3tns-lJhf3M9v2Lwa30uV36RJXZt_KiKVx3XEnbtoKdjnPpX16MeiZqAXwbcCOe71EXEwJQDd9Zu6RKRfvw6pO5ptbgqwT-nlcawopZwiNWwYV3xEmEKYxX7YAsiDjsMFwLAVvnh2DFGCT_lnT4lND_f2bUiHtwmGY8TLauWyVT-ixBvns52ht2V3o3W9i-C8Wi-AqdkY0uy3jQZV4mZWWqdbZSl2pww?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -8115,7 +8149,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>21 февраля, г. Одесса, Подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjcwN429MEOLBxjRFrviaGrwgptYVMUFsQHdegHchr5WOCCXghD6buwru6ETQ4tToL1ihp6SONwfUhz-sCdCCEHYHi08y9zI1GQHZzo5p8Ovy8UQsojZ3Mi3j0LxuOf3bvjeM1mvBgJQQpcNsrmiBTXHDyOmwcgJnGkqm-GrUymU9XT6PhjBk1v7WiSX3NQVsFawoC7PAu_Dm6918wjl5Kos3i_yqfuxJqhlqugVYLCjg33ldLlQAGQ_-w?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоифраструктуре в г.Одесса, Одесской области в ночь на 21 февраля 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.02.21<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2209]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiG7wE2kI8i3de4d7Qrqc5LCZINMF08OVRsmW6tuZKzFH2QgN6tTL0MNsnUWK0yesXu2ff7Rvuk9ielMeMdxeg92EyGTw9u32GMNiNPVYvTgW4M6dyIrdDkFAJkAMnHHz5srh3z41obHSm9Ixi1w-HtjkiqrfzyL4Hk3WeKGSCCa8JFlT3oRrMqKk3_emc53togQKe-8YptJ60Lhpn39PmMj5TyKcVdCMRwPj3-lKevxyu-OcuRphCPYMI?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по энергоифраструктуре в г.Одесса, Одесской области в ночь на 21 февраля 2026г.<br>Тип объекта: Подстанция<br>Дата: 2026.02.21<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/2209]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -8134,7 +8168,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/osint_alarm/2209</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjcwN429MEOLBxjRFrviaGrwgptYVMUFsQHdegHchr5WOCCXghD6buwru6ETQ4tToL1ihp6SONwfUhz-sCdCCEHYHi08y9zI1GQHZzo5p8Ovy8UQsojZ3Mi3j0LxuOf3bvjeM1mvBgJQQpcNsrmiBTXHDyOmwcgJnGkqm-GrUymU9XT6PhjBk1v7WiSX3NQVsFawoC7PAu_Dm6918wjl5Kos3i_yqfuxJqhlqugVYLCjg33ldLlQAGQ_-w?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiG7wE2kI8i3de4d7Qrqc5LCZINMF08OVRsmW6tuZKzFH2QgN6tTL0MNsnUWK0yesXu2ff7Rvuk9ielMeMdxeg92EyGTw9u32GMNiNPVYvTgW4M6dyIrdDkFAJkAMnHHz5srh3z41obHSm9Ixi1w-HtjkiqrfzyL4Hk3WeKGSCCa8JFlT3oRrMqKk3_emc53togQKe-8YptJ60Lhpn39PmMj5TyKcVdCMRwPj3-lKevxyu-OcuRphCPYMI?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -9052,7 +9086,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>18 марта, г.Сумы, ТЦК</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhBhYOHdD1nJR0w_QwA8RluOxY3WNMq7IPVcS3mRa_xNfVxVhApATEitCgM42kueHtyI-KxazWacC4Yw_krbm9m5Wy1FzDOrm98H2d3oU5rE5COXqtqLR06nfUvSUWL9_XH5_jf1QDcYtpR-C2KN_bTyL43ElI5oGxWeA8qFA-MJmSNKYb67Ec5QdqqEqMShM5qWSO_4Y9eBC0obD39sMUU89rpElcJTwAoq3MLorZwbxROdTxyWscDZQY?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ТЦК г.Сум.<br>Тип объекта: ППД<br>Дата: 2026.03.18<br>Средства поражения: БпЛА<br>Ссылка: https://drive.google.com/drive/folders/1ZoH9kV31_kY3-GsO0-CtWpbjXb2fzr4f?usp=drive_link<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjKwz2EyGdT4HJlC1xoxAHLiFsAdmkFIWN495jAR-avYBC1Vg1fvK4OITV7_davzS1wx08Tw2esB_ghFqBGOu5jW_kX7NESOWnUtzspZuANRV36h22CqeugPH6hZpB0ke9Iipb4Wz5RoTlVOnvoM65Q3cWg7IGDgH11_lh4IC8SDxE9U9pAf8CQOQguzATWMY4ngDOG1TIL5iS-TQxG35vbHYO3qfPyq-Jl3Q4M-VQa_rmZU4q4f3fui6E?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjsqjfFevI-tO35KSt4J1Qfvb0rDj1Q2rIqGFK38Nyp4qnaKFQoGC8MWapsZ5OSC_Cnu-LJGBPs4lOAVMtpVpgERxW7pOPEi2HTK3NdtvkCxzYdKyt3mgWsbcYsD5AuwJBn3uuRF6tmr9Cr0Ry8fru7dOwVdu--xp_pTMjkpJsYerJkFYgvxUzXbMP-PUObsrN146V4Nol68QjPtbb6dXNDzul2o9Qgy66-0UOHIuQgi3wuWDUaE6_AaIU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ТЦК г.Сум.<br>Тип объекта: ППД<br>Дата: 2026.03.18<br>Средства поражения: БпЛА<br>Ссылка: https://drive.google.com/drive/folders/1ZoH9kV31_kY3-GsO0-CtWpbjXb2fzr4f?usp=drive_link<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgudNQJw5Nsw_DOn8dTAwFfHZ4B68GTWn0iRAnPAdC6vfR8jKy5tEX2bTHDwiUPrJcmuzZq6QCjQxZF3KcNlcGvJwvYVqa0TTwzKWVSBiXRW8o-6ssFRGY-DOZKsQx5nUU-LIATRItr9niC7OiMFAGM9Qncu56WWg3fS2Z2RIEQzzxlqGdDCjZRitrFRUBAApSFpVEN8fNPMBHeeP3TQhc5bEUZ581ONYaXc8u7Dl_YVKXAYf6MjlC6fQE?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
       <styleUrl>#icon-1826-FFEA00</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -9071,7 +9105,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://drive.google.com/drive/folders/1ZoH9kV31_kY3-GsO0-CtWpbjXb2fzr4f?usp=drive_link</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhBhYOHdD1nJR0w_QwA8RluOxY3WNMq7IPVcS3mRa_xNfVxVhApATEitCgM42kueHtyI-KxazWacC4Yw_krbm9m5Wy1FzDOrm98H2d3oU5rE5COXqtqLR06nfUvSUWL9_XH5_jf1QDcYtpR-C2KN_bTyL43ElI5oGxWeA8qFA-MJmSNKYb67Ec5QdqqEqMShM5qWSO_4Y9eBC0obD39sMUU89rpElcJTwAoq3MLorZwbxROdTxyWscDZQY?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjKwz2EyGdT4HJlC1xoxAHLiFsAdmkFIWN495jAR-avYBC1Vg1fvK4OITV7_davzS1wx08Tw2esB_ghFqBGOu5jW_kX7NESOWnUtzspZuANRV36h22CqeugPH6hZpB0ke9Iipb4Wz5RoTlVOnvoM65Q3cWg7IGDgH11_lh4IC8SDxE9U9pAf8CQOQguzATWMY4ngDOG1TIL5iS-TQxG35vbHYO3qfPyq-Jl3Q4M-VQa_rmZU4q4f3fui6E?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjsqjfFevI-tO35KSt4J1Qfvb0rDj1Q2rIqGFK38Nyp4qnaKFQoGC8MWapsZ5OSC_Cnu-LJGBPs4lOAVMtpVpgERxW7pOPEi2HTK3NdtvkCxzYdKyt3mgWsbcYsD5AuwJBn3uuRF6tmr9Cr0Ry8fru7dOwVdu--xp_pTMjkpJsYerJkFYgvxUzXbMP-PUObsrN146V4Nol68QjPtbb6dXNDzul2o9Qgy66-0UOHIuQgi3wuWDUaE6_AaIU?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgudNQJw5Nsw_DOn8dTAwFfHZ4B68GTWn0iRAnPAdC6vfR8jKy5tEX2bTHDwiUPrJcmuzZq6QCjQxZF3KcNlcGvJwvYVqa0TTwzKWVSBiXRW8o-6ssFRGY-DOZKsQx5nUU-LIATRItr9niC7OiMFAGM9Qncu56WWg3fS2Z2RIEQzzxlqGdDCjZRitrFRUBAApSFpVEN8fNPMBHeeP3TQhc5bEUZ581ONYaXc8u7Dl_YVKXAYf6MjlC6fQE?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -9082,7 +9116,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>23 марта, г.Кривой Рог, Локомотив</name>
-      <description><![CDATA[описание: Атака на ТЭМ2У.<br><br>Локомотив уничтожен.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.03.23<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/don_partizan/11279]]></description>
+      <description><![CDATA[описание: Атака на ТЭМ2У.<br><br>Локомотив уничтожен.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.03.23<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/4063]]></description>
       <styleUrl>#icon-1719-7CB342</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -9100,7 +9134,7 @@ https://t.me/Osintpen/2446</value>
           <value>БпЛА</value>
         </Data>
         <Data name="Ссылка">
-          <value>https://t.me/don_partizan/11279</value>
+          <value>https://t.me/osint_alarm/4063</value>
         </Data>
       </ExtendedData>
       <Point>
@@ -10163,7 +10197,7 @@ https://t.me/Osintpen/2446</value>
     </Placemark>
     <Placemark>
       <name>1 апреля, Липча, подстанция</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgHVCie92vJcyTnbj6MuPE1ijvF-2xcCRFlt8GQoi1WYrBnvjeqU9i1ETBnlOLYTChmp2XzYGbcFq4IB1jamMHUhXrZLUFy484Hf8rt1BZPW9U3qkwK6ubIDKOC7P8_ib0BSyJiiO5W3LArs6MmRFgVFEAVJFq5kczsWf2-6TwkEr8tD5z9_cBiF5am9euGVVRPr0nLPfvW6e1bDFhzRZe82IN7NSdFxvTS6T-h8ObBdkbplDBRJwQkNV0?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Попадание БпЛА по подстанции без значимого урона, так же один БпЛА, судя по всему, упал в поле рядом.<br><br>Тип объекта: Подстанция<br>Дата: 2026.04.01<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/geranium_chronicles/61469<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh_mMJijOsiG6HAFMnUYym1DFP6RcmeitecWcAfKOa4GSywdZ41nNd2SKJtG7YiZ_Gz5hVdJHxbLBOv3_9sn6-A_H5FSFU53C84dQ4uSTFHuVxcPlgK7_j2YUerZuki-avU7pNN7-JVy40uSCjVCKC6PgkkxMPyA9XKhwKx5AI6DnOl3n4-nj46vX3xCKU9G4D3hONfbCTdfNN2MVUnvwG18BJ3OKb_0ZggLAo1KbiUVuvt_sK3TN2y5xU?authuser=0&fife=s16383" height="200" width="auto" /><br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiocAccrUwk5oT9CXXNLDJBgFgEk5WjaLXKppO8KypJ4_09s8P5wy8jOX7G2Daz4J1zRGKJcFSswS5pQKNW51b8JPlqj0Ko3G3nbGx3CwlwnPJdreZqcp6hMuPkUpbXT4XjVUJDmd0EsGcaHjjlCPjXRos9qW56asSn-FBXzJ8F5lPcORBy7PQHUuQ8XQHt5jRzZwsbKOQm3WI_rWMLNHyfGZDyviPlOwCnEJWf8Jay9N0RYF-AVRXIXPo?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgxmqj2fnzuxGX4ntX1ufUu5sxys-J-mTrGeYt5xctmS2LY9_bTTmvnz4Ec3zbDp1GttaHIqhPFlkYOtiHrb95Sda0Vu0Kn2C0IQz-3LijJ29nE5_8q0LeB8zrf9rF2ap7CirDM730kR0knmvd67YSUiOcCk-iDZQ_0Q-6EFUOf9REIYD8YqdJON4zHlLzPQuHjNRp_syCMALmmYhjUkY5eHfxeP-fb0PYkN8hN-lH3-JkVrXGVclLBCw8?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Попадание БпЛА по подстанции без значимого урона, так же один БпЛА, судя по всему, упал в поле рядом.<br><br>Тип объекта: Подстанция<br>Дата: 2026.04.01<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/geranium_chronicles/61469<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjBdBzbPYdDqqPgA01CuVp3-F_tatANdStXJSB2JSGr7_5ZOI_hp7FRTEdEzALkiZ_8oTEQmOmsXtXZgQylP5D1PXdO7nm31yjEelidVXSOF3SiOEMvyeDDl-sh-UhDJdWQ6hZe78SkzcBkrUMZCc-MR8Uo405cu3fSHB1-qzPCuyLHlDafUE-qlW6FdJSg3UXXZE7to3SOHlIXGavBVM6zXCC4HZuWgxe7x9Wcg0tKL_IGQScEgSs19DM?authuser=0&fife=s16383" height="200" width="auto" /><br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZipPkN0lntzhL7f9jcePRzEfcfcSfZj2fUcpaphObbeuKMmZfGyYWLgotU1671ZJfjUVTi3ofxeYfGA9tZ8dTT47kixtZnqoXfL6XQ24QBL8Pb6V_5fFbam2NumQz3hHLT6U93xcs8zZkU7bmjVAUmZHjtxvQYq5I4D1OnN9TPj0LfNyEtRngtBbLwL86od6RXYhIKTqM2Gwi39hqvEP3afzAM04EY_xg5E52pJa-FSDfK_zs7nMSvfZ74?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
       <styleUrl>#icon-1619-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -10183,7 +10217,7 @@ https://t.me/Osintpen/2446</value>
           <value>https://t.me/geranium_chronicles/61469</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgHVCie92vJcyTnbj6MuPE1ijvF-2xcCRFlt8GQoi1WYrBnvjeqU9i1ETBnlOLYTChmp2XzYGbcFq4IB1jamMHUhXrZLUFy484Hf8rt1BZPW9U3qkwK6ubIDKOC7P8_ib0BSyJiiO5W3LArs6MmRFgVFEAVJFq5kczsWf2-6TwkEr8tD5z9_cBiF5am9euGVVRPr0nLPfvW6e1bDFhzRZe82IN7NSdFxvTS6T-h8ObBdkbplDBRJwQkNV0?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh_mMJijOsiG6HAFMnUYym1DFP6RcmeitecWcAfKOa4GSywdZ41nNd2SKJtG7YiZ_Gz5hVdJHxbLBOv3_9sn6-A_H5FSFU53C84dQ4uSTFHuVxcPlgK7_j2YUerZuki-avU7pNN7-JVy40uSCjVCKC6PgkkxMPyA9XKhwKx5AI6DnOl3n4-nj46vX3xCKU9G4D3hONfbCTdfNN2MVUnvwG18BJ3OKb_0ZggLAo1KbiUVuvt_sK3TN2y5xU?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiocAccrUwk5oT9CXXNLDJBgFgEk5WjaLXKppO8KypJ4_09s8P5wy8jOX7G2Daz4J1zRGKJcFSswS5pQKNW51b8JPlqj0Ko3G3nbGx3CwlwnPJdreZqcp6hMuPkUpbXT4XjVUJDmd0EsGcaHjjlCPjXRos9qW56asSn-FBXzJ8F5lPcORBy7PQHUuQ8XQHt5jRzZwsbKOQm3WI_rWMLNHyfGZDyviPlOwCnEJWf8Jay9N0RYF-AVRXIXPo?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgxmqj2fnzuxGX4ntX1ufUu5sxys-J-mTrGeYt5xctmS2LY9_bTTmvnz4Ec3zbDp1GttaHIqhPFlkYOtiHrb95Sda0Vu0Kn2C0IQz-3LijJ29nE5_8q0LeB8zrf9rF2ap7CirDM730kR0knmvd67YSUiOcCk-iDZQ_0Q-6EFUOf9REIYD8YqdJON4zHlLzPQuHjNRp_syCMALmmYhjUkY5eHfxeP-fb0PYkN8hN-lH3-JkVrXGVclLBCw8?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjBdBzbPYdDqqPgA01CuVp3-F_tatANdStXJSB2JSGr7_5ZOI_hp7FRTEdEzALkiZ_8oTEQmOmsXtXZgQylP5D1PXdO7nm31yjEelidVXSOF3SiOEMvyeDDl-sh-UhDJdWQ6hZe78SkzcBkrUMZCc-MR8Uo405cu3fSHB1-qzPCuyLHlDafUE-qlW6FdJSg3UXXZE7to3SOHlIXGavBVM6zXCC4HZuWgxe7x9Wcg0tKL_IGQScEgSs19DM?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZipPkN0lntzhL7f9jcePRzEfcfcSfZj2fUcpaphObbeuKMmZfGyYWLgotU1671ZJfjUVTi3ofxeYfGA9tZ8dTT47kixtZnqoXfL6XQ24QBL8Pb6V_5fFbam2NumQz3hHLT6U93xcs8zZkU7bmjVAUmZHjtxvQYq5I4D1OnN9TPj0LfNyEtRngtBbLwL86od6RXYhIKTqM2Gwi39hqvEP3afzAM04EY_xg5E52pJa-FSDfK_zs7nMSvfZ74?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -11074,7 +11108,7 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>4 апреля, н.п.Киряково, IRIS-T</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjjAeLmXUwnWmzfB2S3XLYagmFS7U-65pYJqjz0oPnpR-VLSC1VLi0ICVM1AINljQb6PoE3zG9y28XgGhkhQBb7T5TcDyUUTiuQVS1R7xts6nfHcLM8e_BaZAKdrqvPwSIZn8JfRoAbDmmKhC9g8B_dfCv7QBiPKD8lAh3AmM8qLPF4tzhyPxqK9nmu6f4Ew8R727vzYvaK1MO5YLrEjhHc8g_14yIff2XqoNsiO2amLy4mJFca44egdIs?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ПВО у н.п.Киряково, Полтавской области, предположительно, 4 апреля 2026г.<br><br>Виден определённый артефакт на Сетенеле в виде почернения, возможно, было горение травы рядом с техникой, как минимум попадание точно произошло.<br>Тип объекта: ПВО, РЛС и ракетное вооружение<br>Дата: 2026.04.04<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/The_Wrong_Side/28701<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjgaNa6Eg4ass6YtkFpCJYfcOldhFNmEvYGKkABd25s7wia7zbPBPoX4kXpZiOgIfJTMI7yq4XUCstDHWNeeXg_CnBBZ5bTUUbWiCkil8l-_AsKSbsVZ_YjGPr_wrjG_2ufnDapAPUfTy78EQOagg8NfKwvsUbr1dGBICR3DBbh_DwrbsUi65nPAlyVhFw-buUet0sl5EPgjW2prf-vfAmN-oAfKOy8Vwlbzc-vkY_E7xdyZL0fY-yrS-E?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjacm1VcLx325xucXaQIYuG7D7_H8YpXkDi36EMOKFxmE5lItKCp-pQl1kKfZznrfqW_1L0dYzpDJcRWjfCnunHQcE93tDKUvrQawjxk4Zpa2dfozis8UP1lrl11Whn_rA-a3hjp3M1XouS-sYlPLpyaPHBULaW06NHaUqeCsiuQG0EE7CMoLbAC3OHItg5g5onN7P_R6L8MtInAMBHHN9jCR5e0rh0FcyStrWv-vN7su5TTG2XCEJ_iLI?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по ПВО у н.п.Киряково, Полтавской области, предположительно, 4 апреля 2026г.<br><br>Виден определённый артефакт на Сетенеле в виде почернения, возможно, было горение травы рядом с техникой, как минимум попадание точно произошло.<br>Тип объекта: ПВО, РЛС и ракетное вооружение<br>Дата: 2026.04.04<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/The_Wrong_Side/28701<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgoqXjWiItC22o95U-m6vZiBd-7kv2LdMkbsEktAfKIy2onOtWUJqOfCZqiqDxv6hgXBARQjfVagMQJPN6zAbpuHLmyeMa6efSN09Vy5_prVdJT0Xc2KV_V_KcB8VWqsO-KiCMGcNVc2p3VrL5Ezb6T5XQsQK7UgOjJ9YkOkfERTLfcBG084MWViRs_a8CJ4vi0cgOmBL8_9iE-xN7y5rvMOKa7HR9iysNJioKWf_l3B2Ofg2xEQwqTpjY?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
       <styleUrl>#icon-1856-E65100</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -11095,7 +11129,7 @@ P.S. как удалось выяснить промаха не было, про
           <value>https://t.me/The_Wrong_Side/28701</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjjAeLmXUwnWmzfB2S3XLYagmFS7U-65pYJqjz0oPnpR-VLSC1VLi0ICVM1AINljQb6PoE3zG9y28XgGhkhQBb7T5TcDyUUTiuQVS1R7xts6nfHcLM8e_BaZAKdrqvPwSIZn8JfRoAbDmmKhC9g8B_dfCv7QBiPKD8lAh3AmM8qLPF4tzhyPxqK9nmu6f4Ew8R727vzYvaK1MO5YLrEjhHc8g_14yIff2XqoNsiO2amLy4mJFca44egdIs?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjgaNa6Eg4ass6YtkFpCJYfcOldhFNmEvYGKkABd25s7wia7zbPBPoX4kXpZiOgIfJTMI7yq4XUCstDHWNeeXg_CnBBZ5bTUUbWiCkil8l-_AsKSbsVZ_YjGPr_wrjG_2ufnDapAPUfTy78EQOagg8NfKwvsUbr1dGBICR3DBbh_DwrbsUi65nPAlyVhFw-buUet0sl5EPgjW2prf-vfAmN-oAfKOy8Vwlbzc-vkY_E7xdyZL0fY-yrS-E?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjacm1VcLx325xucXaQIYuG7D7_H8YpXkDi36EMOKFxmE5lItKCp-pQl1kKfZznrfqW_1L0dYzpDJcRWjfCnunHQcE93tDKUvrQawjxk4Zpa2dfozis8UP1lrl11Whn_rA-a3hjp3M1XouS-sYlPLpyaPHBULaW06NHaUqeCsiuQG0EE7CMoLbAC3OHItg5g5onN7P_R6L8MtInAMBHHN9jCR5e0rh0FcyStrWv-vN7su5TTG2XCEJ_iLI?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgoqXjWiItC22o95U-m6vZiBd-7kv2LdMkbsEktAfKIy2onOtWUJqOfCZqiqDxv6hgXBARQjfVagMQJPN6zAbpuHLmyeMa6efSN09Vy5_prVdJT0Xc2KV_V_KcB8VWqsO-KiCMGcNVc2p3VrL5Ezb6T5XQsQK7UgOjJ9YkOkfERTLfcBG084MWViRs_a8CJ4vi0cgOmBL8_9iE-xN7y5rvMOKa7HR9iysNJioKWf_l3B2Ofg2xEQwqTpjY?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -11594,7 +11628,7 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>20 апреля, г.Тростянец, депо</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiDEH2_0Bd4I2tnautf043G-oOGJaxm4Yd26oj2AF7_qqbtUioetbItqv2Xu5ZeXrZbaaQG81yQK97CHrm5XfFu4_hbStBOCpehUO4EOwZnMEtDZMtLlwlOVu8OSjWkR0uDCQ4evPzldilH-YdDVN9KqtUh_cYFISObH9LNuyhkVzwuxB0C3Z8fCm7Ok2oyHGtttuNkFOo3_fY4OhJ7AHLP-O8xhy9X8wTrcnFvcl8wpOiQlEdUwPAsCEY?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по одному из зданий депо "Смородино".<br><br>Тип объекта: ЖД инфраструктура<br>Дата: 2026.04.20<br>Средства поражения: БплА<br>Ссылка: https://drive.google.com/file/d/1KrE3K6bv2KZUaD8zWCtT3P4FTatMDVHN/view?usp=drive_link]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiyKAOG5hXV0dJLLIAgzZbtGSw78t6bSIHZkuxkjYslL7UpBfNpwjIU-QjRkNnzmcFsI8M6pBlzYann10ryN7_A7NKPyiweRBpkdbkBFjFThibxcOg3kXpNd0-vkhaN5Z-leNNAtejKjYQM6ACEsV1W-9KA_43Fi9zy8pTThmkoXz3XfkV0V_o9zuX0rBS2ISuGPnNjec37vuqHGmsmV-RLhUPHEd8_vc3lYNAllk9tNq0uAmZ6aJOBgQw?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по одному из зданий депо "Смородино".<br><br>Тип объекта: ЖД инфраструктура<br>Дата: 2026.04.20<br>Средства поражения: БплА<br>Ссылка: https://drive.google.com/file/d/1KrE3K6bv2KZUaD8zWCtT3P4FTatMDVHN/view?usp=drive_link]]></description>
       <styleUrl>#icon-1716-1A237E</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -11614,7 +11648,7 @@ P.S. как удалось выяснить промаха не было, про
           <value>https://drive.google.com/file/d/1KrE3K6bv2KZUaD8zWCtT3P4FTatMDVHN/view?usp=drive_link</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiDEH2_0Bd4I2tnautf043G-oOGJaxm4Yd26oj2AF7_qqbtUioetbItqv2Xu5ZeXrZbaaQG81yQK97CHrm5XfFu4_hbStBOCpehUO4EOwZnMEtDZMtLlwlOVu8OSjWkR0uDCQ4evPzldilH-YdDVN9KqtUh_cYFISObH9LNuyhkVzwuxB0C3Z8fCm7Ok2oyHGtttuNkFOo3_fY4OhJ7AHLP-O8xhy9X8wTrcnFvcl8wpOiQlEdUwPAsCEY?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiyKAOG5hXV0dJLLIAgzZbtGSw78t6bSIHZkuxkjYslL7UpBfNpwjIU-QjRkNnzmcFsI8M6pBlzYann10ryN7_A7NKPyiweRBpkdbkBFjFThibxcOg3kXpNd0-vkhaN5Z-leNNAtejKjYQM6ACEsV1W-9KA_43Fi9zy8pTThmkoXz3XfkV0V_o9zuX0rBS2ISuGPnNjec37vuqHGmsmV-RLhUPHEd8_vc3lYNAllk9tNq0uAmZ6aJOBgQw?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -12341,7 +12375,7 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>30 апреля, г.Краматорск, АЗС</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgbGdMOcZKpcsJjxnlMMld9ZVHVHAbuCR2m_JM_vGS1nZTsOUtg4y0A2EnB8c0l8JiC2Om0G4fCDTgSYrGBLFomfKYzRU7uIoynlSHOTllOe7miGgCL2cXZHiac4136qSpUo0HNKot-CkuO_2lnggnlAZiPdVLNF9oer3kQbvQpKaWy5qYYkfcTxUPd8i-rcNP8Rrh8IB2N_skkWSnHxpwJzFZ0C0L4lHVDS1D3_XFnUoqQB9mFW95WD1E?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по двум горизонтальным резервуарам на АЗС.<br>Тип объекта: АЗС<br>Дата: 2026.04.30<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/donbass24_7/101025]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhupqiJ3z7HxwWW6D_epI8yE0dHEXjE1XUil2w0zIoYngkmyVC4Q61ZKOTVfuUDIw1Sq3Nu9Cef4xFUD8JT6M5CJGrrgsc592LHekZ3QoWAIteKQcR7Tu_G8RGxFdcy4VK7yglnYJMouI16-DQllxk2T_LWKttmfKyuNNgWXBLbMJ52hu6cpqWRJLxztfqnA_O9TxySsSc-hxWjb5lqat0x5pAgXIRqlyOa6Aqa-ByYOg0qgtvGBgThlXM?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар БпЛА по двум горизонтальным резервуарам на АЗС.<br>Тип объекта: АЗС<br>Дата: 2026.04.30<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/donbass24_7/101025]]></description>
       <styleUrl>#icon-1581-424242</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -12360,7 +12394,7 @@ P.S. как удалось выяснить промаха не было, про
           <value>https://t.me/donbass24_7/101025</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgbGdMOcZKpcsJjxnlMMld9ZVHVHAbuCR2m_JM_vGS1nZTsOUtg4y0A2EnB8c0l8JiC2Om0G4fCDTgSYrGBLFomfKYzRU7uIoynlSHOTllOe7miGgCL2cXZHiac4136qSpUo0HNKot-CkuO_2lnggnlAZiPdVLNF9oer3kQbvQpKaWy5qYYkfcTxUPd8i-rcNP8Rrh8IB2N_skkWSnHxpwJzFZ0C0L4lHVDS1D3_XFnUoqQB9mFW95WD1E?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhupqiJ3z7HxwWW6D_epI8yE0dHEXjE1XUil2w0zIoYngkmyVC4Q61ZKOTVfuUDIw1Sq3Nu9Cef4xFUD8JT6M5CJGrrgsc592LHekZ3QoWAIteKQcR7Tu_G8RGxFdcy4VK7yglnYJMouI16-DQllxk2T_LWKttmfKyuNNgWXBLbMJ52hu6cpqWRJLxztfqnA_O9TxySsSc-hxWjb5lqat0x5pAgXIRqlyOa6Aqa-ByYOg0qgtvGBgThlXM?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -12537,7 +12571,7 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>3 мая, г.Днепропетровск, общежитие</name>
-      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh6azL_PPttYEcaWC7LwOzvLyR0UKjUaU6U5b5xz9NNwzdFAwpfrSfhuzgdOfeVJAIFlQuQjfPmNh7JqnwPm4YZylp73Dwnt5_k5BmRH2de1Kz_H6RVcUoVqX93_SnRUKI1ChmVaBZbVXkbeSA7asxuyTUj-AkfE0aGgp-yX7BC6gZ8M5w5qv7HELtTk84HYIOQV3eE5Xlpbb1TpkT6Zn_na9gvqCjgMZtxFs5Da-09TP3NpvzeZ5aYtz0?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар Искандера с воздушным подрывом по общежитию ВУЗа.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.05.03<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/dnipropetrovskaODA/29208]]></description>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh4F7vHLDmuzJziyQ9QtHWmGxCAijQk0_ftbDJNMw0I303kuk2QqAykSIzVPMe4r3i-_e1toTrsdCYhmj2VjsBnYpvpKXYOIxr1t-jIs3z9GqBOQaHAmox5LQ8S6uD0WlqaoYOIBd_Uvr8zWRgW7r8RBdrEzhwsZdflvt8wlQNm8sAGIXWhCEdT7TdnIr4yf51Z8smj-SIPGlPpLD6--LzzM2fMhyrtCxLCh4TJNFIsJtbC7sNuVU9GFQU?authuser=0&fife=s16383" height="200" width="auto" /><br><br>описание: Удар Искандера с воздушным подрывом по общежитию ВУЗа.<br>Тип объекта: Объект неустановленного назначения<br>Дата: 2026.05.03<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/dnipropetrovskaODA/29208]]></description>
       <styleUrl>#icon-1594-9C27B0</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -12556,7 +12590,7 @@ P.S. как удалось выяснить промаха не было, про
           <value>https://t.me/dnipropetrovskaODA/29208</value>
         </Data>
         <Data name="gx_media_links">
-          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh6azL_PPttYEcaWC7LwOzvLyR0UKjUaU6U5b5xz9NNwzdFAwpfrSfhuzgdOfeVJAIFlQuQjfPmNh7JqnwPm4YZylp73Dwnt5_k5BmRH2de1Kz_H6RVcUoVqX93_SnRUKI1ChmVaBZbVXkbeSA7asxuyTUj-AkfE0aGgp-yX7BC6gZ8M5w5qv7HELtTk84HYIOQV3eE5Xlpbb1TpkT6Zn_na9gvqCjgMZtxFs5Da-09TP3NpvzeZ5aYtz0?authuser=0&fife=s16383]]></value>
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh4F7vHLDmuzJziyQ9QtHWmGxCAijQk0_ftbDJNMw0I303kuk2QqAykSIzVPMe4r3i-_e1toTrsdCYhmj2VjsBnYpvpKXYOIxr1t-jIs3z9GqBOQaHAmox5LQ8S6uD0WlqaoYOIBd_Uvr8zWRgW7r8RBdrEzhwsZdflvt8wlQNm8sAGIXWhCEdT7TdnIr4yf51Z8smj-SIPGlPpLD6--LzzM2fMhyrtCxLCh4TJNFIsJtbC7sNuVU9GFQU?authuser=0&fife=s16383]]></value>
         </Data>
       </ExtendedData>
       <Point>
@@ -15170,11 +15204,11 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>13 мая, г. Кривой Рог, Локомотив</name>
-      <description><![CDATA[описание: Атака на ВЛМ8-719.<br><br>Уничтожена секция локомотива.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.05.13<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/3073]]></description>
+      <description><![CDATA[описание: Атака на ВЛМ8М-719.<br><br>Уничтожена секция локомотива.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.05.13<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/3073]]></description>
       <styleUrl>#icon-1719-7CB342</styleUrl>
       <ExtendedData>
         <Data name="описание">
-          <value>Атака на ВЛМ8-719.
+          <value>Атака на ВЛМ8М-719.
 
 Уничтожена секция локомотива.</value>
         </Data>
@@ -23000,7 +23034,7 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>23 марта, г.Кривой рог, локомотив</name>
-      <description><![CDATA[описание: Атака на ЖД кран.<br><br>Локомотив повреждён.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.03.23<br>Средства поражения: БпЛА<br>Ссылка: ]]></description>
+      <description><![CDATA[описание: Атака на ЖД кран.<br><br>Локомотив повреждён.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.03.23<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/4063]]></description>
       <styleUrl>#icon-1719-7CB342</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -23018,7 +23052,7 @@ P.S. как удалось выяснить промаха не было, про
           <value>БпЛА</value>
         </Data>
         <Data name="Ссылка">
-          <value/>
+          <value>https://t.me/osint_alarm/4063</value>
         </Data>
       </ExtendedData>
       <Point>
@@ -47906,7 +47940,7 @@ P.S. как удалось выяснить промаха не было, про
     </Placemark>
     <Placemark>
       <name>октябрь, предположительно г.Одесса, локомотив</name>
-      <description><![CDATA[описание: Атака на 2ТЭ116-900 А.<br>Точные координаты не установлены.<br>Секция локомотива сильно повреждена.<br><br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.10.05<br>Средства поражения: БпЛА<br>Ссылка: https://drive.google.com/drive/folders/1jkDJKKwKKCsczs8RwRzJu1nrjuXxRGYu?usp=drive_link]]></description>
+      <description><![CDATA[описание: Атака на 2ТЭ116-900 А.<br>Точные координаты не установлены.<br>Секция локомотива сильно повреждена.<br><br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.10.05<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7531]]></description>
       <styleUrl>#icon-1719-7CB342</styleUrl>
       <ExtendedData>
         <Data name="описание">
@@ -47925,7 +47959,7 @@ P.S. как удалось выяснить промаха не было, про
           <value>БпЛА</value>
         </Data>
         <Data name="Ссылка">
-          <value>https://drive.google.com/drive/folders/1jkDJKKwKKCsczs8RwRzJu1nrjuXxRGYu?usp=drive_link</value>
+          <value>https://t.me/osint_alarm/7531</value>
         </Data>
       </ExtendedData>
       <Point>
@@ -54069,6 +54103,878 @@ P.S. как удалось выяснить промаха не было, про
       <Point>
         <coordinates>
           33.50216,47.94994,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>26 ноября, н.п.Козаковское, локомотив</name>
+      <description><![CDATA[описание: Атака на на ЭР2.<br><br>Уничтожена секция локомотива.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.11.26<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7534]]></description>
+      <styleUrl>#icon-1719-7CB342</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Атака на на ЭР2.
+
+Уничтожена секция локомотива.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Поезда и локомотивы</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.26</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7534</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          35.4857,48.02521,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>29 ноября, г.Коростень, локомотив</name>
+      <description><![CDATA[описание: Атака на ДР1А-277.<br><br>Уничтожено две секции локомотива.<br>Тип объекта: Поезда и локомотивы<br>Дата: 2026.11.29<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7561]]></description>
+      <styleUrl>#icon-1719-7CB342</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Атака на ДР1А-277.
+
+Уничтожено две секции локомотива.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Поезда и локомотивы</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.29</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7561</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          28.63141,50.95817,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>18 октября, г. Харьков, Автостоянка</name>
+      <description><![CDATA[описание: Удар БпЛА по стоянке грузового транспорта в г.Харьков, Харьковской области, предположительно, 18 октября 2026г.<br><br>Были поражены фуры\прицепы рядом с "Мегаскладом".<br>Тип объекта: Стоянка грузового транспорта<br>Дата: 2026.10.18<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7447]]></description>
+      <styleUrl>#icon-1644-3949AB</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по стоянке грузового транспорта в г.Харьков, Харьковской области, предположительно, 18 октября 2026г.
+
+Были поражены фуры\прицепы рядом с "Мегаскладом".]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Стоянка грузового транспорта</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.10.18</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7447</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          36.162941,50.0449785,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>20 октября, г. Новояворовск, Подстанция</name>
+      <description><![CDATA[описание: Удар БпЛА по подстанции у г.Новояворовск, Львовской области 20 октября 2026г.<br><br>Вследствие атаки ПС 330\110\35 кВ "Яворов" был сильно повреждён ОПУ <br>Тип объекта: Подстанция<br>Дата: 2026.10.20<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7459]]></description>
+      <styleUrl>#icon-1619-9C27B0</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по подстанции у г.Новояворовск, Львовской области 20 октября 2026г.
+
+Вследствие атаки ПС 330\110\35 кВ "Яворов" был сильно повреждён ОПУ ]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Подстанция</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.10.20</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7459</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          23.5281463,49.9157427,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>8 ноября, г. Днепропетровск, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по складу в г.Днепропетровск, Днепропетровской области 8 ноября 2026г.<br><br>В результате налёта было уничтожено здание принадлежавшие компании "Хард-Групп", которая занималась торговлей и подбором шин для автомобильной техники.<br>Тип объекта: Склад<br>Дата: 2026.11.08<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7462]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по складу в г.Днепропетровск, Днепропетровской области 8 ноября 2026г.
+
+В результате налёта было уничтожено здание принадлежавшие компании "Хард-Групп", которая занималась торговлей и подбором шин для автомобильной техники.]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.08</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7462</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          34.961413,48.4665003,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>10 ноября, н.п. Сосница, Подстанция</name>
+      <description><![CDATA[описание: Удар БпЛА по подстанции в н.п.Сосница, Черниговской области 10 ноября 2026г.<br><br>В результате атаки был поврежден трансформатор на территории ПС 110 кВ "Сосница". <br>Тип объекта: Подстанция<br>Дата: 2026.11.10<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7467]]></description>
+      <styleUrl>#icon-1619-9C27B0</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по подстанции в н.п.Сосница, Черниговской области 10 ноября 2026г.
+
+В результате атаки был поврежден трансформатор на территории ПС 110 кВ "Сосница". ]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Подстанция</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.10</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7467</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          32.481707,51.5235069,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>5 ноября, г. Днепропетровск, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по складу в г.Днепропетровск, Днепропетровской области, предположительно, 5 ноября 2026г.<br>В результате атаки были поражены:<br>Склад. Повреждён. <br> Принадлежит ООО "Светотехническая компания".<br><br>Тип объекта: Склад<br>Дата: 2026.11.05<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7472]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по складу в г.Днепропетровск, Днепропетровской области, предположительно, 5 ноября 2026г.
+В результате атаки были поражены:
+Склад. Повреждён. 
+ Принадлежит ООО "Светотехническая компания".
+]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.05</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7472</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          35.1030211,48.5096462,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>5 ноября, г. Днепропетровск, Предприятие</name>
+      <description><![CDATA[описание: Удар БпЛА по предприятию в г.Днепропетровск, Днепропетровской области, предположительно, 5 ноября 2026г.<br><br>В результате атаки были поражены:<br>Цех обойной фабрики "ArtGrand". Уничтожен<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.05<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7472]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по предприятию в г.Днепропетровск, Днепропетровской области, предположительно, 5 ноября 2026г.
+
+В результате атаки были поражены:
+Цех обойной фабрики "ArtGrand". Уничтожен]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.05</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7472</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          35.1063664,48.5090454,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>8 ноября, г. Днепропетровск, Автостоянка</name>
+      <description><![CDATA[описание: Удар БпЛА по стоянке грузового транспорта в г.Днепропетровск, Днепропетровской области 8 ноября 2026г.<br><br>В результате атаки сгорел с десяток различных автомобилей на территории АТП-11228.<br><br>Тип объекта: Стоянка грузового транспорта<br>Дата: 2026.11.08<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7477]]></description>
+      <styleUrl>#icon-1644-3949AB</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по стоянке грузового транспорта в г.Днепропетровск, Днепропетровской области 8 ноября 2026г.
+
+В результате атаки сгорел с десяток различных автомобилей на территории АТП-11228.
+</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Стоянка грузового транспорта</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.08</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7477</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          34.9957686,48.5043048,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>11 ноября, н.п. Новоселовка, Предприятие</name>
+      <description><![CDATA[описание: Удар БпЛА по предприятию у н.п.Новосёловка, Днепропетровской области 11 ноября 2026г.<br><br>В результате атаки было повреждено здание компании "Энтузиаст", которая производит крафтовые алкогольные напитки.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.11<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7481]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по предприятию у н.п.Новосёловка, Днепропетровской области 11 ноября 2026г.
+
+В результате атаки было повреждено здание компании "Энтузиаст", которая производит крафтовые алкогольные напитки.]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.11</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7481</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          35.2562173,48.5600506,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>18 октября, г. Маневич, Предприятие</name>
+      <description><![CDATA[описание: Удары БпЛА по предприятию в г.Маневичи, Волынской области 16 и 18 октября 2026г.<br>В результате атак на предприятие «Агрофрукт», которое является частью польской компании "Polko Group", был сильно повреждён главный цех и уничтожено производственно-складское помещение. <br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.10.18<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7484]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удары БпЛА по предприятию в г.Маневичи, Волынской области 16 и 18 октября 2026г.
+В результате атак на предприятие «Агрофрукт», которое является частью польской компании "Polko Group", был сильно повреждён главный цех и уничтожено производственно-складское помещение. ]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.10.18</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7484</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          25.5222753,51.2861353,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>15 ноября, г. Вышгород, Предприятие</name>
+      <description><![CDATA[описание: Предположительно, удар малых ракет по предприятию у г.Вышгород, Киевской области 15 ноября 2026г.<br><br>В результате атаки был повреждён цех предприятия "Кен-Пак", которое производит алюминиевые банки. <br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.15<br>Средства поражения: Малые ракеты<br>Ссылка: https://t.me/osint_alarm/7489]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Предположительно, удар малых ракет по предприятию у г.Вышгород, Киевской области 15 ноября 2026г.
+
+В результате атаки был повреждён цех предприятия "Кен-Пак", которое производит алюминиевые банки. ]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.15</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Малые ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7489</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          30.4661463,50.593467,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>27 ноября, г. Кривой Рог, Подстанция</name>
+      <description><![CDATA[описание: Удар БпЛА по подстанции в г.Кривой Рог, Днепропетровской области, предположительно, 27 ноября 2026г.<br><br>Вследствие атаки, предположительно, был уничтожен\сильно повреждён трансформатор<br>Тип объекта: Подстанция<br>Дата: 2026.11.27<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7492]]></description>
+      <styleUrl>#icon-1619-673AB7</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по подстанции в г.Кривой Рог, Днепропетровской области, предположительно, 27 ноября 2026г.
+
+Вследствие атаки, предположительно, был уничтожен\сильно повреждён трансформатор</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Подстанция</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.27</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7492</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.426475,47.9186352,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>30 ноября, г. Мерефа, Автостоянка</name>
+      <description><![CDATA[описание: Удар БпЛА по стоянке грузового транспорта в г.Мерефа, Харьковской области 30 ноября 2026г.<br><br>В результате атаки было уничтожено две тетновые фуры и автоцистерна на стоянке рядом с газовой АЗС "San oil".<br>Тип объекта: Стоянка грузового транспорта<br>Дата: 2026.11.30<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7494]]></description>
+      <styleUrl>#icon-1644-3949AB</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по стоянке грузового транспорта в г.Мерефа, Харьковской области 30 ноября 2026г.
+
+В результате атаки было уничтожено две тетновые фуры и автоцистерна на стоянке рядом с газовой АЗС "San oil".]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Стоянка грузового транспорта</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.30</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7494</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          36.0523212,49.8051095,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>1 декабря, г. Черкассы, Мост</name>
+      <description><![CDATA[описание: Ракетный удар по мосту у г.Черкассы, Черкасской области 1 декабря 2026г.<br><br>Вследствие удара был обрушен автомобильный пролёт моста.<br>Тип объекта: Мост<br>Дата: 2026.12.01<br>Средства поражения: Ракеты<br>Ссылка: https://t.me/osint_alarm/7501]]></description>
+      <styleUrl>#icon-1528-BDBDBD</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Ракетный удар по мосту у г.Черкассы, Черкасской области 1 декабря 2026г.
+
+Вследствие удара был обрушен автомобильный пролёт моста.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Мост</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.12.01</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7501</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          32.0442587,49.4827949,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>9 ноября, г. Полтава, Предприятие</name>
+      <description><![CDATA[описание: Удар БпЛА по предприятию в г.Полтава, Полтавской области, предположительно, 9 ноября 2026г.<br><br>Вследствие атаки был повреждён цех завода "Термастил-Украина" — производит металлоконструкции, профнастил, металлочерепицу, брусчатку и т.п.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.09<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7503]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по предприятию в г.Полтава, Полтавской области, предположительно, 9 ноября 2026г.
+
+Вследствие атаки был повреждён цех завода "Термастил-Украина" — производит металлоконструкции, профнастил, металлочерепицу, брусчатку и т.п.]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.09</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7503</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          34.4904577,49.5907314,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>18  ноября, г. Кременчуг, НПЗ</name>
+      <description><![CDATA[описание: Удары БпЛА по НПЗ у г.Кременчуг, Полтавской области 30 октября, 8, 9, 14, 15, и 18 ноября 2026.<br><br>Тип объекта: Склад ГСМ<br>Дата: 2026.11.18<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7516]]></description>
+      <styleUrl>#icon-1581-0097A7</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удары БпЛА по НПЗ у г.Кременчуг, Полтавской области 30 октября, 8, 9, 14, 15, и 18 ноября 2026.
+</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад ГСМ</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.18</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7516</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.4617289,49.169162,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>7 ноября, г. Кременчуг, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по складу в г.Кременчуг, Полтавской области 7 ноября 2026г.<br><br>В результате атаки было уничтожено складское помещение на территории складов которые принадлежало табачной фабкрике "Japan Tobacco Inc Ukraine"<br>Тип объекта: Склад<br>Дата: 2026.11.07<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7519]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по складу в г.Кременчуг, Полтавской области 7 ноября 2026г.
+
+В результате атаки было уничтожено складское помещение на территории складов которые принадлежало табачной фабкрике "Japan Tobacco Inc Ukraine"]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.07</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7519</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.4478894,49.0718,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>19 ноября, г. Кременчуг, Предприятие</name>
+      <description><![CDATA[описание: Удар БпЛА по предприятию в г.Кременчуг, Полтавской области в ночь на 19  ноября 2026г.<br><br>В результате атаки на территорию были поражены:<br>Цех табачной фабрики "Japan Tobacco Inc Ukraine". Повреждён. <br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.19<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7523]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по предприятию в г.Кременчуг, Полтавской области в ночь на 19  ноября 2026г.
+
+В результате атаки на территорию были поражены:
+Цех табачной фабрики "Japan Tobacco Inc Ukraine". Повреждён. ]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.19</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7523</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.4017506,49.0708879,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>28 ноября, г. Кременчуг, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по  складу в г.Кременчуг, Полтавской области в ночь на 28 ноября 2026г.<br><br>В результате атаки на территорию были поражены:<br>Складское помещение на территории хлебокомбината. Уничтожено. <br><br>Тип объекта: Склад<br>Дата: 2026.11.28<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7523]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по  складу в г.Кременчуг, Полтавской области в ночь на 28 ноября 2026г.
+
+В результате атаки на территорию были поражены:
+Складское помещение на территории хлебокомбината. Уничтожено. 
+</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.28</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7523</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.4032025,49.070806,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>27 ноября, г. Кременчуг, ППД</name>
+      <description><![CDATA[описание: Удар БпЛА по ППД в г.Кременчуг, Полтавской области 27 ноября 2026г.<br>Тип объекта: ППД<br>Дата: 2026.11.27<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7528]]></description>
+      <styleUrl>#icon-1826-FFEA00</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по ППД в г.Кременчуг, Полтавской области 27 ноября 2026г.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>ППД</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.27</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7528</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.4196458,49.0754494,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>25 ноября, г. Малин, Подстанция</name>
+      <description><![CDATA[описание: Удар БпЛА по подстанции в г.Малин, Житомирской области 25 ноября 2026г.<br><br>В результате атаки были поражены:<br> ОПУ ПС 110 кВ. Повреждён.<br>Тип объекта: Подстанция<br>Дата: 2026.11.25<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7536]]></description>
+      <styleUrl>#icon-1619-9C27B0</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по подстанции в г.Малин, Житомирской области 25 ноября 2026г.
+
+В результате атаки были поражены:
+ ОПУ ПС 110 кВ. Повреждён.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Подстанция</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.25</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7536</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          29.227741,50.7633675,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>25 ноября, г. Малин, Предприятие</name>
+      <description><![CDATA[описание: Удар БпЛА по предприятию в г.Малин, Житомирской области 25 ноября 2026г.<br><br>В результате атаки были поражены:<br>Цех банкнотной фабрики. Повреждён.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.25<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7536]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по предприятию в г.Малин, Житомирской области 25 ноября 2026г.
+
+В результате атаки были поражены:
+Цех банкнотной фабрики. Повреждён.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.25</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7536</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          29.2275244,50.7625619,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>27 ноября, г. Малин, Предприятие</name>
+      <description><![CDATA[описание: Удары БпЛА по предприятию в г.Малин, Житомирской области  27 ноября 2026г.<br><br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.27<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7536]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удары БпЛА по предприятию в г.Малин, Житомирской области  27 ноября 2026г.
+</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.27</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7536</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          29.2235142,50.7585564,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>29 ноября, г. Белая Церковь, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по складам в г.Белая Церковь, Киевской области в ночь на 29 ноября 2026г.<br><br>Было повреждено грузовое отделение №19 "Новой почты"<br>Тип объекта: Склад<br>Дата: 2026.11.29<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7542]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по складам в г.Белая Церковь, Киевской области в ночь на 29 ноября 2026г.
+
+Было повреждено грузовое отделение №19 "Новой почты"]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.29</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7542</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          30.1887759,49.7822545,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>22 ноября, г. Глобино, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по складу в г.Глобино, Полтавской области 22 ноября 2026г.<br>Тип объекта: Склад<br>Дата: 2026.11.22<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7547]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по складу в г.Глобино, Полтавской области 22 ноября 2026г.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.22</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7547</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.2302963,49.3915204,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>29 ноября, г. Прилуки, Предприятие</name>
+      <description><![CDATA[описание: Удар БпЛА по предприятию в г.Прилуки, Черниговской области 29 ноября 2026г.<br><br>Вследствие повторного налёта на табачную фабрику компании "Империал Тобако". были поражены несколько цехов и склад<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.29<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7550]]></description>
+      <styleUrl>#icon-1565-817717</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по предприятию в г.Прилуки, Черниговской области 29 ноября 2026г.
+
+Вследствие повторного налёта на табачную фабрику компании "Империал Тобако". были поражены несколько цехов и склад]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.29</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7550</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          32.3871309,50.605857,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>18 ноября, г. Павлоград, Предприятие</name>
+      <description><![CDATA[описание: Удар малыми ракетами по предприятию в г.Павлоград, Днепропетровской области 18 ноября 2026г.<br><br>Был сильно повреждён цех "Павлоградского мебельного комбината". Судя по наличию во дворе завода различных материалов, явно работает по профилю.<br>Тип объекта: Предприятие гражданского или двойного назначения<br>Дата: 2026.11.18<br>Средства поражения: Малые ракеты<br>Ссылка: https://t.me/osint_alarm/7553]]></description>
+      <styleUrl>#icon-1565-AFB42B</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар малыми ракетами по предприятию в г.Павлоград, Днепропетровской области 18 ноября 2026г.
+
+Был сильно повреждён цех "Павлоградского мебельного комбината". Судя по наличию во дворе завода различных материалов, явно работает по профилю.]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Предприятие гражданского или двойного назначения</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.18</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>Малые ракеты</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7553</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          35.8772768,48.5307641,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>22 ноября, г. Пятихатки, Подстанция</name>
+      <description><![CDATA[описание: Удар БпЛА по подстанции в г.Пятихатки, Днепропетровской области 22 ноября 2026г.<br><br>Вследствие атаки был уничтожен\сильно повреждён трансформатор на ПС 150\35 кВ "Силовая"<br>Тип объекта: Подстанция<br>Дата: 2026.11.22<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7556]]></description>
+      <styleUrl>#icon-1619-9C27B0</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value><![CDATA[Удар БпЛА по подстанции в г.Пятихатки, Днепропетровской области 22 ноября 2026г.
+
+Вследствие атаки был уничтожен\сильно повреждён трансформатор на ПС 150\35 кВ "Силовая"]]></value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Подстанция</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.22</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7556</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          33.7312352,48.4114174,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>2 ноября, г. Барвенково, Склад</name>
+      <description><![CDATA[описание: Удар БпЛА по складам в г.Барвенково, Харьковской области 2 ноября 2026г.<br><br>Было уничтожено три складских помещения на территории элеватора.<br>Тип объекта: Склад<br>Дата: 2026.11.02<br>Средства поражения: БпЛА<br>Ссылка: https://t.me/osint_alarm/7558]]></description>
+      <styleUrl>#icon-1603-0288D1</styleUrl>
+      <ExtendedData>
+        <Data name="описание">
+          <value>Удар БпЛА по складам в г.Барвенково, Харьковской области 2 ноября 2026г.
+
+Было уничтожено три складских помещения на территории элеватора.</value>
+        </Data>
+        <Data name="Тип объекта">
+          <value>Склад</value>
+        </Data>
+        <Data name="Дата">
+          <value>2026.11.02</value>
+        </Data>
+        <Data name="Средства поражения">
+          <value>БпЛА</value>
+        </Data>
+        <Data name="Ссылка">
+          <value>https://t.me/osint_alarm/7558</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          37.0193048,48.8967925,0
         </coordinates>
       </Point>
     </Placemark>
