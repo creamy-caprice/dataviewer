@@ -14367,8 +14367,8 @@
    "type": "message",
    "date": "2026-03-27T00:07:41",
    "date_unixtime": "1774559261",
-   "edited": "2026-12-03T00:09:45",
-   "edited_unixtime": "1796245785",
+   "edited": "2026-12-08T17:05:57",
+   "edited_unixtime": "1796738757",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/105.png",
@@ -14394,6 +14394,11 @@
     {
      "type": "link",
      "text": "https://www.facebook.com/share/1amMm92Lp4/"
+    },
+    "\nФБ ",
+    {
+     "type": "link",
+     "text": "https://www.facebook.com/165obTrO"
     },
     "\nИнст ",
     {
@@ -14455,6 +14460,14 @@
     {
      "type": "link",
      "text": "https://www.facebook.com/share/1amMm92Lp4/"
+    },
+    {
+     "type": "plain",
+     "text": "\nФБ "
+    },
+    {
+     "type": "link",
+     "text": "https://www.facebook.com/165obTrO"
     },
     {
      "type": "plain",
@@ -23011,15 +23024,90 @@
    "type": "message",
    "date": "2026-04-13T00:35:16",
    "date_unixtime": "1776029716",
-   "edited": "2026-04-13T00:35:19",
-   "edited_unixtime": "1776029719",
+   "edited": "2026-12-08T23:31:53",
+   "edited_unixtime": "1796761913",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
-   "text": "ID:175\n\nРезерв",
+   "file": "files/175.png",
+   "file_name": "175.png",
+   "file_size": 75961,
+   "thumbnail": "files/175.png_thumb.jpg",
+   "thumbnail_file_size": 24609,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:175\n\n94-й «Чопский» пограничный отряд\n\nОписание\n94-й Чопський прикордонний загін\n\nФБ ",
+    {
+     "type": "link",
+     "text": "https://www.facebook.com/profile.php?id=61590436749771#"
+    },
+    "\n\nСостав\n?\n\nВооружение\n?\n\n",
+    {
+     "type": "hashtag",
+     "text": "#ГПСУ"
+    },
+    "\n",
+    {
+     "type": "hashtag",
+     "text": "#Шт"
+    },
+    "\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_94"
+    },
+    "\n",
+    {
+     "type": "hashtag",
+     "text": "#АК_"
+    },
+    "?"
+   ],
    "text_entities": [
     {
      "type": "plain",
-     "text": "ID:175\n\nРезерв"
+     "text": "ID:175\n\n94-й «Чопский» пограничный отряд\n\nОписание\n94-й Чопський прикордонний загін\n\nФБ "
+    },
+    {
+     "type": "link",
+     "text": "https://www.facebook.com/profile.php?id=61590436749771#"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\n?\n\nВооружение\n?\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#ГПСУ"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Шт"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_94"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#АК_"
+    },
+    {
+     "type": "plain",
+     "text": "?"
     }
    ]
   },
@@ -23028,15 +23116,90 @@
    "type": "message",
    "date": "2026-04-13T00:35:22",
    "date_unixtime": "1776029722",
-   "edited": "2026-04-13T00:35:25",
-   "edited_unixtime": "1776029725",
+   "edited": "2026-12-08T23:34:58",
+   "edited_unixtime": "1796762098",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
-   "text": "ID:176\n\nРезерв",
+   "file": "files/176.png",
+   "file_name": "176.png",
+   "file_size": 39674,
+   "thumbnail": "files/176.png_thumb.jpg",
+   "thumbnail_file_size": 19953,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:176\n\n20-й мобильный пограничный отряд беспилотных систем\n\nОписание\n20-й мобільний прикордонний загін безпілотних систем\nРанее главный отдел беспилотных авиационных систем погранслужбы «Фенікс»\nКомандир полковник Дмитрий «Земляк» Олексюк \n\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/feniksdpsu"
+    },
+    "\n\nСостав\n?\n\nВооружение\n?\n\n",
+    {
+     "type": "hashtag",
+     "text": "#ГПСУ"
+    },
+    "\n",
+    {
+     "type": "hashtag",
+     "text": "#БПС"
+    },
+    "\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_20"
+    },
+    "\n",
+    {
+     "type": "hashtag",
+     "text": "#АК_"
+    },
+    "?"
+   ],
    "text_entities": [
     {
      "type": "plain",
-     "text": "ID:176\n\nРезерв"
+     "text": "ID:176\n\n20-й мобильный пограничный отряд беспилотных систем\n\nОписание\n20-й мобільний прикордонний загін безпілотних систем\nРанее главный отдел беспилотных авиационных систем погранслужбы «Фенікс»\nКомандир полковник Дмитрий «Земляк» Олексюк \n\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/feniksdpsu"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\n?\n\nВооружение\n?\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#ГПСУ"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#БПС"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_20"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#АК_"
+    },
+    {
+     "type": "plain",
+     "text": "?"
     }
    ]
   },
@@ -23399,8 +23562,8 @@
    "type": "message",
    "date": "2026-04-13T14:27:17",
    "date_unixtime": "1776079637",
-   "edited": "2026-12-04T19:17:40",
-   "edited_unixtime": "1796401060",
+   "edited": "2026-12-08T22:29:48",
+   "edited_unixtime": "1796758188",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/180.png",
@@ -23417,7 +23580,17 @@
      "type": "link",
      "text": "https://t.me/hart_brigade"
     },
-    "\n\nСостав\nЛинейные батальоны (?)\nАртиллерийский дивизион \nРеактивный артиллерийский дивизион \n\nВооружение\n\nББМ\nYPR-765\nМ113\nRoshel Senator\nHMMWV\n\nБуксируемая артиллерия\n105-мм гаубица М101\n\nРСЗО\nM93A3\nRAK SA-12\nКустарное РСЗО на базе MAN\n\n",
+    "\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/RUBPAKFURIA"
+    },
+    "\nИнст ",
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/furiya_bps"
+    },
+    "\n\nСостав\nЛинейные батальоны (?)\nАртиллерийский дивизион \nРеактивный артиллерийский дивизион \nПограничная комендатура беспилотных систем «Фурiя»\n\nВооружение\n\nББМ\nYPR-765\nМ113\nRoshel Senator\nHMMWV\n\nБуксируемая артиллерия\n105-мм гаубица М101\n\nРСЗО\nM93A3\nRAK SA-12\nКустарное РСЗО на базе MAN\n\n",
     {
      "type": "hashtag",
      "text": "#ГПСУ"
@@ -23449,7 +23622,23 @@
     },
     {
      "type": "plain",
-     "text": "\n\nСостав\nЛинейные батальоны (?)\nАртиллерийский дивизион \nРеактивный артиллерийский дивизион \n\nВооружение\n\nББМ\nYPR-765\nМ113\nRoshel Senator\nHMMWV\n\nБуксируемая артиллерия\n105-мм гаубица М101\n\nРСЗО\nM93A3\nRAK SA-12\nКустарное РСЗО на базе MAN\n\n"
+     "text": "\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/RUBPAKFURIA"
+    },
+    {
+     "type": "plain",
+     "text": "\nИнст "
+    },
+    {
+     "type": "link",
+     "text": "https://www.instagram.com/furiya_bps"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\nЛинейные батальоны (?)\nАртиллерийский дивизион \nРеактивный артиллерийский дивизион \nПограничная комендатура беспилотных систем «Фурiя»\n\nВооружение\n\nББМ\nYPR-765\nМ113\nRoshel Senator\nHMMWV\n\nБуксируемая артиллерия\n105-мм гаубица М101\n\nРСЗО\nM93A3\nRAK SA-12\nКустарное РСЗО на базе MAN\n\n"
     },
     {
      "type": "hashtag",
@@ -39755,6 +39944,54 @@
     {
      "type": "hashtag",
      "text": "#Бр_125"
+    }
+   ]
+  },
+  {
+   "id": 428,
+   "type": "message",
+   "date": "2026-12-08T21:18:28",
+   "date_unixtime": "1796753908",
+   "edited": "2026-12-08T21:20:21",
+   "edited_unixtime": "1796754021",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/428.png",
+   "file_name": "428.png",
+   "file_size": 19876,
+   "thumbnail": "files/428.png_thumb.jpg",
+   "thumbnail_file_size": 8919,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:428\n\n63-я отдельная механизированная бригада. 1 механизированный батальон\n\nОписание\n1-й механізований батальйон\n\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/hyperion63"
+    },
+    "\n\nСостав\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_63"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:428\n\n63-я отдельная механизированная бригада. 1 механизированный батальон\n\nОписание\n1-й механізований батальйон\n\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/hyperion63"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_63"
     }
    ]
   }
