@@ -15586,8 +15586,8 @@
    "type": "message",
    "date": "2026-03-29T01:04:47",
    "date_unixtime": "1774735487",
-   "edited": "2026-11-24T22:33:07",
-   "edited_unixtime": "1795548787",
+   "edited": "2026-12-09T22:01:34",
+   "edited_unixtime": "1796842894",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/114.png",
@@ -15608,6 +15608,11 @@
     {
      "type": "link",
      "text": "https://t.me/wttheravens"
+    },
+    "\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/legitdron"
     },
     "\nФБ ",
     {
@@ -15651,6 +15656,14 @@
     {
      "type": "link",
      "text": "https://t.me/wttheravens"
+    },
+    {
+     "type": "plain",
+     "text": "\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/legitdron"
     },
     {
      "type": "plain",
@@ -38539,8 +38552,8 @@
    "type": "message",
    "date": "2026-11-19T09:12:26",
    "date_unixtime": "1795068746",
-   "edited": "2026-11-20T00:15:34",
-   "edited_unixtime": "1795122934",
+   "edited": "2026-12-09T19:48:39",
+   "edited_unixtime": "1796834919",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/397.png",
@@ -38552,7 +38565,7 @@
    "width": 700,
    "height": 800,
    "text": [
-    "ID:397\n\nОтдельная президентская бригада. 2 механизированный батальон \n\nОписание\n2-й механізований батальйон\n\nТГ ",
+    "ID:397\n\nОтдельная президентская бригада. 3 механизированный батальон \n\nОписание\n3-й механізований батальйон\n\nФБ ",
     {
      "type": "link",
      "text": "https://www.facebook.com/profile.php?id=61557692834186"
@@ -38566,7 +38579,7 @@
    "text_entities": [
     {
      "type": "plain",
-     "text": "ID:397\n\nОтдельная президентская бригада. 2 механизированный батальон \n\nОписание\n2-й механізований батальйон\n\nТГ "
+     "text": "ID:397\n\nОтдельная президентская бригада. 3 механизированный батальон \n\nОписание\n3-й механізований батальйон\n\nФБ "
     },
     {
      "type": "link",
@@ -39992,6 +40005,89 @@
     {
      "type": "hashtag",
      "text": "#Бр_63"
+    }
+   ]
+  },
+  {
+   "id": 429,
+   "type": "message",
+   "date": "2026-12-09T15:09:21",
+   "date_unixtime": "1796818161",
+   "edited": "2026-12-09T15:09:25",
+   "edited_unixtime": "1796818165",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/429.png",
+   "file_name": "429.png",
+   "file_size": 186851,
+   "thumbnail": "files/429.png_thumb.jpg",
+   "thumbnail_file_size": 30948,
+   "mime_type": "image/png",
+   "width": 400,
+   "height": 400,
+   "text": [
+    "ID:429\n\nЦентр специального назначения НГУ «Омега». 2 отдельный отряд специального назначения\n\nОписание\n2-й окремий загін спеціального призначення\n\nСостав\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Пк_Омега"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:429\n\nЦентр специального назначения НГУ «Омега». 2 отдельный отряд специального назначения\n\nОписание\n2-й окремий загін спеціального призначення\n\nСостав\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Пк_Омега"
+    }
+   ]
+  },
+  {
+   "id": 430,
+   "type": "message",
+   "date": "2026-12-09T15:24:33",
+   "date_unixtime": "1796819073",
+   "edited": "2026-12-09T23:49:38",
+   "edited_unixtime": "1796849378",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/430.png",
+   "file_name": "430.png",
+   "file_size": 40471,
+   "thumbnail": "files/430.png_thumb.jpg",
+   "thumbnail_file_size": 12236,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:430\n\n101-я отдельная бригада охраны генерального штаба. Батальон беспилотных систем\n\nОписание\nБатальйон безпілотних систем\n\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/talion_army"
+    },
+    "\n\nСостав\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_101"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:430\n\n101-я отдельная бригада охраны генерального штаба. Батальон беспилотных систем\n\nОписание\nБатальйон безпілотних систем\n\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/talion_army"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_101"
     }
    ]
   }
