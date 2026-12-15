@@ -7524,8 +7524,8 @@
    "type": "message",
    "date": "2026-03-16T16:43:57",
    "date_unixtime": "1773668637",
-   "edited": "2026-12-02T13:21:11",
-   "edited_unixtime": "1796206871",
+   "edited": "2026-12-15T23:05:37",
+   "edited_unixtime": "1797365137",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/59.png",
@@ -7561,6 +7561,11 @@
     {
      "type": "link",
      "text": "https://t.me/volia_battalion"
+    },
+    "\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/mpe1488"
     },
     "\nТв ",
     {
@@ -7663,6 +7668,14 @@
     {
      "type": "link",
      "text": "https://t.me/volia_battalion"
+    },
+    {
+     "type": "plain",
+     "text": "\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/mpe1488"
     },
     {
      "type": "plain",
@@ -17383,8 +17396,8 @@
    "type": "message",
    "date": "2026-04-04T01:04:03",
    "date_unixtime": "1775253843",
-   "edited": "2026-10-26T16:30:52",
-   "edited_unixtime": "1793021452",
+   "edited": "2026-12-15T09:58:31",
+   "edited_unixtime": "1797317911",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/128.png",
@@ -17415,6 +17428,11 @@
     {
      "type": "link",
      "text": "https://www.facebook.com/61571366593773"
+    },
+    "\nФБ ",
+    {
+     "type": "link",
+     "text": "https://www.facebook.com/158ombrmpb"
     },
     "\nФБ ",
     {
@@ -17479,6 +17497,14 @@
     {
      "type": "link",
      "text": "https://www.facebook.com/61571366593773"
+    },
+    {
+     "type": "plain",
+     "text": "\nФБ "
+    },
+    {
+     "type": "link",
+     "text": "https://www.facebook.com/158ombrmpb"
     },
     {
      "type": "plain",
@@ -41042,6 +41068,102 @@
     {
      "type": "hashtag",
      "text": "#Бр_113"
+    }
+   ]
+  },
+  {
+   "id": 451,
+   "type": "message",
+   "date": "2026-12-15T23:52:35",
+   "date_unixtime": "1797367955",
+   "edited": "2026-12-16T00:29:16",
+   "edited_unixtime": "1797370156",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/451.png",
+   "file_name": "451.png",
+   "file_size": 48566,
+   "thumbnail": "files/451.png_thumb.jpg",
+   "thumbnail_file_size": 23714,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:451\n\n57-я отдельная мотопехотная бригада. Батальон беспилотных систем \n\nОписание\nБатальйон безпілотних систем \n\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/murchiki57"
+    },
+    "\nТГ ",
+    {
+     "type": "link",
+     "text": "https://t.me/mpe1488"
+    },
+    "\n\nСостав\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_57"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:451\n\n57-я отдельная мотопехотная бригада. Батальон беспилотных систем \n\nОписание\nБатальйон безпілотних систем \n\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/murchiki57"
+    },
+    {
+     "type": "plain",
+     "text": "\nТГ "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/mpe1488"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСостав\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_57"
+    }
+   ]
+  },
+  {
+   "id": 452,
+   "type": "message",
+   "date": "2026-12-15T23:56:27",
+   "date_unixtime": "1797368187",
+   "edited": "2026-12-16T00:29:28",
+   "edited_unixtime": "1797370168",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/452.png",
+   "file_name": "452.png",
+   "file_size": 82688,
+   "thumbnail": "files/452.png_thumb.jpg",
+   "thumbnail_file_size": 22295,
+   "mime_type": "image/png",
+   "width": 700,
+   "height": 800,
+   "text": [
+    "ID:452\n\n42-я отдельная механизированная бригада. 1 механизированный батальон\n\nОписание\n1-й механізований батальйон\n\nСостав\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Бр_42"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:452\n\n42-я отдельная механизированная бригада. 1 механизированный батальон\n\nОписание\n1-й механізований батальйон\n\nСостав\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Бр_42"
     }
    ]
   }
