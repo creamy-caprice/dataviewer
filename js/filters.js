@@ -119,7 +119,7 @@ const attackGroups = [
         labelEn: 'Transport',
         categories: [
             'Судно',
-            'Поезда и локомотивы'            
+            //'Поезда и локомотивы'            
         ]
     },
     {
