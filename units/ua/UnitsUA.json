@@ -22505,8 +22505,8 @@
    "type": "message",
    "date": "2026-04-13T00:25:27",
    "date_unixtime": "1776029127",
-   "edited": "2026-10-04T19:36:06",
-   "edited_unixtime": "1791131766",
+   "edited": "2026-12-24T13:43:57",
+   "edited_unixtime": "1798109037",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/166.png",
@@ -22543,7 +22543,7 @@
      "type": "link",
      "text": "https://www.instagram.com/27_pecherska_ngu"
     },
-    "\n\nСостав\n?\n\nВооружение\n?\n\n",
+    "\n\nСостав\nПодразделение беспилотных систем «Lasar’s Group»\n\nВооружение\n?\n\n",
     {
      "type": "hashtag",
      "text": "#НГУ"
@@ -22608,7 +22608,7 @@
     },
     {
      "type": "plain",
-     "text": "\n\nСостав\n?\n\nВооружение\n?\n\n"
+     "text": "\n\nСостав\nПодразделение беспилотных систем «Lasar’s Group»\n\nВооружение\n?\n\n"
     },
     {
      "type": "hashtag",
@@ -27131,8 +27131,8 @@
    "type": "message",
    "date": "2026-04-26T19:11:46",
    "date_unixtime": "1777219906",
-   "edited": "2026-08-25T20:22:33",
-   "edited_unixtime": "1787678553",
+   "edited": "2026-12-25T01:10:06",
+   "edited_unixtime": "1798150206",
    "from": "Вооруженные формирования Украины",
    "from_id": "channel3718425800",
    "file": "files/208.png",
@@ -27149,7 +27149,7 @@
      "type": "link",
      "text": "https://t.me/luftwaffe422"
     },
-    "\n\nСостав\n?\n\nВооружение\n?\n\n",
+    "\n\nСостав\n3-й батальон беспилотных систем\n\nВооружение\n?\n\n",
     {
      "type": "hashtag",
      "text": "#ВСУ"
@@ -27181,7 +27181,7 @@
     },
     {
      "type": "plain",
-     "text": "\n\nСостав\n?\n\nВооружение\n?\n\n"
+     "text": "\n\nСостав\n3-й батальон беспилотных систем\n\nВооружение\n?\n\n"
     },
     {
      "type": "hashtag",
@@ -41532,6 +41532,41 @@
     {
      "type": "hashtag",
      "text": "#Бр_47"
+    }
+   ]
+  },
+  {
+   "id": 457,
+   "type": "message",
+   "date": "2026-12-25T01:13:38",
+   "date_unixtime": "1798150418",
+   "edited": "2026-12-25T01:13:41",
+   "edited_unixtime": "1798150421",
+   "from": "Вооруженные формирования Украины",
+   "from_id": "channel3718425800",
+   "file": "files/457.png",
+   "file_name": "457.png",
+   "file_size": 127518,
+   "thumbnail": "files/457.png_thumb.jpg",
+   "thumbnail_file_size": 17273,
+   "mime_type": "image/png",
+   "width": 236,
+   "height": 400,
+   "text": [
+    "ID:457\n\n422-й отдельный полк беспилотных систем. 3 батальон беспилотных систем\n\nОписание\n3-й батальйон безпілотних систем\n\nСостав\n\n",
+    {
+     "type": "hashtag",
+     "text": "#Пк_422"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ID:457\n\n422-й отдельный полк беспилотных систем. 3 батальон беспилотных систем\n\nОписание\n3-й батальйон безпілотних систем\n\nСостав\n\n"
+    },
+    {
+     "type": "hashtag",
+     "text": "#Пк_422"
     }
    ]
   }
