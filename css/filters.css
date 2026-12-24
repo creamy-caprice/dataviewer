@@ -280,6 +280,48 @@
     font-family: var(--font-main);
 }
 
+/* Фильтр атак: строка группы с кареткой и раскрываемыми категориями */
+.attacks-group-row {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.attacks-group-caret {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: var(--text-muted);
+    font-size: var(--font-size-sm);
+    line-height: 1;
+    padding: 2px;
+    transition: transform 0.15s ease;
+}
+
+.attacks-group-caret:hover {
+    color: var(--text-main);
+}
+
+.attacks-group-caret.open {
+    transform: rotate(90deg);
+}
+
+.attacks-group-categories {
+    display: none;
+    /* Отступ больше ширины «каретка + галочка группы»,
+       чтобы подкатегории были сдвинуты вправо от галочек групп */
+    margin: 2px 0 4px 25px;
+    padding-right: 4px;
+    max-height: 160px;
+    overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+    .attacks-group-categories {
+        max-height: 120px;
+    }
+}
+
 /* Панель поиска подразделений */
 
 #units-search-panel {

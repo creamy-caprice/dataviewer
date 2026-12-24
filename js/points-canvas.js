@@ -227,8 +227,7 @@
         // Пересчёт visible по текущему глобальному состоянию фильтров
         applyFilter() {
             const eqSel = window.selectedEquipmentCategories;
-            const atkSel = window.selectedAttacksCategories;
-            const groupMap = (typeof window.categoryToGroupTag !== 'undefined') ? window.categoryToGroupTag : null;
+            const atkSel = window.selectedAttackCategories;
 
             const types = ['points', 'equipment', 'attacks'];
             for (let t = 0; t < types.length; t++) {
@@ -247,12 +246,7 @@
                     if (type === 'equipment') {
                         p.visible = ((eqSel === null || eqSel === undefined) || eqSel.indexOf(p.category) !== -1) && this._dateAllowed(p);
                     } else if (type === 'attacks') {
-                        if (atkSel === null || atkSel === undefined) {
-                            p.visible = this._dateAllowed(p);
-                        } else {
-                            const groupTag = groupMap ? groupMap[p.category] : null;
-                            p.visible = !!groupTag && atkSel.indexOf(groupTag) !== -1 && this._dateAllowed(p);
-                        }
+                        p.visible = ((atkSel === null || atkSel === undefined) || atkSel.indexOf(p.category) !== -1) && this._dateAllowed(p);
                     } else {
                         p.visible = this._dateAllowed(p);
                     }

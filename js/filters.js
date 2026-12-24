@@ -14,47 +14,55 @@ const equipmentCategories = [
 ];
 
 // Категории атак (полностью аналогично)
+// tag — оригинальное название (как в данных), shortLabel* — короткое имя для списка фильтра
 const attackCategories = [
-    { tag: 'Объект неустановленного назначения',               labelRu: 'Объект неустановленного назначения', labelEn: 'Unidentified facility' },
-    { tag: 'Предприятие ВПК',                                  labelRu: 'Предприятие ВПК',                    labelEn: 'Defense industry facility' },
-    { tag: 'ЖД инфраструктура',                                labelRu: 'ЖД инфраструктура',                  labelEn: 'Railway infrastructure' },
-    { tag: 'Аэродром',                                         labelRu: 'Аэродром',                           labelEn: 'Airfield' },
-    { tag: 'Предприятие гражданского или двойного назначения', labelRu: 'Предприятие гражданского или двойного назначения', labelEn: 'Civil or dual-use facility' },
-    { tag: 'ПВО, РЛС и ракетное вооружение',                   labelRu: 'ПВО, РЛС и ракетное вооружение',     labelEn: 'Air defense, radar, missile weapons' },
-    { tag: 'Подстанция',                                       labelRu: 'Подстанция',                         labelEn: 'Substation' },
-    { tag: 'Склад',                                            labelRu: 'Склад',                              labelEn: 'Warehouse' },
-    { tag: 'Склад ГСМ',                                        labelRu: 'Склад ГСМ',                          labelEn: 'Fuel depot' },
-    { tag: 'Энергогенерация',                                  labelRu: 'Энергогенерация',                    labelEn: 'Power generation' },
-    { tag: 'Тяговая подстанция',                               labelRu: 'Тяговая подстанция',                 labelEn: 'Traction substation' },
-    { tag: 'Мост',                                             labelRu: 'Мост',                               labelEn: 'Bridge' },
-    { tag: 'Газовая инфраструктура',                           labelRu: 'Газовая инфраструктура',             labelEn: 'Gas infrastructure' },
-    { tag: 'Судно',                                            labelRu: 'Судно',                              labelEn: 'Ship' },
-    { tag: 'Склад боеприпасов',                                labelRu: 'Склад боеприпасов',                  labelEn: 'Ammunition depot' },
-    { tag: 'Стоянка грузового транспорта',                     labelRu: 'Стоянка грузового транспорта',       labelEn: 'Truck parking' },
-    { tag: 'ППД',                                              labelRu: 'ППД',                                labelEn: 'Permanent deployment point' },
-    { tag: 'Поезда и локомотивы',                              labelRu: 'Поезда и локомотивы',                labelEn: 'Trains and locomotives' }
+    { tag: 'Объект неустановленного назначения',               labelRu: 'Объект неустановленного назначения', labelEn: 'Unidentified facility', shortLabelRu: 'Не установлено', shortLabelEn: 'Unknown' },
+    { tag: 'Предприятие ВПК',                                  labelRu: 'Предприятие ВПК',                    labelEn: 'Defense industry facility', shortLabelRu: 'ВПК', shortLabelEn: 'Defense industry' },
+    { tag: 'ЖД инфраструктура',                                labelRu: 'ЖД инфраструктура',                  labelEn: 'Railway infrastructure', shortLabelRu: 'Депо', shortLabelEn: 'Railways' },
+    { tag: 'Аэродром',                                         labelRu: 'Аэродром',                           labelEn: 'Airfield', shortLabelRu: 'Аэродромы', shortLabelEn: 'Airfield' },
+    { tag: 'Предприятие гражданского или двойного назначения', labelRu: 'Предприятие гражданского или двойного назначения', labelEn: 'Civil or dual-use facility', shortLabelRu: 'Гражданские', shortLabelEn: 'Civil industry' },
+    { tag: 'ПВО, РЛС и ракетное вооружение',                   labelRu: 'ПВО, РЛС и ракетное вооружение',     labelEn: 'Air defense, radar, missile weapons', shortLabelRu: 'ПВО, РЛС, РО', shortLabelEn: 'AD, radar, missiles' },
+    { tag: 'Подстанция',                                       labelRu: 'Подстанция',                         labelEn: 'Substation', shortLabelRu: 'Подстанции', shortLabelEn: 'Substation' },
+    { tag: 'Склад',                                            labelRu: 'Склад',                              labelEn: 'Warehouse', shortLabelRu: 'Склады', shortLabelEn: 'Warehouse' },
+    { tag: 'Склад ГСМ',                                        labelRu: 'Склад ГСМ',                          labelEn: 'Fuel depot', shortLabelRu: 'Склады ГСМ', shortLabelEn: 'Fuel depot' },
+    { tag: 'Энергогенерация',                                  labelRu: 'Энергогенерация',                    labelEn: 'Power generation', shortLabelRu: 'Энергогенерация', shortLabelEn: 'Power generation' },
+    { tag: 'Тяговая подстанция',                               labelRu: 'Тяговая подстанция',                 labelEn: 'Traction substation', shortLabelRu: 'Тяговые ПС', shortLabelEn: 'Traction substation' },
+    { tag: 'Мост',                                             labelRu: 'Мост',                               labelEn: 'Bridge', shortLabelRu: 'Мосты', shortLabelEn: 'Bridge' },
+    { tag: 'Газовая инфраструктура',                           labelRu: 'Газовая инфраструктура',             labelEn: 'Gas infrastructure', shortLabelRu: 'Газовая сеть', shortLabelEn: 'Gas' },
+    { tag: 'Судно',                                            labelRu: 'Судно',                              labelEn: 'Ship', shortLabelRu: 'Корабли', shortLabelEn: 'Ship' },
+    { tag: 'Склад боеприпасов',                                labelRu: 'Склад боеприпасов',                  labelEn: 'Ammunition depot', shortLabelRu: 'Арсеналы', shortLabelEn: 'Ammunition' },
+    { tag: 'Стоянка грузового транспорта',                     labelRu: 'Стоянка грузового транспорта',       labelEn: 'Truck parking', shortLabelRu: 'Стоянки', shortLabelEn: 'Trucks' },
+    { tag: 'ППД',                                              labelRu: 'ППД',                                labelEn: 'Permanent deployment point', shortLabelRu: 'ППД', shortLabelEn: 'PPD' },
+    { tag: 'Поезда и локомотивы',                              labelRu: 'Поезда и локомотивы',                labelEn: 'Trains and locomotives', shortLabelRu: 'Поезда', shortLabelEn: 'Trains' },
+    { tag: 'Административный объект',                           labelRu: 'Административный объект',            labelEn: 'Administrative facility', shortLabelRu: 'Админобъекты', shortLabelEn: 'Admin' },
+    { tag: 'АЗС',                                               labelRu: 'АЗС',                               labelEn: 'Gas station', shortLabelRu: 'АЗС', shortLabelEn: 'Gas station' }
 ];
+
+// Подпись категории по языку (fallback – сам тег)
+const attackCategoryLabels = {};
+attackCategories.forEach(cat => {
+    attackCategoryLabels[cat.tag] = cat;
+});
+// Короткое имя для списка фильтра (fallback – полное имя, затем тег)
+function getAttackCategoryLabel(tag) {
+    const cat = attackCategoryLabels[tag];
+    if (!cat) return tag;
+    const short = currentLang === 'ru' ? cat.shortLabelRu : cat.shortLabelEn;
+    if (short) return short;
+    return currentLang === 'ru' ? cat.labelRu : cat.labelEn;
+}
 
 // Группы атак – каждая группа содержит несколько категорий
 const attackGroups = [
-    {
-        tag: 'group1',
-        labelRu: 'Аэродромы',
-        labelEn: 'Air Bases',
-        categories: [
-            'Аэродром'
-        ]
-    },
     {
         tag: 'group2',
         labelRu: 'Военные базы',
         labelEn: 'Military sites',
         categories: [
             'ППД',
-            'Склад боеприпасов'
-            
-         ]
-        
+            'Склад боеприпасов',
+            'Аэродром'
+          ]
     },
     {
         tag: 'group3',
@@ -87,6 +95,14 @@ const attackGroups = [
         ]
     },
     {
+        tag: 'group12',
+        labelRu: 'Офисы',
+        labelEn: 'Offices',
+        categories: [
+            'Административный объект'
+        ]
+    },
+    {
         tag: 'group6',
         labelRu: 'ПВО/РВ',
         labelEn: 'AD/GMW',
@@ -96,7 +112,7 @@ const attackGroups = [
     },
     {
         tag: 'group7',
-        labelRu: 'Производство',
+        labelRu: 'Предприятия',
         labelEn: 'Factories',
         categories: [
             'Предприятие ВПК',
@@ -134,7 +150,7 @@ const attackGroups = [
     },
     {
         tag: 'group11',
-        labelRu: 'Не определено',
+        labelRu: 'Другое',
         labelEn: 'Undefined',
         categories: [
             'Объект неустановленного назначения',
@@ -162,8 +178,11 @@ window.isMilEquipVisible = false;
 
 window.allAttacksMarkers = [];
 // начальное состояние – ничего не выбрано (пустой массив)
-window.selectedAttacksCategories = []; // хранит массив tag групп (или null)
+// хранит массив tag КАТЕГОРИЙ (или null = все)
+window.selectedAttackCategories = [];
 window.isAttacksVisible = false;
+// какие группы атак раскрыты в фильтре (для сохранения при пересоздании UI)
+window.attacksExpandedGroups = new Set();
 
 // Вспомогательный флаг для предотвращения рекурсии
 let isUpdatingFilter = false;
@@ -304,79 +323,165 @@ function updateMilEquipButtonTitle() {
 }
 
 // ========== ФИЛЬТР АТАК ==========
+// Состояние галочки группы: checked = все категории, indeterminate = часть
+function refreshGroupCheckbox(gcb) {
+    const sub = document.querySelector(`.attacks-group-categories[data-group="${gcb.value}"]`);
+    if (!sub) return;
+    const catCbs = sub.querySelectorAll('.attacks-group-cat-checkbox');
+    let checkedCount = 0;
+    catCbs.forEach(cb => { if (cb.checked) checkedCount++; });
+    gcb.checked = catCbs.length > 0 && checkedCount === catCbs.length;
+    gcb.indeterminate = checkedCount > 0 && checkedCount < catCbs.length;
+}
+
+// Пересчёт состояния фильтра из галочек: категории, «Все», видимость
+function syncAttacksFilterState() {
+    if (isUpdatingFilter) return;
+    isUpdatingFilter = true;
+
+    const selectAll = document.getElementById('attacks-select-all');
+    const groupCbs = document.querySelectorAll('.attacks-cat-checkbox');
+    const catCbs = document.querySelectorAll('.attacks-group-cat-checkbox');
+
+    // Выбранные категории: галочка группы = все её категории,
+    // иначе – только включённые индивидуальные галочки
+    const selected = [];
+    const seen = new Set();
+    groupCbs.forEach(gcb => {
+        const group = attackGroups.find(g => g.tag === gcb.value);
+        if (!group) return;
+        const cats = gcb.checked
+            ? group.categories
+            : group.categories.filter(c => {
+                const cb = document.querySelector(`.attacks-group-categories[data-group="${gcb.value}"] .attacks-group-cat-checkbox[value="${c}"]`);
+                return cb && cb.checked;
+            });
+        cats.forEach(c => {
+            if (!seen.has(c)) { seen.add(c); selected.push(c); }
+        });
+    });
+    // На всякий случай: категории вне групп
+    catCbs.forEach(cb => {
+        if (cb.checked && !seen.has(cb.value)) { seen.add(cb.value); selected.push(cb.value); }
+    });
+
+    window.selectedAttackCategories = selected;
+
+    if (selectAll) {
+        selectAll.checked = catCbs.length > 0 && selected.length === catCbs.length;
+    }
+
+    const attacksBtn = document.getElementById('attacks-on-ua-btn');
+    if (selected.length === 0) {
+        window.isAttacksVisible = false;
+        if (attacksBtn) attacksBtn.classList.remove('active');
+        hideAllAttacksMarkers();
+    } else {
+        window.isAttacksVisible = true;
+        if (attacksBtn) attacksBtn.classList.add('active');
+        applyAttacksFilter();
+    }
+    isUpdatingFilter = false;
+}
+
 function initAttacksFilter() {
     const container = document.getElementById('attacks-category-list');
     if (!container) return;
     container.innerHTML = '';
-    
-    // Строим чекбоксы для групп
+    isUpdatingFilter = true;
+
+    // Строим строки групп: каретка + галочка группы + раскрываемый список категорий
     attackGroups.forEach(group => {
         const label = currentLang === 'ru' ? group.labelRu : group.labelEn;
-        const div = document.createElement('div');
-        div.innerHTML = `<label><input type="checkbox" class="attacks-cat-checkbox" value="${group.tag}"> ${label}</label>`;
-        container.appendChild(div);
-    });
-    
-    const selectAll = document.getElementById('attacks-select-all');
-    const catCheckboxes = document.querySelectorAll('.attacks-cat-checkbox');
-    
-    if (window.selectedAttacksCategories === null) {
-        selectAll.checked = true;
-        catCheckboxes.forEach(cb => cb.checked = true);
-    } else if (window.selectedAttacksCategories.length === 0) {
-        selectAll.checked = false;
-        catCheckboxes.forEach(cb => cb.checked = false);
-    } else {
-        selectAll.checked = false;
-        catCheckboxes.forEach(cb => {
-            cb.checked = window.selectedAttacksCategories.includes(cb.value);
+        const row = document.createElement('div');
+        row.className = 'attacks-group-row';
+        row.innerHTML = `
+            <button type="button" class="attacks-group-caret" data-group="${group.tag}" title="Категории">▸</button>
+            <label><input type="checkbox" class="attacks-cat-checkbox" value="${group.tag}"> ${label}</label>`;
+        const sub = document.createElement('div');
+        sub.className = 'attacks-group-categories';
+        sub.dataset.group = group.tag;
+        group.categories.forEach(cat => {
+            const div = document.createElement('div');
+            div.innerHTML = `<label><input type="checkbox" class="attacks-group-cat-checkbox" value="${cat}"> ${getAttackCategoryLabel(cat)}</label>`;
+            sub.appendChild(div);
         });
-    }
-    
-    selectAll.addEventListener('change', () => {
-        const isChecked = selectAll.checked;
-        catCheckboxes.forEach(cb => cb.checked = isChecked);
-        updateAttacksFilter();
+        container.appendChild(row);
+        container.appendChild(sub);
     });
-    
-    catCheckboxes.forEach(cb => {
-        cb.addEventListener('change', () => {
-            syncSelectAllState('attacks-select-all', 'attacks-cat-checkbox');
-            updateAttacksFilter();
-        });
-    });
-    
-    updateAttacksFilter();
-}
 
-function updateAttacksFilter() {
-    if (isUpdatingFilter) return;
-    isUpdatingFilter = true;
-    
     const selectAll = document.getElementById('attacks-select-all');
-    const catCheckboxes = document.querySelectorAll('.attacks-cat-checkbox');
-    const attacksBtn = document.getElementById('attacks-on-ua-btn');
-    
-    if (selectAll.checked) {
-        window.selectedAttacksCategories = null;
-        window.isAttacksVisible = true;
-        attacksBtn.classList.add('active');
-        applyAttacksFilter();
+    const groupCbs = container.querySelectorAll('.attacks-cat-checkbox');
+    const catCbs = container.querySelectorAll('.attacks-group-cat-checkbox');
+
+    // Восстановление состояния (пересоздание при смене языка)
+    const selected = window.selectedAttackCategories;
+    if (selected === null) {
+        selectAll.checked = true;
+        groupCbs.forEach(cb => { cb.checked = true; cb.indeterminate = false; });
+        catCbs.forEach(cb => cb.checked = true);
     } else {
-        const selected = Array.from(catCheckboxes)
-            .filter(cb => cb.checked)
-            .map(cb => cb.value);
-        window.selectedAttacksCategories = selected;
-        if (selected.length === 0) {
-            window.isAttacksVisible = false;
-            attacksBtn.classList.remove('active');
-            hideAllAttacksMarkers();
-        } else {
-            window.isAttacksVisible = true;
-            attacksBtn.classList.add('active');
-            applyAttacksFilter();
-        }
+        catCbs.forEach(cb => cb.checked = selected.includes(cb.value));
+        groupCbs.forEach(gcb => refreshGroupCheckbox(gcb));
+        selectAll.checked = catCbs.length > 0 && selected.length === catCbs.length;
     }
+
+    // Восстановление раскрытых групп
+    container.querySelectorAll('.attacks-group-categories').forEach(sub => {
+        const open = window.attacksExpandedGroups.has(sub.dataset.group);
+        sub.style.display = open ? 'block' : 'none';
+        const caret = container.querySelector(`.attacks-group-caret[data-group="${sub.dataset.group}"]`);
+        if (caret) caret.classList.toggle('open', open);
+    });
+
+    // Снимаем предыдущий обработчик (initAttacksFilter вызывается
+    // и при загрузке, и при смене языка — checkbox статичный,
+    // иначе обработчики накапливаются)
+    if (window._attacksSelectAllHandler) {
+        selectAll.removeEventListener('change', window._attacksSelectAllHandler);
+    }
+    window._attacksSelectAllHandler = () => {
+        const isChecked = selectAll.checked;
+        groupCbs.forEach(cb => { cb.checked = isChecked; cb.indeterminate = false; });
+        catCbs.forEach(cb => cb.checked = isChecked);
+        syncAttacksFilterState();
+    };
+    selectAll.addEventListener('change', window._attacksSelectAllHandler);
+
+    // Галочка группы: включает/выключает все её категории
+    groupCbs.forEach(gcb => {
+        gcb.addEventListener('change', () => {
+            const sub = container.querySelector(`.attacks-group-categories[data-group="${gcb.value}"]`);
+            if (sub) {
+                sub.querySelectorAll('.attacks-group-cat-checkbox').forEach(cb => cb.checked = gcb.checked);
+            }
+            syncAttacksFilterState();
+        });
+    });
+
+    // Галочка категории: обновляет состояние её группы
+    catCbs.forEach(cb => {
+        cb.addEventListener('change', () => {
+            const sub = cb.closest('.attacks-group-categories');
+            const gcb = sub ? container.querySelector(`.attacks-cat-checkbox[value="${sub.dataset.group}"]`) : null;
+            if (gcb) refreshGroupCheckbox(gcb);
+            syncAttacksFilterState();
+        });
+    });
+
+    // Каретка: раскрытие/скрытие списка категорий
+    container.querySelectorAll('.attacks-group-caret').forEach(caret => {
+        caret.addEventListener('click', () => {
+            const sub = container.querySelector(`.attacks-group-categories[data-group="${caret.dataset.group}"]`);
+            if (!sub) return;
+            const open = sub.style.display === 'block';
+            sub.style.display = open ? 'none' : 'block';
+            caret.classList.toggle('open', !open);
+            if (open) window.attacksExpandedGroups.delete(caret.dataset.group);
+            else window.attacksExpandedGroups.add(caret.dataset.group);
+        });
+    });
+
     isUpdatingFilter = false;
 }
 
